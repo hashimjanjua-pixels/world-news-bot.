@@ -1,6 +1,17 @@
 [
  {
   "c": "Americas",
+  "t": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
+  "ts": 1797359303,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
   "t": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
@@ -20,6 +31,17 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
+ },
+ {
+  "c": "Americas",
+  "t": "UN decries Haiti raids that killed nearly 300 people",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797355947,
+  "s": "BBC News · 15 Dec 2026",
+  "p": "Haiti",
+  "la": 18.5,
+  "lo": -72.3
  },
  {
   "c": "World",
@@ -94,6 +116,110 @@
   "p": "Haiti",
   "la": 18.5,
   "lo": -72.3
+ },
+ {
+  "c": "Africa",
+  "t": "Belgium confirms raids on houses linked to DR Congo president",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+  "ts": 1797353357,
+  "s": "BBC News · 15 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "Americas",
+  "t": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
+  "ts": 1797353029,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Canada",
+  "la": 45.4,
+  "lo": -75.7
+ },
+ {
+  "c": "Americas",
+  "t": "Stellantis cuts North American production amid vehicle backlog",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss",
+  "ts": 1797352342,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Canada",
+  "la": 45.4,
+  "lo": -75.7
+ },
+ {
+  "c": "Europe",
+  "t": "Russia and Ukraine conduct largest prisoner swap of war",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+  "ts": 1797351497,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+  "ts": 1797351160,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "Planes collide at JFK Airport, injuring three",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+  "ts": 1797350783,
+  "s": "Al Jazeera · 15 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Three people injured after planes clip tails at JFK airport in New York",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797339078,
+  "s": "BBC News · 15 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "South Africa's top court strikes down rape law in landmark ruling on consent",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797334372,
+  "s": "BBC News · 15 Dec 2026",
+  "p": "South Africa",
+  "la": -26.2,
+  "lo": 28
+ },
+ {
+  "c": "Asia",
+  "t": "Top court asks for Air India crash report to be submitted confidentially",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797334152,
+  "s": "BBC News · 15 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Americas",
+  "t": "Venezuela pardons more than 1,000 people detained over political protests",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797333705,
+  "s": "BBC News · 15 Dec 2026",
+  "p": "Venezuela",
+  "la": 10.5,
+  "lo": -66.9
  },
  {
   "c": "World",
