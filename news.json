@@ -1,5 +1,60 @@
 [
  {
+  "c": "Middle East",
+  "t": "Protesters target British company with links to Israeli arms firm",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+  "ts": 1797377889,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Europe",
+  "t": "EU seeks ban on AI use to discipline, fire employees",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+  "ts": 1797377396,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Brussels",
+  "la": 50.8,
+  "lo": 4.4
+ },
+ {
+  "c": "Europe",
+  "t": "Ukraine, AI, energy security dominate final day of G20 discussions",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+  "ts": 1797377059,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
+  "ts": 1797376951,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+  "ts": 1797374447,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Americas",
   "t": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
   "d": "",
@@ -371,54 +426,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
-  "ts": 1797350407,
-  "s": "Al Jazeera · 15 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "More than 50 injured in explosion at concert in Colombia",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
-  "ts": 1797350006,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Colombia",
-  "la": 4.7,
-  "lo": -74.1
- },
- {
-  "c": "Americas",
-  "t": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss",
-  "ts": 1797349056,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Three people injured after planes clip tails at JFK airport in New York",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797339078,
-  "s": "BBC News · 15 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "South Africa's top court strikes down rape law in landmark ruling on consent",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797334372,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "South Africa",
-  "la": -26.2,
-  "lo": 28
  }
 ]
