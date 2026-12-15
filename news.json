@@ -1,5 +1,38 @@
 [
  {
+  "c": "Asia",
+  "t": "CCTV footage of teen suspects on subway before fatal attack on Chinese immi",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi?traffic_source=rss",
+  "ts": 1797368034,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Europe",
+  "t": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
+  "ts": 1797365066,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Europe",
+  "t": "Russia and Ukraine free 1,000 prisoners of war",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+  "ts": 1797364709,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Americas",
   "t": "US House Democrats lay out plan to renew Epstein investigation next year",
   "d": "",
@@ -275,6 +308,36 @@
  },
  {
   "c": "World",
+  "t": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
+  "ts": 1797350407,
+  "s": "Al Jazeera · 15 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "More than 50 injured in explosion at concert in Colombia",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+  "ts": 1797350006,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Colombia",
+  "la": 4.7,
+  "lo": -74.1
+ },
+ {
+  "c": "Americas",
+  "t": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss",
+  "ts": 1797349056,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
   "t": "Three people injured after planes clip tails at JFK airport in New York",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
@@ -326,6 +389,17 @@
   "lo": 28
  },
  {
+  "c": "Asia",
+  "t": "Massive search operation after mine explosion in West Bengal",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+  "ts": 1797333307,
+  "s": "BBC News · 15 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "Americas",
   "t": "US star Dionne Warwick, 86, announces retirement from performing",
   "d": "",
@@ -343,77 +417,5 @@
   "u": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
   "ts": 1797332417,
   "s": "BBC News · 15 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-  "ts": 1797330292,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "What's at stake as Trump and Xi meet for the fourth time this year?",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797324472,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Ghana's controversial anti-LGBT bill heads to president for approval",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797321188,
-  "s": "BBC News · 15 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "World leaders gather at Mar-a-Lago as G20 attention builds",
-  "d": "",
-  "s": "SBS News · 15 Dec 2026",
-  "u": "https://www.sbs.com.au/news/podcast-episode/world-leaders-gather-at-mar-a-lago-amid-g20-evening-news-bulletin-15-december-2026/cocpggk08",
-  "ts": 1797292800,
-  "p": "Mar-a-Lago, USA",
-  "la": 26.7,
-  "lo": -80
- },
- {
-  "c": "Europe",
-  "t": "UK troops dig trenches along Estonia’s border",
-  "d": "",
-  "s": "Anadolu Agency · 9 Dec 2026",
-  "ts": 1797289200,
-  "p": "Estonia",
-  "la": 58.6,
-  "lo": 25
- },
- {
-  "c": "Middle East",
-  "t": "Airspace closures add 68,600 flying hours for airlines",
-  "d": "",
-  "s": "Anadolu Agency · 9 Dec 2026",
-  "ts": 1797285600,
-  "p": "Gulf region",
-  "la": 27,
-  "lo": 50
- },
- {
-  "c": "Europe",
-  "t": "Serbia tightens security at military sites after factory blast",
-  "d": "",
-  "s": "Christian Science Monitor · 13 Dec 2026",
-  "u": "https://www.csmonitor.com/News-Briefs",
-  "ts": 1797282000,
-  "p": "Serbia",
-  "la": 44,
-  "lo": 21
  }
 ]
