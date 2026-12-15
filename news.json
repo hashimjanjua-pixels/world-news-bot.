@@ -1,5 +1,71 @@
 [
  {
+  "c": "Americas",
+  "t": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
+  "ts": 1797373421,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+  "ts": 1797372204,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Residents return to wrecked homes after deadly Serbia factory blast",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+  "ts": 1797372042,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
+  "c": "Europe",
+  "t": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
+  "ts": 1797371145,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Who’s in control of the Strait of Hormuz?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+  "ts": 1797370613,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Africa",
+  "t": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
+  "ts": 1797369895,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
   "c": "Asia",
   "t": "CCTV footage of teen suspects on subway before fatal attack on Chinese immi",
   "d": "",
@@ -354,68 +420,5 @@
   "p": "South Africa",
   "la": -26.2,
   "lo": 28
- },
- {
-  "c": "Asia",
-  "t": "Top court asks for Air India crash report to be submitted confidentially",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797334152,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Americas",
-  "t": "Venezuela pardons more than 1,000 people detained over political protests",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797333705,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "Venezuela",
-  "la": 10.5,
-  "lo": -66.9
- },
- {
-  "c": "Africa",
-  "t": "South Africa's poet laureate Wally Serote dies aged 82",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797333546,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "South Africa",
-  "la": -26.2,
-  "lo": 28
- },
- {
-  "c": "Asia",
-  "t": "Massive search operation after mine explosion in West Bengal",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-  "ts": 1797333307,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Americas",
-  "t": "US star Dionne Warwick, 86, announces retirement from performing",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797332889,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Oklahoma town reels after police force quits following violent traffic stop",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797332417,
-  "s": "BBC News · 15 Dec 2026"
  }
 ]
