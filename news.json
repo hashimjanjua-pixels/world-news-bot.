@@ -1,6 +1,69 @@
 [
  {
   "c": "Americas",
+  "t": "US House Democrats lay out plan to renew Epstein investigation next year",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
+  "ts": 1797364060,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
+  "ts": 1797363226,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Europe",
+  "t": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797363173,
+  "s": "BBC News · 15 Dec 2026",
+  "p": "Italy",
+  "la": 41.9,
+  "lo": 12.5
+ },
+ {
+  "c": "Americas",
+  "t": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
+  "ts": 1797361818,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss",
+  "ts": 1797360874,
+  "s": "Al Jazeera · 15 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+  "ts": 1797360719,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
   "t": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
@@ -20,6 +83,17 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797356523,
+  "s": "BBC News · 15 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
  },
  {
   "c": "Europe",
@@ -129,6 +203,14 @@
   "lo": 15.3
  },
  {
+  "c": "World",
+  "t": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+  "ts": 1797353341,
+  "s": "BBC News · 15 Dec 2026"
+ },
+ {
   "c": "Americas",
   "t": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
   "d": "",
@@ -181,6 +263,17 @@
   "s": "Al Jazeera · 15 Dec 2026"
  },
  {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
+  "ts": 1797350494,
+  "s": "Al Jazeera · 15 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "World",
   "t": "Three people injured after planes clip tails at JFK airport in New York",
   "d": "",
@@ -222,6 +315,28 @@
   "lo": -66.9
  },
  {
+  "c": "Africa",
+  "t": "South Africa's poet laureate Wally Serote dies aged 82",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797333546,
+  "s": "BBC News · 15 Dec 2026",
+  "p": "South Africa",
+  "la": -26.2,
+  "lo": 28
+ },
+ {
+  "c": "Americas",
+  "t": "US star Dionne Warwick, 86, announces retirement from performing",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797332889,
+  "s": "BBC News · 15 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "Oklahoma town reels after police force quits following violent traffic stop",
   "d": "",
@@ -250,6 +365,14 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Ghana's controversial anti-LGBT bill heads to president for approval",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797321188,
+  "s": "BBC News · 15 Dec 2026"
  },
  {
   "c": "World",
@@ -292,65 +415,5 @@
   "p": "Serbia",
   "la": 44,
   "lo": 21
- },
- {
-  "c": "Europe",
-  "t": "UN reports sharp rise in civilian casualties in Ukraine",
-  "d": "",
-  "s": "Christian Science Monitor · 12 Dec 2026",
-  "u": "https://www.csmonitor.com/News-Briefs",
-  "ts": 1797278400,
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Asia",
-  "t": "South Korea and Czech Republic press on with $17.5B nuclear project",
-  "d": "",
-  "s": "Anadolu Agency · 9 Dec 2026",
-  "ts": 1797274800,
-  "p": "South Korea",
-  "la": 37.5,
-  "lo": 127
- },
- {
-  "c": "Americas",
-  "t": "Ten rescued, 15 missing after fishing ship sinks off Brazil",
-  "d": "",
-  "s": "Reuters via The Star · 11 Dec 2026",
-  "u": "https://www.thestar.com.my/NEWS/latest?tag=World",
-  "ts": 1797271200,
-  "p": "Brazil coast",
-  "la": -30,
-  "lo": -49
- },
- {
-  "c": "Tech",
-  "t": "UN rights chief urges stronger oversight of AI",
-  "d": "",
-  "s": "Anadolu Agency · 9 Dec 2026",
-  "ts": 1797267600,
-  "p": "Geneva",
-  "la": 46.2,
-  "lo": 6.1
- },
- {
-  "c": "Business",
-  "t": "Belgium’s electricity imports hit a record high",
-  "d": "",
-  "s": "Anadolu Agency · 9 Dec 2026",
-  "ts": 1797264000,
-  "p": "Belgium",
-  "la": 50.8,
-  "lo": 4.4
- },
- {
-  "c": "Business",
-  "t": "Pakistan gold prices: today’s rates published",
-  "d": "",
-  "s": "Pakistan Observer · 15 Dec 2026",
-  "u": "https://pakobserver.net/gold-prices-in-pakistan-today-15-december-2026/",
-  "ts": 1797260400
  }
 ]
