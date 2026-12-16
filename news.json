@@ -1,5 +1,43 @@
 [
  {
+  "c": "World",
+  "t": "Beyond politics: Viral moments from this year’s G20 summit",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
+  "ts": 1797436034,
+  "s": "Al Jazeera · 16 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
+  "ts": 1797435772,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Gaza families struggle to survive winter as rain floods displacement tents",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
+  "ts": 1797434964,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "Khelif empowering a new generation of female boxers",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
+  "ts": 1797434720,
+  "s": "Al Jazeera · 16 Dec 2026"
+ },
+ {
   "c": "Americas",
   "t": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
   "d": "",
@@ -9,6 +47,28 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+  "ts": 1797433091,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Asia",
+  "t": "Papuan protesters clash with Indonesian police after deadly riots",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
+  "ts": 1797432908,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Indonesia",
+  "la": -6.2,
+  "lo": 106.8
  },
  {
   "c": "Americas",
@@ -360,65 +420,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Asia",
-  "t": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable?traffic_source=rss",
-  "ts": 1797407528,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Europe",
-  "t": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-  "ts": 1797406720,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "Brussels",
-  "la": 50.8,
-  "lo": 4.4
- },
- {
-  "c": "World",
-  "t": "AI is opening a new frontier of exploitation in the Global South",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
-  "ts": 1797406350,
-  "s": "Al Jazeera · 16 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
-  "d": "",
-  "u": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
-  "ts": 1797405897,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "World",
-  "t": "Should AI be shaped by faith?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
-  "ts": 1797405142,
-  "s": "Al Jazeera · 16 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "India coal mine blast death toll rises to 18",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-  "ts": 1797404111,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
  }
 ]
