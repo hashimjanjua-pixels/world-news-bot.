@@ -1,5 +1,60 @@
 [
  {
+  "c": "Americas",
+  "t": "US immigration agent charged over death of Alex Pretti still being sought",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+  "ts": 1797447202,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+  "ts": 1797447197,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+  "ts": 1797446804,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+  "ts": 1797445887,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Americas",
+  "t": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+  "ts": 1797445820,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Africa",
   "t": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
   "d": "",
@@ -20,6 +75,17 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797444629,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "Middle East",
@@ -360,68 +426,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "Middle East",
-  "t": "Iran says it has begun to break the US naval blockade: What are its options?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
-  "ts": 1797424578,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
-  "ts": 1797423026,
-  "s": "Al Jazeera · 16 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Indigenous protesters storm Indian state parliament",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
-  "ts": 1797422750,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Europe",
-  "t": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797420962,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Asia",
-  "t": "How EU-India trade deal will make chocolate and diamonds cheaper",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
-  "ts": 1797418522,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Asia",
-  "t": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
-  "ts": 1797418206,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Taiwan",
-  "la": 25,
-  "lo": 121.5
  }
 ]
