@@ -1,5 +1,35 @@
 [
  {
+  "c": "World",
+  "t": "Should AI be shaped by faith?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
+  "ts": 1797405142,
+  "s": "Al Jazeera · 16 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "India coal mine blast death toll rises to 18",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+  "ts": 1797404111,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Asia",
+  "t": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+  "ts": 1797403221,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
   "c": "Middle East",
   "t": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
   "d": "",
@@ -393,38 +423,5 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
- },
- {
-  "c": "Asia",
-  "t": "CCTV footage of teen suspects on subway before fatal attack on Chinese immi",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi?traffic_source=rss",
-  "ts": 1797368034,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Europe",
-  "t": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
-  "ts": 1797365066,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "Russia and Ukraine free 1,000 prisoners of war",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
-  "ts": 1797364709,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
