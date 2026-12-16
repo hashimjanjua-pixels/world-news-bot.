@@ -1,5 +1,49 @@
 [
  {
+  "c": "Americas",
+  "t": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797455983,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "Mexico",
+  "la": 19.4,
+  "lo": -99.1
+ },
+ {
+  "c": "Americas",
+  "t": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+  "ts": 1797454778,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+  "ts": 1797454226,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "Alaska says no criminality in same-name US Senate race investigation",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+  "ts": 1797453355,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Middle East",
   "t": "Israeli strike kills four UN peacekeepers in Syria: What we know",
   "d": "",
@@ -385,46 +429,5 @@
   "p": "France",
   "la": 48.9,
   "lo": 2.4
- },
- {
-  "c": "Asia",
-  "t": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
-  "ts": 1797430604,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Indonesia",
-  "la": -6.2,
-  "lo": 106.8
- },
- {
-  "c": "World",
-  "t": "Florida couple charged after pet raccoon kills baby at nursery",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797430086,
-  "s": "BBC News · 16 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-  "ts": 1797429847,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-  "ts": 1797427666,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "Haiti",
-  "la": 18.5,
-  "lo": -72.3
  }
 ]
