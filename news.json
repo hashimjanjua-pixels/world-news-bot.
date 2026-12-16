@@ -1,5 +1,35 @@
 [
  {
+  "c": "Middle East",
+  "t": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
+  "d": "",
+  "u": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
+  "ts": 1797402322,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Iraq",
+  "la": 33.3,
+  "lo": 44.4
+ },
+ {
+  "c": "World",
+  "t": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
+  "ts": 1797401791,
+  "s": "Al Jazeera · 16 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Death toll from India’s mine blast rises to at least 18",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+  "ts": 1797400338,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "Asia",
   "t": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
   "d": "",
@@ -396,38 +426,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "US House Democrats lay out plan to renew Epstein investigation next year",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
-  "ts": 1797364060,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
-  "ts": 1797363226,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Europe",
-  "t": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797363173,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "Italy",
-  "la": 41.9,
-  "lo": 12.5
  }
 ]
