@@ -1,5 +1,38 @@
 [
  {
+  "c": "Africa",
+  "t": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+  "ts": 1797445422,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "South Africa",
+  "la": -26.2,
+  "lo": 28
+ },
+ {
+  "c": "Middle East",
+  "t": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+  "ts": 1797445352,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+  "ts": 1797443533,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "Americas",
   "t": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
   "d": "",
@@ -390,35 +423,5 @@
   "p": "Taiwan",
   "la": 25,
   "lo": 121.5
- },
- {
-  "c": "Asia",
-  "t": "Tribal protesters demanding land and jobs storm India state parliament",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-  "ts": 1797415367,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Europe",
-  "t": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-  "ts": 1797415356,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "World",
-  "t": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
-  "ts": 1797415310,
-  "s": "Al Jazeera · 16 Dec 2026"
  }
 ]
