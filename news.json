@@ -1,5 +1,90 @@
 [
  {
+  "c": "Americas",
+  "t": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797433564,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+  "ts": 1797432641,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Cuba",
+  "la": 23.1,
+  "lo": -82.4
+ },
+ {
+  "c": "Asia",
+  "t": "Why has Australia sold half of its gold reserves?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
+  "ts": 1797431681,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
+  "c": "Americas",
+  "t": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters?traffic_source=rss",
+  "ts": 1797431656,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+  "ts": 1797431159,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Europe",
+  "t": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797430916,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "France",
+  "la": 48.9,
+  "lo": 2.4
+ },
+ {
+  "c": "Asia",
+  "t": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+  "ts": 1797430604,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Indonesia",
+  "la": -6.2,
+  "lo": 106.8
+ },
+ {
+  "c": "World",
+  "t": "Florida couple charged after pet raccoon kills baby at nursery",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797430086,
+  "s": "BBC News · 16 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
   "d": "",
@@ -335,90 +420,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "Asia",
-  "t": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-  "ts": 1797403221,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "Middle East",
-  "t": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
-  "d": "",
-  "u": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
-  "ts": 1797402322,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
- },
- {
-  "c": "World",
-  "t": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
-  "ts": 1797401791,
-  "s": "Al Jazeera · 16 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797401353,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Asia",
-  "t": "Death toll from India’s mine blast rises to at least 18",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
-  "ts": 1797400338,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Asia",
-  "t": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
-  "ts": 1797397781,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Americas",
-  "t": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
-  "ts": 1797396845,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Colombia",
-  "la": 4.7,
-  "lo": -74.1
- },
- {
-  "c": "Americas",
-  "t": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-  "ts": 1797396541,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Haiti",
-  "la": 18.5,
-  "lo": -72.3
  }
 ]
