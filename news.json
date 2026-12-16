@@ -1,5 +1,46 @@
 [
  {
+  "c": "Europe",
+  "t": "G20 exposes rifts between Trump and allies on Russia",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+  "ts": 1797385467,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "Europe",
+  "t": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+  "ts": 1797384940,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
+  "ts": 1797382537,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "Former Spanish interior minister sentenced to 12 years in corruption case",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
+  "ts": 1797381123,
+  "s": "Al Jazeera · 16 Dec 2026"
+ },
+ {
   "c": "Africa",
   "t": "How is Sudan’s war testing regional alliances?",
   "d": "",
@@ -385,46 +426,5 @@
   "p": "Haiti",
   "la": 18.5,
   "lo": -72.3
- },
- {
-  "c": "Africa",
-  "t": "Belgium confirms raids on houses linked to DR Congo president",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-  "ts": 1797353357,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
- },
- {
-  "c": "World",
-  "t": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-  "ts": 1797353341,
-  "s": "BBC News · 15 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
-  "ts": 1797353029,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Canada",
-  "la": 45.4,
-  "lo": -75.7
- },
- {
-  "c": "Americas",
-  "t": "Stellantis cuts North American production amid vehicle backlog",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss",
-  "ts": 1797352342,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Canada",
-  "la": 45.4,
-  "lo": -75.7
  }
 ]
