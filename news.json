@@ -1,5 +1,46 @@
 [
  {
+  "c": "Asia",
+  "t": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+  "ts": 1797397781,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Americas",
+  "t": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
+  "ts": 1797396845,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Colombia",
+  "la": 4.7,
+  "lo": -74.1
+ },
+ {
+  "c": "Americas",
+  "t": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+  "ts": 1797396541,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Haiti",
+  "la": 18.5,
+  "lo": -72.3
+ },
+ {
+  "c": "World",
+  "t": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+  "ts": 1797396240,
+  "s": "Al Jazeera · 16 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
   "d": "",
@@ -302,6 +343,17 @@
   "lo": 51.4
  },
  {
+  "c": "Europe",
+  "t": "Russia and Ukraine begin largest prisoner exchange of the war",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797370358,
+  "s": "BBC News · 15 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Africa",
   "t": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
   "d": "",
@@ -377,54 +429,5 @@
   "p": "Italy",
   "la": 41.9,
   "lo": 12.5
- },
- {
-  "c": "Americas",
-  "t": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
-  "ts": 1797361818,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss",
-  "ts": 1797360874,
-  "s": "Al Jazeera · 15 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
-  "ts": 1797360719,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
-  "ts": 1797359303,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797357763,
-  "s": "BBC News · 15 Dec 2026"
  }
 ]
