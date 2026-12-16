@@ -1,5 +1,71 @@
 [
  {
+  "c": "Middle East",
+  "t": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+  "ts": 1797438050,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+  "ts": 1797437723,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "International coalition appeals to church leaders to act on Palestine",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+  "ts": 1797437651,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli forces raid school, detain students in occupied West Bank",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+  "ts": 1797437263,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797436932,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "US states seek moratorium on AI development without safeguards",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+  "ts": 1797436541,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "Beyond politics: Viral moments from this year’s G20 summit",
   "d": "",
@@ -69,6 +135,17 @@
   "p": "Indonesia",
   "la": -6.2,
   "lo": 106.8
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli fire hits UN post in Syria, UN sources say two killed",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+  "ts": 1797432796,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
  },
  {
   "c": "Americas",
@@ -343,82 +420,5 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
- },
- {
-  "c": "Middle East",
-  "t": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
-  "ts": 1797413169,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Europe",
-  "t": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
-  "ts": 1797412313,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "Mapping the growing threats facing mosques across the US",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
-  "ts": 1797411393,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
-  "ts": 1797409027,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Genocide is Israel’s crime, not Netanyahu’s alone",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
-  "ts": 1797408115,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Asia",
-  "t": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
-  "ts": 1797407651,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Southeast Asia",
-  "la": 13.8,
-  "lo": 100.5
- },
- {
-  "c": "Middle East",
-  "t": "How Europe’s Palestine allies have moved to normalise ties with Israel",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
-  "ts": 1797407567,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
