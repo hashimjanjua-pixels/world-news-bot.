@@ -1,5 +1,68 @@
 [
  {
+  "c": "Americas",
+  "t": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+  "ts": 1797409027,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Genocide is Israel’s crime, not Netanyahu’s alone",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
+  "ts": 1797408115,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Asia",
+  "t": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
+  "ts": 1797407651,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Southeast Asia",
+  "la": 13.8,
+  "lo": 100.5
+ },
+ {
+  "c": "Middle East",
+  "t": "How Europe’s Palestine allies have moved to normalise ties with Israel",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
+  "ts": 1797407567,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Asia",
+  "t": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable?traffic_source=rss",
+  "ts": 1797407528,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "World",
+  "t": "AI is opening a new frontier of exploitation in the Global South",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
+  "ts": 1797406350,
+  "s": "Al Jazeera · 16 Dec 2026"
+ },
+ {
   "c": "World",
   "t": "Should AI be shaped by faith?",
   "d": "",
@@ -357,71 +420,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "US immigration agent who shot Alex Pretti charged with second-degree murder",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
-  "ts": 1797372204,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Residents return to wrecked homes after deadly Serbia factory blast",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
-  "ts": 1797372042,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Serbia",
-  "la": 44.8,
-  "lo": 20.5
- },
- {
-  "c": "Europe",
-  "t": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
-  "ts": 1797371145,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Who’s in control of the Strait of Hormuz?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
-  "ts": 1797370613,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Europe",
-  "t": "Russia and Ukraine begin largest prisoner exchange of the war",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797370358,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Africa",
-  "t": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
-  "ts": 1797369895,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
