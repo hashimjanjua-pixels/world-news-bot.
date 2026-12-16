@@ -1,6 +1,36 @@
 [
  {
   "c": "Europe",
+  "t": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+  "ts": 1797394897,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Americas",
+  "t": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
+  "ts": 1797392914,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "IPL vs PSL live: Player auctions, withdrawals, signings, salaries, teams",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/liveblog/2026/12/16/ipl-vs-psl-live-player-auctions-withdrawals-signings-salaries-teams?traffic_source=rss",
+  "ts": 1797392700,
+  "s": "Al Jazeera · 16 Dec 2026"
+ },
+ {
+  "c": "Europe",
   "t": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
   "d": "",
   "u": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
@@ -396,38 +426,5 @@
   "u": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
   "ts": 1797357763,
   "s": "BBC News · 15 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-  "ts": 1797356732,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797356523,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "Russia and Ukraine begin largest prisoner exchange of the war",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797356291,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
