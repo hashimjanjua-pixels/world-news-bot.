@@ -1,6 +1,17 @@
 [
  {
   "c": "Middle East",
+  "t": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+  "ts": 1797439573,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
   "t": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
   "d": "",
   "u": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
@@ -72,6 +83,17 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
   "ts": 1797436034,
   "s": "Al Jazeera · 16 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+  "ts": 1797435964,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "Middle East",
@@ -394,28 +416,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
   "ts": 1797414524,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Asia",
-  "t": "Japan’s yen continues slide, nearing low that triggered intervention",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
-  "ts": 1797414249,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Japan",
-  "la": 35.7,
-  "lo": 139.7
- },
- {
-  "c": "Europe",
-  "t": "Why have sanctions failed to make Iran and Russia back down?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
-  "ts": 1797414207,
   "s": "Al Jazeera · 16 Dec 2026",
   "p": "Russia",
   "la": 55.7,
