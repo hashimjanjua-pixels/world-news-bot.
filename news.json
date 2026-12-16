@@ -1,5 +1,38 @@
 [
  {
+  "c": "Europe",
+  "t": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+  "ts": 1797429847,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Americas",
+  "t": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+  "ts": 1797427666,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "Haiti",
+  "la": 18.5,
+  "lo": -72.3
+ },
+ {
+  "c": "Middle East",
+  "t": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+  "ts": 1797426587,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Americas",
   "t": "‘Killer bread’: How aluminium flakes triggered sliced loaves recall in US",
   "d": "",
@@ -113,6 +146,17 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
+ },
+ {
+  "c": "Europe",
+  "t": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+  "ts": 1797415356,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
  },
  {
   "c": "World",
@@ -244,6 +288,17 @@
   "lo": 77.2
  },
  {
+  "c": "Europe",
+  "t": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+  "ts": 1797406720,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "Brussels",
+  "la": 50.8,
+  "lo": 4.4
+ },
+ {
   "c": "World",
   "t": "AI is opening a new frontier of exploitation in the Global South",
   "d": "",
@@ -312,6 +367,17 @@
   "s": "Al Jazeera · 16 Dec 2026"
  },
  {
+  "c": "Middle East",
+  "t": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797401353,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Asia",
   "t": "Death toll from India’s mine blast rises to at least 18",
   "d": "",
@@ -354,65 +420,5 @@
   "p": "Haiti",
   "la": 18.5,
   "lo": -72.3
- },
- {
-  "c": "World",
-  "t": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
-  "ts": 1797396240,
-  "s": "Al Jazeera · 16 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-  "ts": 1797394897,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
-  "ts": 1797392914,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "IPL vs PSL live: Player auctions, withdrawals, signings, salaries, teams",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/liveblog/2026/12/16/ipl-vs-psl-live-player-auctions-withdrawals-signings-salaries-teams?traffic_source=rss",
-  "ts": 1797392700,
-  "s": "Al Jazeera · 16 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
-  "ts": 1797391446,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "France",
-  "la": 48.9,
-  "lo": 2.4
- },
- {
-  "c": "Americas",
-  "t": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
-  "ts": 1797390385,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
