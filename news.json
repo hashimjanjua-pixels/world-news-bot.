@@ -1,5 +1,38 @@
 [
  {
+  "c": "Africa",
+  "t": "How is Sudan’s war testing regional alliances?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+  "ts": 1797379862,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Europe",
+  "t": "Apartment evictions spark violent clashes in Berlin",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
+  "ts": 1797379353,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Germany",
+  "la": 52.5,
+  "lo": 13.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+  "ts": 1797379200,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Middle East",
   "t": "Protesters target British company with links to Israeli arms firm",
   "d": "",
@@ -228,6 +261,14 @@
   "lo": -77
  },
  {
+  "c": "World",
+  "t": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797357763,
+  "s": "BBC News · 15 Dec 2026"
+ },
+ {
   "c": "Americas",
   "t": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
   "d": "",
@@ -385,46 +426,5 @@
   "p": "Canada",
   "la": 45.4,
   "lo": -75.7
- },
- {
-  "c": "Europe",
-  "t": "Russia and Ukraine conduct largest prisoner swap of war",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
-  "ts": 1797351497,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
-  "ts": 1797351160,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "Planes collide at JFK Airport, injuring three",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
-  "ts": 1797350783,
-  "s": "Al Jazeera · 15 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
-  "ts": 1797350494,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
