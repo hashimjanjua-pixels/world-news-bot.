@@ -1,5 +1,27 @@
 [
  {
+  "c": "Europe",
+  "t": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+  "ts": 1797412313,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Americas",
+  "t": "Mapping the growing threats facing mosques across the US",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
+  "ts": 1797411393,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Americas",
   "t": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
   "d": "",
@@ -61,6 +83,17 @@
   "u": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
   "ts": 1797406350,
   "s": "Al Jazeera · 16 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
+  "d": "",
+  "u": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
+  "ts": 1797405897,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
  },
  {
   "c": "World",
@@ -387,38 +420,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
-  "ts": 1797376951,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
-  "ts": 1797374447,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
-  "ts": 1797373421,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
