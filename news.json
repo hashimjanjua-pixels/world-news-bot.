@@ -1,6 +1,39 @@
 [
  {
   "c": "Europe",
+  "t": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
+  "ts": 1797386962,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss",
+  "ts": 1797386834,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Asia",
+  "t": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+  "ts": 1797386176,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
+  "c": "Europe",
   "t": "G20 exposes rifts between Trump and allies on Russia",
   "d": "",
   "u": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
@@ -393,38 +426,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "Americas",
-  "t": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
-  "ts": 1797354483,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "AfD premier plans office to organise 'remigration' from eastern German state",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-  "ts": 1797354158,
-  "s": "BBC News · 15 Dec 2026",
-  "p": "Germany",
-  "la": 52.5,
-  "lo": 13.4
- },
- {
-  "c": "Americas",
-  "t": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
-  "ts": 1797353691,
-  "s": "Al Jazeera · 15 Dec 2026",
-  "p": "Haiti",
-  "la": 18.5,
-  "lo": -72.3
  }
 ]
