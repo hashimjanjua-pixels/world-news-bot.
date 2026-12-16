@@ -1,5 +1,16 @@
 [
  {
+  "c": "Europe",
+  "t": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797420962,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Asia",
   "t": "How EU-India trade deal will make chocolate and diamonds cheaper",
   "d": "",
@@ -409,16 +420,5 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
- },
- {
-  "c": "Europe",
-  "t": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-  "ts": 1797384940,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
