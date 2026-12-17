@@ -1,5 +1,27 @@
 [
  {
+  "c": "Europe",
+  "t": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
+  "ts": 1797519441,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Brussels",
+  "la": 50.8,
+  "lo": 4.4
+ },
+ {
+  "c": "Middle East",
+  "t": "US Air Force officer first to be discharged for opposing Iran war",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
+  "ts": 1797518870,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Middle East",
   "t": "Kataib Hezbollah fighters leave central Iraq after order",
   "d": "",
@@ -272,6 +294,17 @@
  },
  {
   "c": "Africa",
+  "t": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797504900,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Africa",
   "t": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
@@ -384,35 +417,5 @@
   "p": "Nigeria",
   "la": 9.1,
   "lo": 7.5
- },
- {
-  "c": "Americas",
-  "t": "Trump vetoes Epstein files bill: What happens next?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
-  "ts": 1797499375,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "High-speed chase uncovers $200m in stolen Nvidia chips",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
-  "ts": 1797499246,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Israel’s new cabinet promises change. What have members said on Palestine?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
-  "ts": 1797498441,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
