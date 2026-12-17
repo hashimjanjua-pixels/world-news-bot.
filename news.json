@@ -1,5 +1,27 @@
 [
  {
+  "c": "Americas",
+  "t": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+  "ts": 1797475850,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Venezuela",
+  "la": 10.5,
+  "lo": -66.9
+ },
+ {
+  "c": "Europe",
+  "t": "France’s top court rejects Marine Le Pen’s graft case challenge",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+  "ts": 1797474651,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "France",
+  "la": 48.9,
+  "lo": 2.4
+ },
+ {
   "c": "Europe",
   "t": "Far-right Tommy Robinson avoids jail for harassing journalists",
   "d": "",
@@ -404,27 +426,5 @@
   "p": "Cuba",
   "la": 23.1,
   "lo": -82.4
- },
- {
-  "c": "Middle East",
-  "t": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-  "ts": 1797439573,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-  "ts": 1797438050,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
