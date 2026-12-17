@@ -1,5 +1,54 @@
 [
  {
+  "c": "World",
+  "t": "Massive fire engulfs Texas petrochemical plant",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss",
+  "ts": 1797490582,
+  "s": "Al Jazeera · 17 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Pre-schooler tempts fate with 100 kilogram pet python",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss",
+  "ts": 1797489801,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Indonesia",
+  "la": -6.2,
+  "lo": 106.8
+ },
+ {
+  "c": "Asia",
+  "t": "Asian stock markets climb amid renewed faith in AI boom",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
+  "ts": 1797489648,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Taiwan",
+  "la": 25,
+  "lo": 121.5
+ },
+ {
+  "c": "World",
+  "t": "Tunisia is in revolt again, but this time it is different",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
+  "ts": 1797488733,
+  "s": "Al Jazeera · 17 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
+  "ts": 1797487194,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Middle East",
   "t": "Why are the Houthis targeting Yemen’s coastguard?",
   "d": "",
@@ -374,60 +423,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Americas",
-  "t": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
-  "ts": 1797454778,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
-  "ts": 1797454226,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "Alaska says no criminality in same-name US Senate race investigation",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
-  "ts": 1797453355,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-  "ts": 1797451732,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
-  "ts": 1797451499,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
