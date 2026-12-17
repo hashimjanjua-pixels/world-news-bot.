@@ -1,6 +1,69 @@
 [
  {
   "c": "Middle East",
+  "t": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+  "ts": 1797539224,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Gulf region",
+  "la": 24.7,
+  "lo": 46.7
+ },
+ {
+  "c": "Asia",
+  "t": "India and the EU sign landmark free trade agreement",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+  "ts": 1797539211,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Americas",
+  "t": "Congress overrides Trump’s Epstein files veto: What happens next?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+  "ts": 1797539211,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
+  "ts": 1797538952,
+  "s": "Al Jazeera · 17 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+  "ts": 1797538907,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Iranian FM visits western Africa to build trade and security relations",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+  "ts": 1797538831,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
   "t": "Iran attacks most tankers in single day since start of war",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
@@ -351,62 +414,5 @@
   "p": "Brazil",
   "la": -15.8,
   "lo": -47.9
- },
- {
-  "c": "World",
-  "t": "A Model Predator",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
-  "ts": 1797512400,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Teacher fined for taping children's mouths in Swedish preschool class",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797512151,
-  "s": "BBC News · 17 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
-  "ts": 1797511964,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-  "ts": 1797510624,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "‘Streets on fire’: Political violence grips Israel for another night",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-  "ts": 1797510436,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Europe",
-  "t": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
-  "ts": 1797510337,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Brussels",
-  "la": 50.8,
-  "lo": 4.4
  }
 ]
