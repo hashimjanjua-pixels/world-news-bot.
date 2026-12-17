@@ -1,5 +1,27 @@
 [
  {
+  "c": "Africa",
+  "t": "Nigeria hit by nationwide blackout after power grid collapse",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797495212,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Asia",
+  "t": "Death toll rises to 33 in India coal mine explosion",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
+  "ts": 1797492563,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "World",
   "t": "Massive fire engulfs Texas petrochemical plant",
   "d": "",
@@ -69,6 +91,17 @@
   "p": "Iraq",
   "la": 33.3,
   "lo": 44.4
+ },
+ {
+  "c": "Europe",
+  "t": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797484435,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
  },
  {
   "c": "Americas",
@@ -296,6 +329,17 @@
   "lo": 35.2
  },
  {
+  "c": "Americas",
+  "t": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797466693,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Middle East",
   "t": "Another miserable night in Gaza",
   "d": "",
@@ -379,49 +423,5 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
- },
- {
-  "c": "Americas",
-  "t": "US Supreme Court to review E Jean Carroll judgement against Trump",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797457842,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Google agrees to $1bn settlement over AI use in schools",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
-  "ts": 1797457719,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797455983,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "Mexico",
-  "la": 19.4,
-  "lo": -99.1
- },
- {
-  "c": "Middle East",
-  "t": "Pentagon approves first conscientious objector discharge of the Iran war",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-  "ts": 1797455050,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
