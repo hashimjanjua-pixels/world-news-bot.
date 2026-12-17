@@ -1,5 +1,27 @@
 [
  {
+  "c": "Americas",
+  "t": "US deputy ambassador to UN departs, leaving looming leadership gap",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+  "ts": 1797540258,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+  "ts": 1797539955,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Middle East",
   "t": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
   "d": "",
@@ -64,6 +86,17 @@
  },
  {
   "c": "Middle East",
+  "t": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
+  "ts": 1797538270,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Gulf region",
+  "la": 24.7,
+  "lo": 46.7
+ },
+ {
+  "c": "Middle East",
   "t": "Iran attacks most tankers in single day since start of war",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
@@ -72,6 +105,14 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
+ },
+ {
+  "c": "World",
+  "t": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
+  "ts": 1797536233,
+  "s": "Al Jazeera · 17 Dec 2026"
  },
  {
   "c": "World",
@@ -373,46 +414,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "World",
-  "t": "Pilots were warned of bad weather before fatal Florida jet crash",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797515549,
-  "s": "BBC News · 17 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797514058,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Europe",
-  "t": "EU announces record $2bn fine against TikTok for ‘addictive design’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
-  "ts": 1797513628,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Brussels",
-  "la": 50.8,
-  "lo": 4.4
- },
- {
-  "c": "Americas",
-  "t": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
-  "ts": 1797512860,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Brazil",
-  "la": -15.8,
-  "lo": -47.9
  }
 ]
