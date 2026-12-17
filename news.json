@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "Why are the Houthis targeting Yemen’s coastguard?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+  "ts": 1797486054,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
+  "ts": 1797485483,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Iraq",
+  "la": 33.3,
+  "lo": 44.4
+ },
+ {
   "c": "Americas",
   "t": "Trump vetoes Epstein Bill",
   "d": "",
@@ -407,24 +429,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
-  "ts": 1797450835,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "New York AG probes Nvidia board on CEO’s affair",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-  "ts": 1797449092,
-  "s": "Al Jazeera · 16 Dec 2026"
  }
 ]
