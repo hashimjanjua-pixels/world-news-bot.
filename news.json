@@ -1,5 +1,76 @@
 [
  {
+  "c": "Americas",
+  "t": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+  "ts": 1797526308,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Venezuela",
+  "la": 10.5,
+  "lo": -66.9
+ },
+ {
+  "c": "Africa",
+  "t": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
+  "ts": 1797526234,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Africa",
+  "t": "Nigeria hit by nationwide blackout after power grid collapse",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797526148,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "World",
+  "t": "Landslide in Peru’s Andean region kills at least 13",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+  "ts": 1797525788,
+  "s": "Al Jazeera · 17 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+  "ts": 1797525737,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "Five countries to receive first ever payouts from UN climate fund",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797525514,
+  "s": "BBC News · 17 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Democrats vow to override Trump’s veto of Epstein files bill",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+  "ts": 1797524852,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "Former Kosovo prime minister slaps lawmaker in parliament",
   "d": "",
@@ -343,79 +414,5 @@
   "p": "Nigeria",
   "la": 9.1,
   "lo": 7.5
- },
- {
-  "c": "Africa",
-  "t": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
-  "ts": 1797504548,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
- },
- {
-  "c": "Asia",
-  "t": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
-  "ts": 1797504089,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Middle East",
-  "t": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
-  "ts": 1797502974,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Filipino senator casts decisive vote in Sara Duterte impeachment",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
-  "ts": 1797502852,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-  "ts": 1797502838,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Americas",
-  "t": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797502368,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-  "ts": 1797502211,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
