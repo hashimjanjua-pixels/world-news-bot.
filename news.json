@@ -1,6 +1,36 @@
 [
  {
   "c": "Americas",
+  "t": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797544312,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+  "ts": 1797542313,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "At least 13 killed by mudslide in Peruvian Andes",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797540667,
+  "s": "BBC News · 17 Dec 2026"
+ },
+ {
+  "c": "Americas",
   "t": "US deputy ambassador to UN departs, leaving looming leadership gap",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
@@ -287,6 +317,17 @@
   "s": "Al Jazeera · 17 Dec 2026"
  },
  {
+  "c": "Middle East",
+  "t": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797522952,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Europe",
   "t": "Sicily to offer €500 a month to stop young people leaving",
   "d": "",
@@ -373,46 +414,5 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
- },
- {
-  "c": "Europe",
-  "t": "UK’s Burnham announces plan to replace House of Lords with elected senate",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
-  "ts": 1797517608,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Middle East",
-  "t": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
-  "ts": 1797516803,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-  "ts": 1797516228,
-  "s": "BBC News · 17 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "LIVE: Congress to vote as Trump pledges repeated vetoes of Epstein bills",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
-  "ts": 1797516016,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
