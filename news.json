@@ -1,6 +1,28 @@
 [
  {
   "c": "Middle East",
+  "t": "Kataib Hezbollah fighters leave central Iraq after order",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
+  "ts": 1797517907,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Europe",
+  "t": "UK’s Burnham announces plan to replace House of Lords with elected senate",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
+  "ts": 1797517608,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Middle East",
   "t": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
@@ -20,6 +42,25 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Pilots were warned of bad weather before fatal Florida jet crash",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797515549,
+  "s": "BBC News · 17 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797514058,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
  },
  {
   "c": "Europe",
@@ -334,6 +375,17 @@
   "lo": 121
  },
  {
+  "c": "Africa",
+  "t": "Nigeria hit by nationwide blackout after power grid collapse",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797500019,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
   "c": "Americas",
   "t": "Trump vetoes Epstein files bill: What happens next?",
   "d": "",
@@ -362,57 +414,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Philippine Senate votes to impeach VP Sarah Duterte",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
-  "ts": 1797498256,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797496655,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
- },
- {
-  "c": "Americas",
-  "t": "Trump defends decision to veto Epstein bill",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
-  "ts": 1797496630,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-  "ts": 1797496506,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "US House rejects $1.15 trillion defence bill for third time",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
-  "ts": 1797496113,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
