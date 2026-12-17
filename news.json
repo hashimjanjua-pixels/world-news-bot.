@@ -1,5 +1,27 @@
 [
  {
+  "c": "Asia",
+  "t": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
+  "ts": 1797481786,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "South Korea",
+  "la": 37.5,
+  "lo": 127
+ },
+ {
+  "c": "Middle East",
+  "t": "Arabs bear the brunt of anti-govt protests in Israel",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+  "ts": 1797481038,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Europe",
   "t": "PSG beat Sundowns to retain Intercontinental Cup title",
   "d": "",
@@ -64,6 +86,17 @@
   "p": "United Kingdom",
   "la": 51.5,
   "lo": -0.1
+ },
+ {
+  "c": "Asia",
+  "t": "Former Bachelor Australia star pleads guilty to strangling wife",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797472849,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
  },
  {
   "c": "World",
@@ -396,38 +429,5 @@
   "p": "United Kingdom",
   "la": 51.5,
   "lo": -0.1
- },
- {
-  "c": "Americas",
-  "t": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
-  "ts": 1797445820,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Africa",
-  "t": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
-  "ts": 1797445422,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "South Africa",
-  "la": -26.2,
-  "lo": 28
- },
- {
-  "c": "Middle East",
-  "t": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
-  "ts": 1797445352,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
