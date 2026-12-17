@@ -1,5 +1,38 @@
 [
  {
+  "c": "Europe",
+  "t": "PSG beat Sundowns to retain Intercontinental Cup title",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
+  "ts": 1797479326,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "France",
+  "la": 48.9,
+  "lo": 2.4
+ },
+ {
+  "c": "Asia",
+  "t": "India and EU sign trade deal covering 2 billion people",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+  "ts": 1797478509,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Europe",
+  "t": "BBC to be funded by all UK households under reduced TV licence fee",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+  "ts": 1797477644,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
   "c": "Americas",
   "t": "Venezuelan shot by ICE sentenced to time served, faces deportation",
   "d": "",
@@ -61,6 +94,17 @@
   "p": "Iraq",
   "la": 33.3,
   "lo": 44.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+  "ts": 1797469252,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
  },
  {
   "c": "Europe",
@@ -385,46 +429,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797444629,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
-  "ts": 1797443533,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Florida couple charged after pet raccoon kills baby at nursery",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797443166,
-  "s": "BBC News · 16 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797443134,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "Cuba",
-  "la": 23.1,
-  "lo": -82.4
  }
 ]
