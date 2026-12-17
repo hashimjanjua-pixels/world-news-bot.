@@ -1,5 +1,57 @@
 [
  {
+  "c": "Asia",
+  "t": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797532574,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "World",
+  "t": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+  "ts": 1797532095,
+  "s": "Al Jazeera · 17 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Qatar grant aims to ease Gaza’s fuel crisis",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+  "ts": 1797531435,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "Why did Donald Trump veto the Epstein files transparency bill?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+  "ts": 1797530984,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
+  "ts": 1797530848,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Middle East",
   "t": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
   "d": "",
@@ -359,60 +411,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Europe",
-  "t": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797506577,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Asia",
-  "t": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797506414,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "Philippines",
-  "la": 14.6,
-  "lo": 121
- },
- {
-  "c": "Americas",
-  "t": "What's in the new Epstein bill and why is Trump trying to block it?",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-  "ts": 1797505160,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797505094,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
-  "ts": 1797505082,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Spain",
-  "la": 40.4,
-  "lo": -3.7
  }
 ]
