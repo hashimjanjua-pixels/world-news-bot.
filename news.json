@@ -1,6 +1,28 @@
 [
  {
   "c": "Americas",
+  "t": "Trump blasts Congress for overriding his Epstein files bill",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+  "ts": 1797545789,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797545582,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Spain",
+  "la": 40.4,
+  "lo": -3.7
+ },
+ {
+  "c": "Americas",
   "t": "New Epstein files bill becomes law after US Congress overrides Trump veto",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
@@ -9,6 +31,14 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+  "ts": 1797543978,
+  "s": "Al Jazeera · 17 Dec 2026"
  },
  {
   "c": "Americas",
@@ -381,38 +411,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "US Air Force officer first to be discharged for opposing Iran war",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-  "ts": 1797518870,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Asia",
-  "t": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797518540,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Middle East",
-  "t": "Kataib Hezbollah fighters leave central Iraq after order",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
-  "ts": 1797517907,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
