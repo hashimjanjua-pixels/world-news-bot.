@@ -1,5 +1,57 @@
 [
  {
+  "c": "World",
+  "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+  "ts": 1797508596,
+  "s": "BBC News · 17 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
+  "ts": 1797507745,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Europe",
+  "t": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797506577,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Asia",
+  "t": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797506414,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Philippines",
+  "la": 14.6,
+  "lo": 121
+ },
+ {
+  "c": "Americas",
+  "t": "What's in the new Epstein bill and why is Trump trying to block it?",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+  "ts": 1797505160,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Europe",
   "t": "Police search Spain’s Vox party offices as part of EU probe into fraud",
   "d": "",
@@ -362,57 +414,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "Trump vetoes Epstein Bill",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
-  "ts": 1797484155,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Trump vetoes Epstein files bill minutes before deadline",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797484035,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "California police recover $200m in stolen Nvidia chips in freeway chase",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
-  "ts": 1797483679,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Former marine extradited to US over China pilot training allegations",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
-  "ts": 1797482858,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Middle East",
-  "t": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-  "ts": 1797482582,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
