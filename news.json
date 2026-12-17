@@ -1,5 +1,35 @@
 [
  {
+  "c": "Americas",
+  "t": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+  "ts": 1797502211,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+  "ts": 1797502049,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "Algeria rules out hosting AFCON 2028 or women’s tournament in blow to CAF",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/17/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf?traffic_source=rss",
+  "ts": 1797501575,
+  "s": "Al Jazeera · 17 Dec 2026"
+ },
+ {
   "c": "Asia",
   "t": "Philippines votes to impeach Vice President Sara Duterte",
   "d": "",
@@ -216,6 +246,17 @@
   "lo": 77.2
  },
  {
+  "c": "Asia",
+  "t": "Former fighter pilot extradited from Australia to face charges in US",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797487508,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
   "c": "Americas",
   "t": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
   "d": "",
@@ -301,6 +342,17 @@
   "lo": 116.4
  },
  {
+  "c": "Middle East",
+  "t": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+  "ts": 1797482582,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Asia",
   "t": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
   "d": "",
@@ -365,57 +417,5 @@
   "p": "Venezuela",
   "la": 10.5,
   "lo": -66.9
- },
- {
-  "c": "Europe",
-  "t": "France’s top court rejects Marine Le Pen’s graft case challenge",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
-  "ts": 1797474651,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "France",
-  "la": 48.9,
-  "lo": 2.4
- },
- {
-  "c": "Europe",
-  "t": "Far-right Tommy Robinson avoids jail for harassing journalists",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
-  "ts": 1797474035,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Asia",
-  "t": "Former Bachelor Australia star pleads guilty to strangling wife",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797472849,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "World",
-  "t": "Security Council fails to break deadlock over next UN secretary-general",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
-  "ts": 1797472130,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Argentina suspends 2027 primaries, boosting Milei’s reelection prospects",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
-  "ts": 1797470692,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Argentina",
-  "la": -34.6,
-  "lo": -58.4
  }
 ]
