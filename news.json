@@ -1,5 +1,68 @@
 [
  {
+  "c": "Middle East",
+  "t": "Israeli attack on UN troops raises questions over Syria mission",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+  "ts": 1797467067,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+  "ts": 1797467045,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Outrage after Israeli strike on UN facility in Syria kills four",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+  "ts": 1797466868,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Another miserable night in Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+  "ts": 1797466072,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+  "ts": 1797465600,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "World",
+  "t": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+  "ts": 1797465518,
+  "s": "Al Jazeera · 16 Dec 2026"
+ },
+ {
   "c": "Africa",
   "t": "US to end temporary legal status for Sudan despite humanitarian disaster",
   "d": "",
@@ -359,69 +422,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
   "ts": 1797435772,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Gaza families struggle to survive winter as rain floods displacement tents",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
-  "ts": 1797434964,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Khelif empowering a new generation of female boxers",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
-  "ts": 1797434720,
-  "s": "Al Jazeera · 16 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797433564,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
-  "ts": 1797433091,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Asia",
-  "t": "Papuan protesters clash with Indonesian police after deadly riots",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
-  "ts": 1797432908,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Indonesia",
-  "la": -6.2,
-  "lo": 106.8
- },
- {
-  "c": "Middle East",
-  "t": "Israeli fire hits UN post in Syria, UN sources say two killed",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-  "ts": 1797432796,
   "s": "Al Jazeera · 16 Dec 2026",
   "p": "Israel",
   "la": 31.8,
