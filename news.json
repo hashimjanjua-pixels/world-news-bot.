@@ -1,5 +1,24 @@
 [
  {
+  "c": "Europe",
+  "t": "Far-right Tommy Robinson avoids jail for harassing journalists",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
+  "ts": 1797474035,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "World",
+  "t": "Security Council fails to break deadlock over next UN secretary-general",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+  "ts": 1797472130,
+  "s": "Al Jazeera · 17 Dec 2026"
+ },
+ {
   "c": "Americas",
   "t": "Argentina suspends 2027 primaries, boosting Milei’s reelection prospects",
   "d": "",
@@ -407,27 +426,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-  "ts": 1797437723,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "International coalition appeals to church leaders to act on Palestine",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-  "ts": 1797437651,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
