@@ -1,5 +1,65 @@
 [
  {
+  "c": "World",
+  "t": "Philippine Senate votes to impeach VP Sarah Duterte",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+  "ts": 1797498256,
+  "s": "Al Jazeera · 17 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797496655,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Americas",
+  "t": "Trump defends decision to veto Epstein bill",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
+  "ts": 1797496630,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+  "ts": 1797496506,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "US House rejects $1.15 trillion defence bill for third time",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+  "ts": 1797496113,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over?traffic_source=rss",
+  "ts": 1797495591,
+  "s": "Al Jazeera · 17 Dec 2026"
+ },
+ {
   "c": "Africa",
   "t": "Nigeria hit by nationwide blackout after power grid collapse",
   "d": "",
@@ -9,6 +69,28 @@
   "p": "Nigeria",
   "la": 9.1,
   "lo": 7.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Lebanon: Restoring sovereignty and securing justice",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice?traffic_source=rss",
+  "ts": 1797494955,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Asia",
+  "t": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797494328,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
  },
  {
   "c": "Asia",
@@ -338,90 +420,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Another miserable night in Gaza",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-  "ts": 1797466072,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-  "ts": 1797465600,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
-  "ts": 1797465518,
-  "s": "Al Jazeera · 16 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Oil tanker sunk, four crew missing after attack off Djibouti",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-  "ts": 1797465452,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Asia",
-  "t": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
-  "ts": 1797465164,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Africa",
-  "t": "US to end temporary legal status for Sudan despite humanitarian disaster",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
-  "ts": 1797460737,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Middle East",
-  "t": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-  "ts": 1797460320,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Europe",
-  "t": "Latvian security guard jailed for spying for Russia",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797459330,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
  }
 ]
