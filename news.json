@@ -1,5 +1,16 @@
 [
  {
+  "c": "Americas",
+  "t": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+  "ts": 1797550088,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Canada",
+  "la": 45.4,
+  "lo": -75.7
+ },
+ {
   "c": "World",
   "t": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
   "d": "",
@@ -397,16 +408,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Asia",
-  "t": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-  "ts": 1797521449,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
  }
 ]
