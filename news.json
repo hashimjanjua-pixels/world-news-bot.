@@ -1,5 +1,68 @@
 [
  {
+  "c": "Europe",
+  "t": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
+  "ts": 1797505082,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Spain",
+  "la": 40.4,
+  "lo": -3.7
+ },
+ {
+  "c": "Africa",
+  "t": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
+  "ts": 1797504548,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "Asia",
+  "t": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
+  "ts": 1797504089,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
+  "ts": 1797502974,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
+  "ts": 1797502852,
+  "s": "Al Jazeera · 17 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+  "ts": 1797502838,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
   "c": "Americas",
   "t": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
   "d": "",
@@ -351,71 +414,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Asia",
-  "t": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
-  "ts": 1797481786,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "South Korea",
-  "la": 37.5,
-  "lo": 127
- },
- {
-  "c": "Middle East",
-  "t": "Arabs bear the brunt of anti-govt protests in Israel",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
-  "ts": 1797481038,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Europe",
-  "t": "PSG beat Sundowns to retain Intercontinental Cup title",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
-  "ts": 1797479326,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "France",
-  "la": 48.9,
-  "lo": 2.4
- },
- {
-  "c": "Asia",
-  "t": "India and EU sign trade deal covering 2 billion people",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
-  "ts": 1797478509,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Europe",
-  "t": "BBC to be funded by all UK households under reduced TV licence fee",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
-  "ts": 1797477644,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Americas",
-  "t": "Venezuelan shot by ICE sentenced to time served, faces deportation",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
-  "ts": 1797475850,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Venezuela",
-  "la": 10.5,
-  "lo": -66.9
  }
 ]
