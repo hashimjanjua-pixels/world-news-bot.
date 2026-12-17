@@ -1,5 +1,38 @@
 [
  {
+  "c": "Americas",
+  "t": "Argentina suspends 2027 primaries, boosting Milei’s reelection prospects",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
+  "ts": 1797470692,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Argentina",
+  "la": -34.6,
+  "lo": -58.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+  "ts": 1797469368,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Iraq",
+  "la": 33.3,
+  "lo": 44.4
+ },
+ {
+  "c": "Europe",
+  "t": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797469149,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
   "c": "Middle East",
   "t": "Israeli attack on UN troops raises questions over Syria mission",
   "d": "",
@@ -63,6 +96,28 @@
   "s": "Al Jazeera · 16 Dec 2026"
  },
  {
+  "c": "Europe",
+  "t": "Oil tanker sunk, four crew missing after attack off Djibouti",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+  "ts": 1797465452,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Asia",
+  "t": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+  "ts": 1797465164,
+  "s": "Al Jazeera · 16 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
   "c": "Africa",
   "t": "US to end temporary legal status for Sudan despite humanitarian disaster",
   "d": "",
@@ -94,6 +149,17 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
+ },
+ {
+  "c": "Americas",
+  "t": "US Supreme Court to review E Jean Carroll judgement against Trump",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797457842,
+  "s": "BBC News · 16 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "Americas",
@@ -363,68 +429,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Israeli forces raid school, detain students in occupied West Bank",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
-  "ts": 1797437263,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797436932,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "US states seek moratorium on AI development without safeguards",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
-  "ts": 1797436541,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Beyond politics: Viral moments from this year’s G20 summit",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
-  "ts": 1797436034,
-  "s": "Al Jazeera · 16 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-  "ts": 1797435964,
-  "s": "BBC News · 16 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-  "ts": 1797435772,
-  "s": "Al Jazeera · 16 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
