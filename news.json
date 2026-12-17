@@ -1,5 +1,46 @@
 [
  {
+  "c": "World",
+  "t": "Former Kosovo prime minister slaps lawmaker in parliament",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
+  "ts": 1797524217,
+  "s": "Al Jazeera · 17 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Sicily to offer €500 a month to stop young people leaving",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797522840,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Italy",
+  "la": 41.9,
+  "lo": 12.5
+ },
+ {
+  "c": "Middle East",
+  "t": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+  "ts": 1797522216,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Asia",
+  "t": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+  "ts": 1797521449,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
   "c": "Europe",
   "t": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
   "d": "",
@@ -376,46 +417,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
-  "ts": 1797502049,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "Algeria rules out hosting AFCON 2028 or women’s tournament in blow to CAF",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/17/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf?traffic_source=rss",
-  "ts": 1797501575,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Philippines votes to impeach Vice President Sara Duterte",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
-  "ts": 1797500143,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Philippines",
-  "la": 14.6,
-  "lo": 121
- },
- {
-  "c": "Africa",
-  "t": "Nigeria hit by nationwide blackout after power grid collapse",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797500019,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
  }
 ]
