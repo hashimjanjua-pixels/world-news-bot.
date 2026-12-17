@@ -1,5 +1,82 @@
 [
  {
+  "c": "Europe",
+  "t": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+  "ts": 1797510624,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "‘Streets on fire’: Political violence grips Israel for another night",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
+  "ts": 1797510436,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Europe",
+  "t": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
+  "ts": 1797510337,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Brussels",
+  "la": 50.8,
+  "lo": 4.4
+ },
+ {
+  "c": "Europe",
+  "t": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
+  "ts": 1797510210,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Germany",
+  "la": 52.5,
+  "lo": 13.4
+ },
+ {
+  "c": "Asia",
+  "t": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
+  "ts": 1797510040,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Afghanistan",
+  "la": 34.5,
+  "lo": 69.2
+ },
+ {
+  "c": "Americas",
+  "t": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797509584,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Asia",
+  "t": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
+  "ts": 1797508610,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "World",
   "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
   "d": "",
@@ -340,79 +417,5 @@
   "p": "Taiwan",
   "la": 25,
   "lo": 121.5
- },
- {
-  "c": "World",
-  "t": "Tunisia is in revolt again, but this time it is different",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
-  "ts": 1797488733,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-  "ts": 1797488525,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Asia",
-  "t": "Former fighter pilot extradited from Australia to face charges in US",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797487508,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "Americas",
-  "t": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
-  "ts": 1797487194,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Why are the Houthis targeting Yemen’s coastguard?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
-  "ts": 1797486054,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Middle East",
-  "t": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
-  "ts": 1797485483,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
- },
- {
-  "c": "Europe",
-  "t": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797484435,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
