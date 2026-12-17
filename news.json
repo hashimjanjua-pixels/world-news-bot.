@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+  "ts": 1797535329,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Asia",
+  "t": "US House votes to approve Chinese car ban, sends to Trump",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+  "ts": 1797534968,
+  "s": "Al Jazeera · 17 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
   "c": "Asia",
   "t": "Key moments: Lutnick grilled in Senate over Nvidia chips",
   "d": "",
@@ -186,6 +208,17 @@
   "lo": 4.4
  },
  {
+  "c": "Europe",
+  "t": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797519305,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Middle East",
   "t": "US Air Force officer first to be discharged for opposing Iran war",
   "d": "",
@@ -195,6 +228,17 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
+ },
+ {
+  "c": "Asia",
+  "t": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797518540,
+  "s": "BBC News · 17 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
  },
  {
   "c": "Middle East",
@@ -370,46 +414,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
-  "ts": 1797508610,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "World",
-  "t": "TikTok fined €1.9bn and told to stop 'addictive features'",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-  "ts": 1797508596,
-  "s": "BBC News · 17 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
-  "ts": 1797507897,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
-  "ts": 1797507745,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
