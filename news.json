@@ -1,5 +1,46 @@
 [
  {
+  "c": "Middle East",
+  "t": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+  "ts": 1797611711,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Europe",
+  "t": "UK mosques warned to stay vigilant after bomb threats: What we know",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+  "ts": 1797611670,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Europe",
+  "t": "Russian strike sets wooden Ukrainian church ablaze",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+  "ts": 1797610659,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "World",
+  "t": "Roger becomes first chimp to get pacemaker, sanctuary says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797608791,
+  "s": "BBC News · 18 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "Argentine lawmaker tears UK flag during Falklands debate",
   "d": "",
@@ -373,46 +414,5 @@
   "p": "United Kingdom",
   "la": 51.5,
   "lo": -0.1
- },
- {
-  "c": "Asia",
-  "t": "India mine blast exposes safety lapses as death toll climbs",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-  "ts": 1797587103,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "World",
-  "t": "In the country that renamed Christmas, what place is left for the Church?",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
-  "ts": 1797586444,
-  "s": "Al Jazeera · 18 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
-  "ts": 1797585132,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Asia",
-  "t": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
-  "ts": 1797584367,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Philippines",
-  "la": 14.6,
-  "lo": 121
  }
 ]
