@@ -1,5 +1,46 @@
 [
  {
+  "c": "Europe",
+  "t": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+  "ts": 1797605745,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Italy",
+  "la": 41.9,
+  "lo": 12.5
+ },
+ {
+  "c": "World",
+  "t": "Marseille ordered to play European games in empty stadium over fan violence",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
+  "ts": 1797605346,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Al Jazeera tracks growth of Israeli weapons factories overseas",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
+  "ts": 1797605182,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "US man who faced nine execution dates told by judge he can walk free from court",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+  "ts": 1797605034,
+  "s": "BBC News · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Middle East",
   "t": "Garbage piles up in Beirut amid Hezbollah protests",
   "d": "",
@@ -20,6 +61,14 @@
   "p": "Pakistan",
   "la": 33.7,
   "lo": 73
+ },
+ {
+  "c": "World",
+  "t": "Liverpool vs Tottenham Hotspur: Premier League – Predictions, teams, form",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form?traffic_source=rss",
+  "ts": 1797603382,
+  "s": "Al Jazeera · 18 Dec 2026"
  },
  {
   "c": "Middle East",
@@ -362,57 +411,5 @@
   "p": "Japan",
   "la": 35.7,
   "lo": 139.7
- },
- {
-  "c": "World",
-  "t": "World Arabic Language Day: The push to promote Modern Standard Arabic",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
-  "ts": 1797581477,
-  "s": "Al Jazeera · 18 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-  "ts": 1797581252,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
-  "ts": 1797580655,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Americas",
-  "t": "Expert picks apart Trump’s defence of Epstein files veto",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
-  "ts": 1797580489,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "UN envoys demand accountability over Israeli killing of peacekeepers",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-  "ts": 1797580153,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
