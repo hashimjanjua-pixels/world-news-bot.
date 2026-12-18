@@ -1,5 +1,79 @@
 [
  {
+  "c": "World",
+  "t": "World Arabic Language Day: The push to promote Modern Standard Arabic",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
+  "ts": 1797581477,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "ts": 1797581252,
+  "s": "BBC News · 18 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+  "ts": 1797580655,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Americas",
+  "t": "Expert picks apart Trump’s defence of Epstein files veto",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+  "ts": 1797580489,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "UN envoys demand accountability over Israeli killing of peacekeepers",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+  "ts": 1797580153,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Europe",
+  "t": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
+  "ts": 1797580041,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Brussels",
+  "la": 50.8,
+  "lo": 4.4
+ },
+ {
+  "c": "Americas",
+  "t": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
+  "ts": 1797579700,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Americas",
   "t": "US military strike on boat in the Caribbean kills three people",
   "d": "",
@@ -322,76 +396,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "New climate fund approves first tranche of $84m for five countries",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
-  "ts": 1797551992,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-  "ts": 1797550088,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Canada",
-  "la": 45.4,
-  "lo": -75.7
- },
- {
-  "c": "World",
-  "t": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-  "ts": 1797547203,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
-  "ts": 1797546671,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "Trump blasts Congress for overriding his Epstein files bill",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-  "ts": 1797545789,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797545582,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "Spain",
-  "la": 40.4,
-  "lo": -3.7
- },
- {
-  "c": "Americas",
-  "t": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797544312,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
