@@ -1,5 +1,27 @@
 [
  {
+  "c": "Europe",
+  "t": "Europe’s far-right movements are gaining power. Can they work together?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+  "ts": 1797570371,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Americas",
+  "t": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+  "ts": 1797569649,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Middle East",
   "t": "Israelis block roads in violent anti-government protests",
   "d": "",
@@ -380,27 +402,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Asia",
-  "t": "US House votes to approve Chinese car ban, sends to Trump",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-  "ts": 1797534968,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Asia",
-  "t": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797532574,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
  }
 ]
