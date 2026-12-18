@@ -1,5 +1,49 @@
 [
  {
+  "c": "Europe",
+  "t": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+  "ts": 1797619852,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Middle East",
+  "t": "Protesters rally outside Israeli Embassy in Kathmandu",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+  "ts": 1797619603,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+  "ts": 1797619527,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Iraq",
+  "la": 33.3,
+  "lo": 44.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+  "ts": 1797618198,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "Americas",
   "t": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
   "d": "",
@@ -370,43 +414,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
-  "ts": 1797593510,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "World",
-  "t": "Photos: Qatar marks National Day with patriotic pride and public events",
-  "d": "",
-  "u": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
-  "ts": 1797592743,
-  "s": "Al Jazeera · 18 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Kanye West settles lawsuit over house music sample on Donda 2",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797592624,
-  "s": "BBC News · 18 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "1-month-old baby dies from extreme cold in Gaza",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
-  "ts": 1797592451,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
