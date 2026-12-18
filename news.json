@@ -1,6 +1,36 @@
 [
  {
   "c": "Asia",
+  "t": "India mine blast exposes safety lapses as death toll climbs",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
+  "ts": 1797587103,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "World",
+  "t": "In the country that renamed Christmas, what place is left for the Church?",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
+  "ts": 1797586444,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+  "ts": 1797585132,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Asia",
   "t": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
@@ -366,35 +396,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
   "ts": 1797561201,
   "s": "Al Jazeera · 18 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-  "ts": 1797559330,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Argentinian court eases house arrest conditions for ex-President Kirchner",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
-  "ts": 1797559312,
-  "s": "Al Jazeera · 18 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797557409,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
  }
 ]
