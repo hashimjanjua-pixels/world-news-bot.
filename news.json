@@ -1,5 +1,21 @@
 [
  {
+  "c": "World",
+  "t": "Belgian forgery investigators seize thousands of artworks",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+  "ts": 1797613456,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Shootout in Glenville: Uncovered",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
+  "ts": 1797613200,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "Israel returns Palestinian teenagers’ bodies after months of withholding",
   "d": "",
@@ -392,27 +408,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Europe",
-  "t": "Ukraine strikes key bridge that connects Russia with Crimea",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-  "ts": 1797590083,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Asia",
-  "t": "‘I want my brother back’: Families of missing Indian coal miners despair",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
-  "ts": 1797589947,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
  }
 ]
