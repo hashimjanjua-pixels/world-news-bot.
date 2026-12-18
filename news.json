@@ -1,6 +1,39 @@
 [
  {
   "c": "Europe",
+  "t": "Argentine lawmaker tears UK flag during Falklands debate",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+  "ts": 1797608296,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Africa",
+  "t": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+  "ts": 1797608027,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "Europe",
+  "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "ts": 1797606986,
+  "s": "BBC News · 18 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Europe",
   "t": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
@@ -381,35 +414,5 @@
   "p": "Philippines",
   "la": 14.6,
   "lo": 121
- },
- {
-  "c": "Asia",
-  "t": "Japan hikes interest rates to highest level since 1995",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-  "ts": 1797583483,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Japan",
-  "la": 35.7,
-  "lo": 139.7
- },
- {
-  "c": "World",
-  "t": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-  "ts": 1797582147,
-  "s": "BBC News · 18 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797581532,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "Japan",
-  "la": 35.7,
-  "lo": 139.7
  }
 ]
