@@ -1,5 +1,38 @@
 [
  {
+  "c": "Asia",
+  "t": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+  "ts": 1797584367,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Philippines",
+  "la": 14.6,
+  "lo": 121
+ },
+ {
+  "c": "Asia",
+  "t": "Japan hikes interest rates to highest level since 1995",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+  "ts": 1797583483,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Japan",
+  "la": 35.7,
+  "lo": 139.7
+ },
+ {
+  "c": "Asia",
+  "t": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797581532,
+  "s": "BBC News · 18 Dec 2026",
+  "p": "Japan",
+  "la": 35.7,
+  "lo": 139.7
+ },
+ {
   "c": "World",
   "t": "World Arabic Language Day: The push to promote Modern Standard Arabic",
   "d": "",
@@ -52,6 +85,14 @@
   "lo": 35.2
  },
  {
+  "c": "World",
+  "t": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797580101,
+  "s": "BBC News · 18 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
   "d": "",
@@ -72,6 +113,28 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
+  "ts": 1797579081,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Spain",
+  "la": 40.4,
+  "lo": -3.7
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+  "ts": 1797579034,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
  },
  {
   "c": "Americas",
@@ -186,6 +249,17 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
   "ts": 1797572996,
   "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797572679,
+  "s": "BBC News · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "World",
@@ -322,79 +396,5 @@
   "p": "China",
   "la": 39.9,
   "lo": 116.4
- },
- {
-  "c": "Middle East",
-  "t": "Canada suggests Iran link to Toronto shootings, offers few details",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
-  "ts": 1797557331,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Americas",
-  "t": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
-  "ts": 1797556838,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Republicans defy Trump and override veto to release Epstein files",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-  "ts": 1797555700,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797553968,
-  "s": "BBC News · 18 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
-  "ts": 1797553290,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-  "ts": 1797552476,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-  "ts": 1797552000,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
