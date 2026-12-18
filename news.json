@@ -1,5 +1,13 @@
 [
  {
+  "c": "World",
+  "t": "Rescue teams search for survivors after deadly landslide in Peru",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
+  "ts": 1797561201,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
   "d": "",
@@ -397,16 +405,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-  "ts": 1797526308,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Venezuela",
-  "la": 10.5,
-  "lo": -66.9
  }
 ]
