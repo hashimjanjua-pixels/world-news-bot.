@@ -1,5 +1,46 @@
 [
  {
+  "c": "Middle East",
+  "t": "Israelis block roads in violent anti-government protests",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+  "ts": 1797565994,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "Cuba strengthens defences as US military pressure mounts",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+  "ts": 1797565588,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Romania says it foiled multiple Russian-linked sabotage attempts",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+  "ts": 1797565156,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "World",
+  "t": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
+  "ts": 1797563506,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
   "c": "World",
   "t": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
   "d": "",
@@ -361,46 +402,5 @@
   "p": "China",
   "la": 39.9,
   "lo": 116.4
- },
- {
-  "c": "World",
-  "t": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
-  "ts": 1797532095,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Qatar grant aims to ease Gaza’s fuel crisis",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-  "ts": 1797531435,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "Why did Donald Trump veto the Epstein files transparency bill?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-  "ts": 1797530984,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-  "ts": 1797530848,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
