@@ -1,5 +1,35 @@
 [
  {
+  "c": "Asia",
+  "t": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+  "ts": 1797626865,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Japan",
+  "la": 35.7,
+  "lo": 139.7
+ },
+ {
+  "c": "Africa",
+  "t": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+  "ts": 1797626858,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "World",
+  "t": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797625434,
+  "s": "BBC News · 18 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "How tricky will it be to scrap the House of Lords?",
   "d": "",
@@ -42,6 +72,17 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
+ },
+ {
+  "c": "Asia",
+  "t": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797623702,
+  "s": "BBC News · 18 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
  },
  {
   "c": "Europe",
@@ -168,6 +209,17 @@
   "p": "United Kingdom",
   "la": 51.5,
   "lo": -0.1
+ },
+ {
+  "c": "Europe",
+  "t": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797611072,
+  "s": "BBC News · 18 Dec 2026",
+  "p": "Italy",
+  "la": 41.9,
+  "lo": 12.5
  },
  {
   "c": "Europe",
@@ -365,54 +417,5 @@
   "u": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
   "ts": 1797598163,
   "s": "BBC News · 18 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "German states back commission to assess possible AfD ban",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797597875,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "Germany",
-  "la": 52.5,
-  "lo": 13.4
- },
- {
-  "c": "World",
-  "t": "Eight people die as floods hit Tanzanian capital",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797597290,
-  "s": "BBC News · 18 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
-  "ts": 1797597083,
-  "s": "Al Jazeera · 18 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-  "ts": 1797597046,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
-  "ts": 1797596277,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
