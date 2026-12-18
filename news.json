@@ -1,6 +1,61 @@
 [
  {
   "c": "Europe",
+  "t": "How tricky will it be to scrap the House of Lords?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
+  "ts": 1797624533,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Middle East",
+  "t": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+  "ts": 1797624409,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+  "ts": 1797624361,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Middle East",
+  "t": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797623855,
+  "s": "BBC News · 18 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Europe",
+  "t": "Serbia raises death toll from arms factory explosions to 16 people",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+  "ts": 1797623262,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
+  "c": "Europe",
   "t": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
@@ -359,60 +414,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
-  "ts": 1797595637,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
-  "ts": 1797595581,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Europe",
-  "t": "Guterres admits UN failed to protect people in Gaza, Ukraine",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
-  "ts": 1797595260,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797595020,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "Italy",
-  "la": 41.9,
-  "lo": 12.5
- },
- {
-  "c": "Americas",
-  "t": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
-  "ts": 1797593705,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
