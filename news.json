@@ -1,5 +1,57 @@
 [
  {
+  "c": "Americas",
+  "t": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
+  "ts": 1797593705,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+  "ts": 1797593510,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "World",
+  "t": "Photos: Qatar marks National Day with patriotic pride and public events",
+  "d": "",
+  "u": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
+  "ts": 1797592743,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "1-month-old baby dies from extreme cold in Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+  "ts": 1797592451,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
+  "ts": 1797591388,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Middle East",
   "t": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
   "d": "",
@@ -350,60 +402,5 @@
   "u": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
   "ts": 1797571093,
   "s": "BBC News · 18 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Europe’s far-right movements are gaining power. Can they work together?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
-  "ts": 1797570371,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
-  "ts": 1797569649,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Israelis block roads in violent anti-government protests",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
-  "ts": 1797565994,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "Cuba strengthens defences as US military pressure mounts",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
-  "ts": 1797565588,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Romania says it foiled multiple Russian-linked sabotage attempts",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
-  "ts": 1797565156,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
  }
 ]
