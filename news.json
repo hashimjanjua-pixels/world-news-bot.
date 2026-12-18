@@ -1,5 +1,49 @@
 [
  {
+  "c": "Middle East",
+  "t": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+  "ts": 1797602092,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+  "ts": 1797601557,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Why Iran is demanding compensation from five Arab countries over Iran war",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+  "ts": 1797601096,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli forces fire stun grenades at Al Jazeera crew",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
+  "ts": 1797600436,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Americas",
   "t": "Luigi Mangione faces up to life in prison at Friday sentencing",
   "d": "",
@@ -154,6 +198,17 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
+ },
+ {
+  "c": "Americas",
+  "t": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797590665,
+  "s": "BBC News · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "Middle East",
@@ -362,57 +417,5 @@
   "p": "Spain",
   "la": 40.4,
   "lo": -3.7
- },
- {
-  "c": "Middle East",
-  "t": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
-  "ts": 1797579034,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "US military strike on boat in the Caribbean kills three people",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-  "ts": 1797578633,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
-  "ts": 1797578447,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "World",
-  "t": "Anthropic unveils hundreds of potential biological AI discoveries",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-  "ts": 1797577564,
-  "s": "BBC News · 18 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797577536,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "Philippines",
-  "la": 14.6,
-  "lo": 121
  }
 ]
