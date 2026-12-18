@@ -1,5 +1,38 @@
 [
  {
+  "c": "Middle East",
+  "t": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+  "ts": 1797590135,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Europe",
+  "t": "Ukraine strikes key bridge that connects Russia with Crimea",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+  "ts": 1797590083,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Asia",
+  "t": "‘I want my brother back’: Families of missing Indian coal miners despair",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+  "ts": 1797589947,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "Europe",
   "t": "UK plans to abolish 700-year-old House of Lords: What happens next?",
   "d": "",
@@ -372,32 +405,5 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
- },
- {
-  "c": "Americas",
-  "t": "Luigi Mangione faces up to life in prison at Friday sentencing",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-  "ts": 1797563639,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
-  "ts": 1797563506,
-  "s": "Al Jazeera · 18 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
-  "ts": 1797561478,
-  "s": "Al Jazeera · 18 Dec 2026"
  }
 ]
