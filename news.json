@@ -1,6 +1,66 @@
 [
  {
   "c": "Americas",
+  "t": "Republicans defy Trump and override veto to release Epstein files",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+  "ts": 1797555700,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797553968,
+  "s": "BBC News · 18 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+  "ts": 1797553290,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+  "ts": 1797552476,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+  "ts": 1797552000,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "World",
+  "t": "New climate fund approves first tranche of $84m for five countries",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+  "ts": 1797551992,
+  "s": "Al Jazeera · 17 Dec 2026"
+ },
+ {
+  "c": "Americas",
   "t": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
@@ -348,65 +408,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Five countries to receive first ever payouts from UN climate fund",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797525514,
-  "s": "BBC News · 17 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Democrats vow to override Trump’s veto of Epstein files bill",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
-  "ts": 1797524852,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Former Kosovo prime minister slaps lawmaker in parliament",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
-  "ts": 1797524217,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797522952,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Europe",
-  "t": "Sicily to offer €500 a month to stop young people leaving",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797522840,
-  "s": "BBC News · 17 Dec 2026",
-  "p": "Italy",
-  "la": 41.9,
-  "lo": 12.5
- },
- {
-  "c": "Middle East",
-  "t": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
-  "ts": 1797522216,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
