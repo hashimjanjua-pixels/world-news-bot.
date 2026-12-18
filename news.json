@@ -1,6 +1,28 @@
 [
  {
   "c": "Middle East",
+  "t": "Garbage piles up in Beirut amid Hezbollah protests",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+  "ts": 1797603743,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Asia",
+  "t": "IPL vs PSL: The battle for cricket’s biggest stars",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+  "ts": 1797603513,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
+  "c": "Middle East",
   "t": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
@@ -53,6 +75,14 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Justin Timberlake tells documentary he was abused as a toddler",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797598163,
+  "s": "BBC News · 18 Dec 2026"
  },
  {
   "c": "Europe",
@@ -176,6 +206,14 @@
   "u": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
   "ts": 1797592743,
   "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Kanye West settles lawsuit over house music sample on Donda 2",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797592624,
+  "s": "BBC News · 18 Dec 2026"
  },
  {
   "c": "Middle East",
@@ -376,46 +414,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797580101,
-  "s": "BBC News · 18 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
-  "ts": 1797580041,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Brussels",
-  "la": 50.8,
-  "lo": 4.4
- },
- {
-  "c": "Americas",
-  "t": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
-  "ts": 1797579700,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
-  "ts": 1797579081,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Spain",
-  "la": 40.4,
-  "lo": -3.7
  }
 ]
