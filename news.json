@@ -1,5 +1,59 @@
 [
  {
+  "c": "World",
+  "t": "Everton crush Fleetwood Town’s League Cup dream to reach semifinals",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
+  "ts": 1797574895,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
+  "ts": 1797574033,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "JD Vance is wrong about the NHS",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs?traffic_source=rss",
+  "ts": 1797573951,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "World",
+  "t": "Beyond the journey: Why migrants matter for MENA’s development",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development?traffic_source=rss",
+  "ts": 1797573895,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Can AI Break the Locks Protecting Your Data?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
+  "ts": 1797573479,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "How much can a stadium change in 50 years?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
+  "ts": 1797572996,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "Europe’s far-right movements are gaining power. Can they work together?",
   "d": "",
@@ -342,65 +396,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Iranian FM visits western Africa to build trade and security relations",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
-  "ts": 1797538831,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
-  "ts": 1797538270,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Gulf region",
-  "la": 24.7,
-  "lo": 46.7
- },
- {
-  "c": "Middle East",
-  "t": "Iran attacks most tankers in single day since start of war",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-  "ts": 1797536649,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
-  "ts": 1797536233,
-  "s": "Al Jazeera · 17 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797535757,
-  "s": "BBC News · 17 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Israeli settlers attempt to burn down mosque in occupied West Bank",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
-  "ts": 1797535329,
-  "s": "Al Jazeera · 17 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
