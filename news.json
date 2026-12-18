@@ -1,5 +1,38 @@
 [
  {
+  "c": "Americas",
+  "t": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797617292,
+  "s": "BBC News · 18 Dec 2026",
+  "p": "Canada",
+  "la": 45.4,
+  "lo": -75.7
+ },
+ {
+  "c": "Americas",
+  "t": "US farm bill passes Senate, heads to Trump for signature",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+  "ts": 1797616687,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: Gaza baby dies from extreme cold",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+  "ts": 1797615525,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "World",
   "t": "Belgian forgery investigators seize thousands of artworks",
   "d": "",
@@ -375,38 +408,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Iraqi forces take control of former Kataib Hezbollah stronghold",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
-  "ts": 1797591388,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Americas",
-  "t": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797590665,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
-  "ts": 1797590135,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
