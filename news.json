@@ -1,5 +1,43 @@
 [
  {
+  "c": "Americas",
+  "t": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+  "d": "",
+  "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+  "ts": 1797633837,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797633700,
+  "s": "BBC News · 18 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "How UNESCO’s intangible heritage list became a political flashpoint",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+  "ts": 1797632511,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "US government to extend Trump tariff refunds to small importers",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+  "ts": 1797632080,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Asia",
   "t": "China launches new remote sensing satellite",
   "d": "",
@@ -376,49 +414,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "US man who faced nine execution dates told by judge he can walk free from court",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-  "ts": 1797605034,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Garbage piles up in Beirut amid Hezbollah protests",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
-  "ts": 1797603743,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Americas",
-  "t": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797603697,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "IPL vs PSL: The battle for cricket’s biggest stars",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
-  "ts": 1797603513,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
  }
 ]
