@@ -1,5 +1,27 @@
 [
  {
+  "c": "Asia",
+  "t": "Trump threatens to pull US troops from South Korea over trade deficit",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+  "ts": 1797670502,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "South Korea",
+  "la": 37.5,
+  "lo": 127
+ },
+ {
+  "c": "Middle East",
+  "t": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+  "ts": 1797670439,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Middle East",
   "t": "Israel launches large-scale ‘military operation’ in occupied West Bank",
   "d": "",
@@ -378,32 +400,10 @@
  },
  {
   "c": "World",
-  "t": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+  "t": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
   "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
-  "ts": 1797638085,
-  "s": "Al Jazeera · 18 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Drones hit three ships off Romania, leaving one captain missing",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-  "ts": 1797636298,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797635869,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
+  "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797638094,
+  "s": "BBC News · 18 Dec 2026"
  }
 ]
