@@ -1,6 +1,17 @@
 [
  {
   "c": "Americas",
+  "t": "Three survivors rescued after US boat strike in Pacific",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+  "ts": 1797714629,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
   "t": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
@@ -412,16 +423,5 @@
   "u": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
   "ts": 1797679848,
   "s": "Al Jazeera · 19 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
-  "ts": 1797679258,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
