@@ -1,5 +1,38 @@
 [
  {
+  "c": "Americas",
+  "t": "Somali refugees in the US face deportation under new plans",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+  "ts": 1797668831,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+  "ts": 1797667870,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Asia",
+  "t": "Chinese premiere of Dune: Part Three cancelled",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+  "ts": 1797667465,
+  "s": "BBC News · 19 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
   "c": "Middle East",
   "t": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
   "d": "",
@@ -9,6 +42,17 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "US says thousands of Somali refugees could be deported",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797665243,
+  "s": "BBC News · 19 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "World",
@@ -358,46 +402,5 @@
   "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
   "ts": 1797633700,
   "s": "BBC News · 18 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "How UNESCO’s intangible heritage list became a political flashpoint",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
-  "ts": 1797632511,
-  "s": "Al Jazeera · 18 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "US government to extend Trump tariff refunds to small importers",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-  "ts": 1797632080,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "China launches new remote sensing satellite",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-  "ts": 1797631334,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Europe",
-  "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-  "ts": 1797630315,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
