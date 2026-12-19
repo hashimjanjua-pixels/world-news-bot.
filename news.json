@@ -1,5 +1,35 @@
 [
  {
+  "c": "World",
+  "t": "Why is the world fighting over AI chips?",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
+  "ts": 1797679848,
+  "s": "Al Jazeera · 19 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+  "ts": 1797679258,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+  "d": "",
+  "u": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+  "ts": 1797679033,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Middle East",
   "t": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
   "d": "",
@@ -384,32 +414,5 @@
   "u": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
   "ts": 1797642487,
   "s": "Al Jazeera · 19 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Trump threatens to pull US troops in meeting with South Korean leader",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-  "ts": 1797641561,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "South Korea",
-  "la": 37.5,
-  "lo": 127
- },
- {
-  "c": "World",
-  "t": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-  "ts": 1797640997,
-  "s": "Al Jazeera · 19 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797640430,
-  "s": "BBC News · 19 Dec 2026"
  }
 ]
