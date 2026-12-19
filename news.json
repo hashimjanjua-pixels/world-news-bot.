@@ -1,5 +1,24 @@
 [
  {
+  "c": "World",
+  "t": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+  "ts": 1797718296,
+  "s": "Al Jazeera · 19 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+  "ts": 1797717639,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
+ },
+ {
   "c": "Europe",
   "t": "Police fire tear gas as anti-government protests sweep France",
   "d": "",
@@ -404,27 +423,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-  "ts": 1797682209,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Europe",
-  "t": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-  "ts": 1797681353,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Spain",
-  "la": 40.4,
-  "lo": -3.7
  }
 ]
