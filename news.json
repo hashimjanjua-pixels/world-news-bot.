@@ -1,5 +1,13 @@
 [
  {
+  "c": "World",
+  "t": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+  "ts": 1797638085,
+  "s": "Al Jazeera · 18 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "Drones hit three ships off Romania, leaving one captain missing",
   "d": "",
@@ -406,16 +414,5 @@
   "p": "DR Congo",
   "la": -4.3,
   "lo": 15.3
- },
- {
-  "c": "Europe",
-  "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-  "ts": 1797606986,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
