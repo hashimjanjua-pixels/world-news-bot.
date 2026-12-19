@@ -1,5 +1,16 @@
 [
  {
+  "c": "Americas",
+  "t": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797651204,
+  "s": "BBC News · 19 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "UN to appoint caretaker leader after failing to pick new secretary-general",
   "d": "",
@@ -14,6 +25,17 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
   "ts": 1797650164,
   "s": "Al Jazeera · 19 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+  "ts": 1797649823,
+  "s": "BBC News · 19 Dec 2026",
+  "p": "Japan",
+  "la": 35.7,
+  "lo": 139.7
  },
  {
   "c": "Americas",
@@ -363,6 +385,17 @@
   "lo": 20.5
  },
  {
+  "c": "Americas",
+  "t": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797620966,
+  "s": "BBC News · 18 Dec 2026",
+  "p": "Canada",
+  "la": 45.4,
+  "lo": -75.7
+ },
+ {
   "c": "Europe",
   "t": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
   "d": "",
@@ -372,38 +405,5 @@
   "p": "United Kingdom",
   "la": 51.5,
   "lo": -0.1
- },
- {
-  "c": "Middle East",
-  "t": "Protesters rally outside Israeli Embassy in Kathmandu",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-  "ts": 1797619603,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
-  "ts": 1797619527,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
- },
- {
-  "c": "Middle East",
-  "t": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-  "ts": 1797618198,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
