@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+  "ts": 1797657774,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Americas",
+  "t": "Hegseth casts himself apart from ‘boring’ conservatives",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
+  "ts": 1797657628,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Americas",
   "t": "Rubio clears way to deport Somali refugees without permanent residence",
   "d": "",
@@ -380,27 +402,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-  "ts": 1797624361,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797623855,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
