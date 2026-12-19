@@ -1,5 +1,16 @@
 [
  {
+  "c": "Europe",
+  "t": "Police fire tear gas as anti-government protests sweep France",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+  "ts": 1797717226,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "France",
+  "la": 48.9,
+  "lo": 2.4
+ },
+ {
   "c": "Americas",
   "t": "Three survivors rescued after US boat strike in Pacific",
   "d": "",
@@ -415,13 +426,5 @@
   "p": "Spain",
   "la": 40.4,
   "lo": -3.7
- },
- {
-  "c": "World",
-  "t": "Why is the world fighting over AI chips?",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-  "ts": 1797679848,
-  "s": "Al Jazeera · 19 Dec 2026"
  }
 ]
