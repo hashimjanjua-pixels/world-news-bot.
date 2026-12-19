@@ -1,5 +1,38 @@
 [
  {
+  "c": "Americas",
+  "t": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+  "ts": 1797713808,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel imposes sweeping movement restrictions across West Bank",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+  "ts": 1797713536,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797712697,
+  "s": "BBC News · 19 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Europe",
   "t": "Spain’s rail operator hit by cyberattack, compromising personal data",
   "d": "",
@@ -390,38 +423,5 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-  "d": "",
-  "u": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-  "ts": 1797679033,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
-  "ts": 1797678484,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Proposed $7bn US weapons deal for Israel: What we know",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
-  "ts": 1797678213,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
