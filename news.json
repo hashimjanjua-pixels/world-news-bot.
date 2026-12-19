@@ -1,6 +1,71 @@
 [
  {
   "c": "World",
+  "t": "Death toll from mudslide in Peruvian Andes rises to 21",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+  "ts": 1797642487,
+  "s": "Al Jazeera · 19 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Trump threatens to pull US troops in meeting with South Korean leader",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+  "ts": 1797641561,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "South Korea",
+  "la": 37.5,
+  "lo": 127
+ },
+ {
+  "c": "World",
+  "t": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+  "ts": 1797640997,
+  "s": "Al Jazeera · 19 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+  "ts": 1797639737,
+  "s": "Al Jazeera · 19 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797639382,
+  "s": "BBC News · 19 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+  "ts": 1797638400,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Canada’s commitment to international law stops at Palestine",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+  "ts": 1797638131,
+  "s": "Al Jazeera · 18 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
   "t": "Sara Duterte’s impeachment is no victory for Philippine democracy",
   "d": "",
   "u": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
@@ -88,6 +153,17 @@
   "p": "China",
   "la": 39.9,
   "lo": 116.4
+ },
+ {
+  "c": "Europe",
+  "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "ts": 1797630315,
+  "s": "BBC News · 18 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
  },
  {
   "c": "Americas",
@@ -329,90 +405,5 @@
   "u": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
   "ts": 1797613200,
   "s": "Al Jazeera · 18 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-  "ts": 1797611711,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Europe",
-  "t": "UK mosques warned to stay vigilant after bomb threats: What we know",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-  "ts": 1797611670,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Europe",
-  "t": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797611072,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "Italy",
-  "la": 41.9,
-  "lo": 12.5
- },
- {
-  "c": "Europe",
-  "t": "Russian strike sets wooden Ukrainian church ablaze",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-  "ts": 1797610659,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "German states back commission to assess possible ban on far-right AfD",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797609118,
-  "s": "BBC News · 18 Dec 2026",
-  "p": "Germany",
-  "la": 52.5,
-  "lo": 13.4
- },
- {
-  "c": "World",
-  "t": "Roger becomes first chimp to get pacemaker, sanctuary says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797608791,
-  "s": "BBC News · 18 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Argentine lawmaker tears UK flag during Falklands debate",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-  "ts": 1797608296,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Africa",
-  "t": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-  "ts": 1797608027,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
  }
 ]
