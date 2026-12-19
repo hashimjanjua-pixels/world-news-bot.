@@ -1,6 +1,61 @@
 [
  {
   "c": "Middle East",
+  "t": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+  "ts": 1797687211,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+  "ts": 1797686983,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Europe",
+  "t": "France deploys police nationwide ahead of cost-of-living protests",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+  "ts": 1797686817,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "France",
+  "la": 48.9,
+  "lo": 2.4
+ },
+ {
+  "c": "Europe",
+  "t": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+  "ts": 1797686485,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Africa",
+  "t": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+  "ts": 1797685123,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "South Africa",
+  "la": -26.2,
+  "lo": 28
+ },
+ {
+  "c": "Middle East",
   "t": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
@@ -368,54 +423,5 @@
   "u": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
   "ts": 1797655667,
   "s": "BBC News · 19 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah supporters launch fireworks toward govt headquarters",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
-  "ts": 1797653175,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Americas",
-  "t": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797651204,
-  "s": "BBC News · 19 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "UN to appoint caretaker leader after failing to pick new secretary-general",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
-  "ts": 1797650894,
-  "s": "Al Jazeera · 19 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Bolivian teachers clash with police at rally against education reforms",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
-  "ts": 1797650164,
-  "s": "Al Jazeera · 19 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-  "ts": 1797649823,
-  "s": "BBC News · 19 Dec 2026",
-  "p": "Japan",
-  "la": 35.7,
-  "lo": 139.7
  }
 ]
