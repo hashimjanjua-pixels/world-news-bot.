@@ -1,5 +1,38 @@
 [
  {
+  "c": "Middle East",
+  "t": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+  "ts": 1797683733,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+  "ts": 1797683250,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+  "ts": 1797682209,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Europe",
   "t": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
   "d": "",
@@ -384,38 +417,5 @@
   "p": "Japan",
   "la": 35.7,
   "lo": 139.7
- },
- {
-  "c": "Americas",
-  "t": "Secret burial sites found in Mexico amid outcry over missing",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
-  "ts": 1797649596,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Mexico",
-  "la": 19.4,
-  "lo": -99.1
- },
- {
-  "c": "Asia",
-  "t": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
-  "ts": 1797648269,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Philippines",
-  "la": 14.6,
-  "lo": 121
- },
- {
-  "c": "Europe",
-  "t": "Belgian inmates stage prison break worthy of cinema",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-  "ts": 1797644082,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Brussels",
-  "la": 50.8,
-  "lo": 4.4
  }
 ]
