@@ -1,5 +1,57 @@
 [
  {
+  "c": "Middle East",
+  "t": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+  "ts": 1797666597,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "Diaz scores to put Bayern back on the winning trail against Bremen",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
+  "ts": 1797665073,
+  "s": "Al Jazeera · 19 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "UN extends peacekeeping mission in DR Congo for a year",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
+  "ts": 1797664628,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "Africa",
+  "t": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
+  "ts": 1797664563,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Asia",
+  "t": "‘I just want my son’: Families of Indian miners reject compensation offer",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
+  "ts": 1797664054,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "Africa",
   "t": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
   "d": "",
@@ -203,6 +255,14 @@
  },
  {
   "c": "World",
+  "t": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797640430,
+  "s": "BBC News · 19 Dec 2026"
+ },
+ {
+  "c": "World",
   "t": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
@@ -339,68 +399,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "Luigi Mangione sentenced to over 35 years after health exec killing",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-  "ts": 1797629929,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-  "ts": 1797629652,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Asia",
-  "t": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-  "ts": 1797629375,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "World",
-  "t": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797628704,
-  "s": "BBC News · 18 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-  "ts": 1797627211,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-  "ts": 1797626865,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Japan",
-  "la": 35.7,
-  "lo": 139.7
  }
 ]
