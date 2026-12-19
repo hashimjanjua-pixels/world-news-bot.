@@ -1,5 +1,38 @@
 [
  {
+  "c": "Middle East",
+  "t": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+  "ts": 1797695105,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+  "ts": 1797693118,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+  "ts": 1797693078,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Europe",
   "t": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
   "d": "",
@@ -393,35 +426,5 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
- },
- {
-  "c": "World",
-  "t": "Hull City under investigation by regulator over stadium security disclosure",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
-  "ts": 1797661933,
-  "s": "Al Jazeera · 19 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
-  "ts": 1797661167,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "France",
-  "la": 48.9,
-  "lo": 2.4
- },
- {
-  "c": "Europe",
-  "t": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
-  "ts": 1797659138,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
  }
 ]
