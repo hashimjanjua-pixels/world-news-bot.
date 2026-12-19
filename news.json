@@ -1,6 +1,14 @@
 [
  {
   "c": "World",
+  "t": "UN set for caretaker leader: Here’s what we know",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+  "ts": 1797721879,
+  "s": "Al Jazeera · 19 Dec 2026"
+ },
+ {
+  "c": "World",
   "t": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
   "d": "",
   "u": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
@@ -412,16 +420,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-  "ts": 1797683250,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
