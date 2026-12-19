@@ -1,5 +1,16 @@
 [
  {
+  "c": "Europe",
+  "t": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
+  "ts": 1797659138,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
   "c": "Middle East",
   "t": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
   "d": "",
@@ -391,16 +402,5 @@
   "p": "United Kingdom",
   "la": 51.5,
   "lo": -0.1
- },
- {
-  "c": "Middle East",
-  "t": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-  "ts": 1797624409,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
