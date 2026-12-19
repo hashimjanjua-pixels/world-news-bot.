@@ -1,5 +1,38 @@
 [
  {
+  "c": "Africa",
+  "t": "Gas station explosion injures several and destroys cars in Nigeria",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+  "ts": 1797700944,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Gaza family mourns mother and daughter killed in Israeli strike",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+  "ts": 1797700820,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+  "ts": 1797700775,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
   "c": "Middle East",
   "t": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
   "d": "",
@@ -396,35 +429,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "World",
-  "t": "Diaz scores to put Bayern back on the winning trail against Bremen",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
-  "ts": 1797665073,
-  "s": "Al Jazeera · 19 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "UN extends peacekeeping mission in DR Congo for a year",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
-  "ts": 1797664628,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
- },
- {
-  "c": "Africa",
-  "t": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
-  "ts": 1797664563,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
  }
 ]
