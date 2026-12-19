@@ -1,5 +1,54 @@
 [
  {
+  "c": "Europe",
+  "t": "Spain’s rail operator hit by cyberattack, compromising personal data",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+  "ts": 1797711899,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Spain",
+  "la": 40.4,
+  "lo": -3.7
+ },
+ {
+  "c": "Middle East",
+  "t": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+  "ts": 1797710526,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "World",
+  "t": "Spotify Wrapped: How much does it know about you?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+  "ts": 1797710448,
+  "s": "Al Jazeera · 19 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+  "ts": 1797709980,
+  "s": "Al Jazeera · 19 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Why does London say Wallahi?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+  "ts": 1797709966,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
   "c": "Africa",
   "t": "Why Nigeria’s battleground state is split ahead of January elections",
   "d": "",
@@ -370,58 +419,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
   "ts": 1797678213,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Asia",
-  "t": "India’s food safety crisis: A growing threat to public health",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss",
-  "ts": 1797678000,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Middle East",
-  "t": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-  "ts": 1797676514,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Powerful floods leave 11 dead and more missing in Ecuador",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-  "ts": 1797675440,
-  "s": "Al Jazeera · 19 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Trump threatens to pull US troops from South Korea over trade deficit",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-  "ts": 1797670502,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "South Korea",
-  "la": 37.5,
-  "lo": 127
- },
- {
-  "c": "Middle East",
-  "t": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
-  "ts": 1797670439,
   "s": "Al Jazeera · 19 Dec 2026",
   "p": "Israel",
   "la": 31.8,
