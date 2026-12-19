@@ -1,5 +1,24 @@
 [
  {
+  "c": "Middle East",
+  "t": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+  "ts": 1797676514,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "Powerful floods leave 11 dead and more missing in Ecuador",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+  "ts": 1797675440,
+  "s": "Al Jazeera · 19 Dec 2026"
+ },
+ {
   "c": "Asia",
   "t": "Trump threatens to pull US troops from South Korea over trade deficit",
   "d": "",
@@ -386,27 +405,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-  "ts": 1797638400,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Canada’s commitment to international law stops at Palestine",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
-  "ts": 1797638131,
-  "s": "Al Jazeera · 18 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
