@@ -1,6 +1,28 @@
 [
  {
   "c": "Middle East",
+  "t": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+  "ts": 1797698815,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Europe",
+  "t": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797695999,
+  "s": "BBC News · 19 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
   "t": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
@@ -404,27 +426,5 @@
   "p": "Nigeria",
   "la": 9.1,
   "lo": 7.5
- },
- {
-  "c": "Asia",
-  "t": "‘I just want my son’: Families of Indian miners reject compensation offer",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
-  "ts": 1797664054,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Africa",
-  "t": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
-  "ts": 1797663122,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
