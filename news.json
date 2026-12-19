@@ -1,5 +1,35 @@
 [
  {
+  "c": "World",
+  "t": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+  "ts": 1797690600,
+  "s": "Al Jazeera · 19 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Mahjong revival: Why young Americans are trading phones for tiles",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
+  "ts": 1797690488,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+  "ts": 1797689254,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Middle East",
   "t": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
   "d": "",
@@ -53,6 +83,17 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
+ },
+ {
+  "c": "Asia",
+  "t": "Sydney to host William's environmental Earthshot Prize in 2027",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+  "ts": 1797685283,
+  "s": "BBC News · 19 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
  },
  {
   "c": "Africa",
@@ -382,49 +423,5 @@
   "p": "Yemen",
   "la": 15.4,
   "lo": 44.2
- },
- {
-  "c": "Americas",
-  "t": "Hegseth casts himself apart from ‘boring’ conservatives",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
-  "ts": 1797657628,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-  "ts": 1797657213,
-  "s": "BBC News · 19 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "Rubio clears way to deport Somali refugees without permanent residence",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-  "ts": 1797656257,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
-  "ts": 1797656064,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
