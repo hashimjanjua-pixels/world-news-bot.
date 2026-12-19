@@ -1,6 +1,17 @@
 [
  {
   "c": "Middle East",
+  "t": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+  "ts": 1797687705,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
   "t": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
@@ -415,13 +426,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "World",
-  "t": "Fiji extends state of disaster as El Niño fuels severe drought",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797655667,
-  "s": "BBC News · 19 Dec 2026"
  }
 ]
