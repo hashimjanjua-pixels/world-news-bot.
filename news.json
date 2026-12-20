@@ -1,5 +1,54 @@
 [
  {
+  "c": "Asia",
+  "t": "Fire kills furniture factory workers in India",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+  "ts": 1797775464,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Americas",
+  "t": "US border security chief vows to ramp up ICE arrests next year",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
+  "ts": 1797773736,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Arsenal vs Manchester United LIVE: Premier League",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
+  "ts": 1797773065,
+  "s": "Al Jazeera · 20 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+  "ts": 1797772428,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Maldives says it has documents showing historic claim to Chagos Islands",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797772283,
+  "s": "BBC News · 20 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
   "d": "",
@@ -359,57 +408,5 @@
   "p": "Australia",
   "la": -33.9,
   "lo": 151.2
- },
- {
-  "c": "Americas",
-  "t": "US Vice President JD Vance jeered at conservative convention",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
-  "ts": 1797738468,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Thief robs Brazilian reporter live on air",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
-  "ts": 1797738070,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Brazil",
-  "la": -15.8,
-  "lo": -47.9
- },
- {
-  "c": "World",
-  "t": "5.7 magnitude earthquake hits eastern Turkiye",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-  "ts": 1797737529,
-  "s": "Al Jazeera · 20 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
-  "ts": 1797736460,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Brazil",
-  "la": -15.8,
-  "lo": -47.9
- },
- {
-  "c": "Americas",
-  "t": "Can a US military aircraft sale to Libya unite its rival forces?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-  "ts": 1797734843,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
