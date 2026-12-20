@@ -1,6 +1,17 @@
 [
  {
   "c": "Middle East",
+  "t": "What will the end of the UN mission in Lebanon mean?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+  "ts": 1797801415,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Middle East",
   "t": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
@@ -400,16 +411,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Africa",
-  "t": "Drone attack in Sudan kills 13 civilians, rights group says",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
-  "ts": 1797769991,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
