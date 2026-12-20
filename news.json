@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "Thousands join Israel’s biggest protest yet against new government",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+  "ts": 1797732836,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "13 year old Iranian girl invades pitch to hug favourite player",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+  "ts": 1797730869,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Americas",
   "t": "Why are US servicemen leaving the military?",
   "d": "",
@@ -395,27 +417,5 @@
   "u": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
   "ts": 1797690600,
   "s": "Al Jazeera · 19 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Mahjong revival: Why young Americans are trading phones for tiles",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
-  "ts": 1797690488,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-  "ts": 1797689254,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
