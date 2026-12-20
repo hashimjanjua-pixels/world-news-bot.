@@ -1,5 +1,57 @@
 [
  {
+  "c": "Europe",
+  "t": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+  "ts": 1797771944,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Asia",
+  "t": "India cricket board says funds recovered after bank cyberattack",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
+  "ts": 1797771680,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+  "ts": 1797770801,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Africa",
+  "t": "Drone attack in Sudan kills 13 civilians, rights group says",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+  "ts": 1797769991,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "World",
+  "t": "Algerian goalkeeper praised for helping collapsed opponent",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
+  "ts": 1797769889,
+  "s": "Al Jazeera · 20 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "How severe is Iran’s energy crisis as winter sets in?",
   "d": "",
@@ -359,60 +411,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Thousands join Israel’s biggest protest yet against new government",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-  "ts": 1797732836,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Europe",
-  "t": "Serbia seeks international help to investigate factory explosion",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797732053,
-  "s": "BBC News · 20 Dec 2026",
-  "p": "Serbia",
-  "la": 44.8,
-  "lo": 20.5
- },
- {
-  "c": "Middle East",
-  "t": "13 year old Iranian girl invades pitch to hug favourite player",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-  "ts": 1797730869,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Americas",
-  "t": "Why are US servicemen leaving the military?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-  "ts": 1797729161,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Iraqi militias protest government disarmament order",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-  "ts": 1797728405,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
  }
 ]
