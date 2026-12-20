@@ -1,5 +1,38 @@
 [
  {
+  "c": "Middle East",
+  "t": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+  "ts": 1797765777,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+  "ts": 1797765763,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Asia",
+  "t": "New Zealand eye drought-breaking victory in second Test against Australia",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+  "ts": 1797764365,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
   "c": "World",
   "t": "Jordan executes three men over deadly church shooting",
   "d": "",
@@ -378,38 +411,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Police officers injured as Israel anti-government protests turn violent",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797725123,
-  "s": "BBC News · 20 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Anti-govt protests erupt in Israel",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-  "ts": 1797725064,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-  "ts": 1797724826,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
