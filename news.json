@@ -1,5 +1,27 @@
 [
  {
+  "c": "Europe",
+  "t": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797777731,
+  "s": "BBC News · 20 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797777503,
+  "s": "BBC News · 20 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Asia",
   "t": "Fire kills furniture factory workers in India",
   "d": "",
@@ -386,27 +408,5 @@
   "u": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
   "ts": 1797740107,
   "s": "BBC News · 20 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Chinese premiere of Dune: Part Three cancelled",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-  "ts": 1797738961,
-  "s": "BBC News · 20 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Asia",
-  "t": "Australia’s Department of Home Affairs hit by cyberattack",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-  "ts": 1797738902,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
  }
 ]
