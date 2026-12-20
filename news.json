@@ -1,6 +1,28 @@
 [
  {
   "c": "Middle East",
+  "t": "Who is Iran’s new oil minister, Hamid Bovard?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+  "ts": 1797797948,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Americas",
+  "t": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+  "ts": 1797796883,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
   "t": "Beirut shooting leaves one person dead after Hezbollah rally",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
@@ -386,24 +408,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "Jordan executes three men over deadly church shooting",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797766345,
-  "s": "BBC News · 20 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-  "ts": 1797765777,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
