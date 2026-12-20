@@ -1,6 +1,17 @@
 [
  {
   "c": "Asia",
+  "t": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
+  "ts": 1797745495,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Asia",
   "t": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
@@ -406,16 +417,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797707558,
-  "s": "BBC News · 19 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
