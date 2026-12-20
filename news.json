@@ -1,5 +1,27 @@
 [
  {
+  "c": "Asia",
+  "t": "Pakistan and India summon diplomats over border incident",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+  "ts": 1797763102,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Americas",
+  "t": "JD Vance booed and heckled at conservative conference in Arizona",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+  "ts": 1797762886,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Americas",
   "t": "Huge storm threatening Xmas travels in US East Coast: What to know",
   "d": "",
@@ -392,27 +414,5 @@
   "p": "Nigeria",
   "la": 9.1,
   "lo": 7.5
- },
- {
-  "c": "Asia",
-  "t": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-  "ts": 1797723990,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
- },
- {
-  "c": "Middle East",
-  "t": "Iran claims the US is arming dissidents. Is it true?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-  "ts": 1797723872,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
