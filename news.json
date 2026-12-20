@@ -1,6 +1,17 @@
 [
  {
   "c": "Middle East",
+  "t": "How severe is Iran’s energy crisis as winter sets in?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+  "ts": 1797768486,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
   "t": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
@@ -20,6 +31,17 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797765262,
+  "s": "BBC News · 20 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
  },
  {
   "c": "Asia",
@@ -392,24 +414,5 @@
   "p": "Iraq",
   "la": 33.3,
   "lo": 44.4
- },
- {
-  "c": "World",
-  "t": "Jordan to execute three men for deadly church attack, state media say",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-  "ts": 1797728082,
-  "s": "Al Jazeera · 20 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Cuban president warns of ‘Hell on Earth’ if US invades",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-  "ts": 1797725133,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
