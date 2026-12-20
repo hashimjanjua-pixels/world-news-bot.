@@ -1,5 +1,76 @@
 [
  {
+  "c": "Middle East",
+  "t": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
+  "ts": 1797759538,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran bans sale of GTA 6 over violence and nudity",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797759428,
+  "s": "BBC News · 20 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+  "ts": 1797758673,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "World",
+  "t": "Belgian students protest police brutality and tuition fees",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
+  "ts": 1797758418,
+  "s": "Al Jazeera · 20 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
+  "ts": 1797758304,
+  "s": "Al Jazeera · 20 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Rhetoric vs reality: Israel’s new PR offensive",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+  "ts": 1797757739,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Asia",
+  "t": "Cyberattack hits Australia’s Home Affairs Department",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+  "ts": 1797757495,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
   "c": "Europe",
   "t": "British universities can no longer take international students for granted",
   "d": "",
@@ -337,82 +408,5 @@
   "u": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
   "ts": 1797718296,
   "s": "Al Jazeera · 19 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-  "ts": 1797717639,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
- },
- {
-  "c": "Europe",
-  "t": "Police fire tear gas as anti-government protests sweep France",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-  "ts": 1797717226,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "France",
-  "la": 48.9,
-  "lo": 2.4
- },
- {
-  "c": "Americas",
-  "t": "Three survivors rescued after US boat strike in Pacific",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-  "ts": 1797714629,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-  "ts": 1797713808,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Israel imposes sweeping movement restrictions across West Bank",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-  "ts": 1797713536,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797712697,
-  "s": "BBC News · 19 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Spain’s rail operator hit by cyberattack, compromising personal data",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-  "ts": 1797711899,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Spain",
-  "la": 40.4,
-  "lo": -3.7
  }
 ]
