@@ -1,5 +1,27 @@
 [
  {
+  "c": "Asia",
+  "t": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797744403,
+  "s": "BBC News · 20 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
+  "c": "Asia",
+  "t": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
+  "ts": 1797743866,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "Americas",
   "t": "US strike on alleged drug boat in Caribbean kills four",
   "d": "",
@@ -9,6 +31,14 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Vance calls out hecklers as he's booed at conservative conference",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797740107,
+  "s": "BBC News · 20 Dec 2026"
  },
  {
   "c": "Asia",
@@ -387,35 +417,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797707240,
-  "s": "BBC News · 19 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-  "ts": 1797703470,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Americas",
-  "t": "As the US slashes food aid, charities in its capital struggle to keep up",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-  "ts": 1797702774,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
