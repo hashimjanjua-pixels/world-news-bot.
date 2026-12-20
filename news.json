@@ -1,5 +1,60 @@
 [
  {
+  "c": "Middle East",
+  "t": "Anti-govt protests erupt in Israel",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+  "ts": 1797725064,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+  "ts": 1797724826,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Africa",
+  "t": "Why has Nigeria’s national power grid crashed again?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+  "ts": 1797724106,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Asia",
+  "t": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+  "ts": 1797723990,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran claims the US is arming dissidents. Is it true?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+  "ts": 1797723872,
+  "s": "Al Jazeera · 19 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "World",
   "t": "UN set for caretaker leader: Here’s what we know",
   "d": "",
@@ -365,60 +420,5 @@
   "p": "France",
   "la": 48.9,
   "lo": 2.4
- },
- {
-  "c": "Europe",
-  "t": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-  "ts": 1797686485,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Asia",
-  "t": "Sydney to host William's environmental Earthshot Prize in 2027",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-  "ts": 1797685283,
-  "s": "BBC News · 19 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "Africa",
-  "t": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
-  "ts": 1797685123,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "South Africa",
-  "la": -26.2,
-  "lo": 28
- },
- {
-  "c": "Asia",
-  "t": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-  "ts": 1797683878,
-  "s": "BBC News · 19 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Middle East",
-  "t": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
-  "ts": 1797683733,
-  "s": "Al Jazeera · 19 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
