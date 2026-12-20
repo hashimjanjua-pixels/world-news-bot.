@@ -1,5 +1,46 @@
 [
  {
+  "c": "Americas",
+  "t": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797786748,
+  "s": "BBC News · 20 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+  "ts": 1797785188,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "World",
+  "t": "Jordan executes nine convicted of ‘terrorist’ crimes",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+  "ts": 1797784787,
+  "s": "Al Jazeera · 20 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+  "ts": 1797783807,
+  "s": "BBC News · 20 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Middle East",
   "t": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
   "d": "",
@@ -63,12 +104,45 @@
   "lo": 46.7
  },
  {
+  "c": "Africa",
+  "t": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+  "ts": 1797781092,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "South Africa",
+  "la": -26.2,
+  "lo": 28
+ },
+ {
+  "c": "Americas",
+  "t": "Cuba warns against US invasion: Will Trump topple its communist government?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+  "ts": 1797780568,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "Vance calls out hecklers as he's booed at conservative conference",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
   "ts": 1797780553,
   "s": "BBC News · 20 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+  "ts": 1797779770,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
  },
  {
   "c": "Asia",
@@ -340,76 +414,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Iran bans sale of GTA 6 over violence and nudity",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797759428,
-  "s": "BBC News · 20 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-  "ts": 1797758673,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "World",
-  "t": "Belgian students protest police brutality and tuition fees",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
-  "ts": 1797758418,
-  "s": "Al Jazeera · 20 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
-  "ts": 1797758304,
-  "s": "Al Jazeera · 20 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Rhetoric vs reality: Israel’s new PR offensive",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
-  "ts": 1797757739,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Asia",
-  "t": "Cyberattack hits Australia’s Home Affairs Department",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-  "ts": 1797757495,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "Europe",
-  "t": "British universities can no longer take international students for granted",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
-  "ts": 1797752826,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
  }
 ]
