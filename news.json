@@ -1,6 +1,28 @@
 [
  {
   "c": "Middle East",
+  "t": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+  "ts": 1797799628,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "Local New York governments sue Trump over Lake Ontario name change",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+  "ts": 1797799202,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
   "t": "Who is Iran’s new oil minister, Hamid Bovard?",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
@@ -389,24 +411,5 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
- },
- {
-  "c": "World",
-  "t": "Algerian goalkeeper praised for helping collapsed opponent",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
-  "ts": 1797769889,
-  "s": "Al Jazeera · 20 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "How severe is Iran’s energy crisis as winter sets in?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
-  "ts": 1797768486,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
