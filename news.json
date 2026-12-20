@@ -1,5 +1,27 @@
 [
  {
+  "c": "Americas",
+  "t": "Huge storm threatening Xmas travels in US East Coast: What to know",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+  "ts": 1797761109,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "War and poverty put pregnant women’s lives at risk in Yemen",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+  "ts": 1797760863,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
   "c": "Middle East",
   "t": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
   "d": "",
@@ -392,21 +414,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "UN set for caretaker leader: Here’s what we know",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
-  "ts": 1797721879,
-  "s": "Al Jazeera · 19 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-  "ts": 1797718296,
-  "s": "Al Jazeera · 19 Dec 2026"
  }
 ]
