@@ -1,6 +1,17 @@
 [
  {
   "c": "Middle East",
+  "t": "Beirut shooting leaves one person dead after Hezbollah rally",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+  "ts": 1797795177,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Middle East",
   "t": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
@@ -377,6 +388,14 @@
   "lo": 51.4
  },
  {
+  "c": "World",
+  "t": "Jordan executes three men over deadly church shooting",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797766345,
+  "s": "BBC News · 20 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
   "d": "",
@@ -386,27 +405,5 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
-  "ts": 1797765763,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797765262,
-  "s": "BBC News · 20 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
