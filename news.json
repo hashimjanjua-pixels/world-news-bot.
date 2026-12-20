@@ -1,5 +1,16 @@
 [
  {
+  "c": "Asia",
+  "t": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+  "ts": 1797805738,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "Middle East",
   "t": "What will the end of the UN mission in Lebanon mean?",
   "d": "",
@@ -400,16 +411,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "Middle East",
-  "t": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-  "ts": 1797770801,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
