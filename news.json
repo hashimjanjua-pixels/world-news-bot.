@@ -1,5 +1,54 @@
 [
  {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+  "ts": 1797791129,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "Chile suspends Anglo American copper mine after toxic river spill",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+  "ts": 1797790195,
+  "s": "Al Jazeera · 20 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+  "ts": 1797789317,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Cuba ‘ready for dialogue’, ambassador to UN says",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+  "ts": 1797788767,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Cuba",
+  "la": 23.1,
+  "lo": -82.4
+ },
+ {
+  "c": "World",
+  "t": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+  "ts": 1797788357,
+  "s": "Al Jazeera · 20 Dec 2026"
+ },
+ {
   "c": "Americas",
   "t": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
   "d": "",
@@ -359,60 +408,5 @@
   "u": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
   "ts": 1797764242,
   "s": "BBC News · 20 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Pakistan and India summon diplomats over border incident",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-  "ts": 1797763102,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Americas",
-  "t": "JD Vance booed and heckled at conservative conference in Arizona",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-  "ts": 1797762886,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Huge storm threatening Xmas travels in US East Coast: What to know",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-  "ts": 1797761109,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "War and poverty put pregnant women’s lives at risk in Yemen",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-  "ts": 1797760863,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Middle East",
-  "t": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
-  "ts": 1797759538,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
