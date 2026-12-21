@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "Will Benjamin Netanyahu be able to make a comeback?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+  "ts": 1797878477,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+  "ts": 1797877581,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Africa",
   "t": "Sudan gold mine collapse kills at least 30 people",
   "d": "",
@@ -395,24 +417,5 @@
   "p": "Australia",
   "la": -33.9,
   "lo": 151.2
- },
- {
-  "c": "World",
-  "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797848576,
-  "s": "BBC News · 21 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
-  "ts": 1797848045,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
