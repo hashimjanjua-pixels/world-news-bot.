@@ -1,5 +1,38 @@
 [
  {
+  "c": "Middle East",
+  "t": "Students narrowly escape university fire in Hama, Syria",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+  "ts": 1797810382,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Syria",
+  "la": 33.5,
+  "lo": 36.3
+ },
+ {
+  "c": "Middle East",
+  "t": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+  "ts": 1797809535,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Americas",
+  "t": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+  "ts": 1797809466,
+  "s": "Al Jazeera · 20 Dec 2026",
+  "p": "Brazil",
+  "la": -15.8,
+  "lo": -47.9
+ },
+ {
   "c": "Asia",
   "t": "Indian mine blast death toll rises to 50 as rescue enters final phase",
   "d": "",
@@ -381,35 +414,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "World",
-  "t": "Maldives says it has documents showing historic claim to Chagos Islands",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797772283,
-  "s": "BBC News · 20 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-  "ts": 1797771944,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Asia",
-  "t": "India cricket board says funds recovered after bank cyberattack",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-  "ts": 1797771680,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
  }
 ]
