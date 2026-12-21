@@ -1,6 +1,17 @@
 [
  {
   "c": "Americas",
+  "t": "Why Canada is asking citizens to keep cash on hand",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797894167,
+  "s": "BBC News · 21 Dec 2026",
+  "p": "Canada",
+  "la": 45.4,
+  "lo": -75.7
+ },
+ {
+  "c": "Americas",
   "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -409,16 +420,5 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
- },
- {
-  "c": "Middle East",
-  "t": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
-  "ts": 1797858836,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
