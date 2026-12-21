@@ -1,6 +1,39 @@
 [
  {
   "c": "Middle East",
+  "t": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
+  "ts": 1797846463,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Europe",
+  "t": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797846089,
+  "s": "BBC News · 21 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Europe",
+  "t": "Real Madrid down Deportivo 3-0 as Mbappe scores twice, Atletico win",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win?traffic_source=rss",
+  "ts": 1797845731,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Spain",
+  "la": 40.4,
+  "lo": -3.7
+ },
+ {
+  "c": "Middle East",
   "t": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
@@ -369,38 +402,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "Africa",
-  "t": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
-  "ts": 1797811826,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-  "ts": 1797811200,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Students narrowly escape university fire in Hama, Syria",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-  "ts": 1797810382,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Syria",
-  "la": 33.5,
-  "lo": 36.3
  }
 ]
