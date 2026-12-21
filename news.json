@@ -1,5 +1,57 @@
 [
  {
+  "c": "Africa",
+  "t": "Famine threatens South Sudan as millions face worsening hunger",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+  "ts": 1797889289,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Americas",
+  "t": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+  "ts": 1797889031,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Venezuela",
+  "la": 10.5,
+  "lo": -66.9
+ },
+ {
+  "c": "World",
+  "t": "Manchester United go rock bottom of the Premier League",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
+  "ts": 1797888515,
+  "s": "Al Jazeera · 21 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+  "ts": 1797888082,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Four people killed in drone attack on Iraq highway",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+  "ts": 1797887129,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Iraq",
+  "la": 33.3,
+  "lo": 44.4
+ },
+ {
   "c": "Europe",
   "t": "British court sentences man to life for raping ex-wife in Pelicot-like case",
   "d": "",
@@ -368,57 +420,5 @@
   "u": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
   "ts": 1797857255,
   "s": "BBC News · 21 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "US braces for storm that could bring Christmas travel disruption",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797857185,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-  "ts": 1797855331,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "Japan",
-  "la": 35.7,
-  "lo": 139.7
- },
- {
-  "c": "World",
-  "t": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
-  "ts": 1797855182,
-  "s": "Al Jazeera · 21 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "North Korea’s growing nuclear and missile arsenal, visualised",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
-  "ts": 1797855148,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "North Korea",
-  "la": 39,
-  "lo": 125.8
- },
- {
-  "c": "Middle East",
-  "t": "French FM enters Gaza, calls on Israel to lift blockade",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-  "ts": 1797855148,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
