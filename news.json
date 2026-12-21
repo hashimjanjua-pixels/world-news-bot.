@@ -1,6 +1,25 @@
 [
  {
   "c": "Middle East",
+  "t": "Israel suspected in Iranian scientist assassination",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+  "ts": 1797828423,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+  "ts": 1797827658,
+  "s": "Al Jazeera · 21 Dec 2026"
+ },
+ {
+  "c": "Middle East",
   "t": "Iraq, Kurdish authorities reach border deal amid tensions",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
@@ -275,6 +294,17 @@
  },
  {
   "c": "Americas",
+  "t": "'Dunesday' helps smash US box office record with $465m weekend",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797797113,
+  "s": "BBC News · 20 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
   "t": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
@@ -326,6 +356,17 @@
   "lo": 35.2
  },
  {
+  "c": "Americas",
+  "t": "Storm to cause 'problems with Christmas travel' in the US",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797790830,
+  "s": "BBC News · 20 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "Chile suspends Anglo American copper mine after toxic river spill",
   "d": "",
@@ -373,46 +414,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
   "ts": 1797788357,
   "s": "Al Jazeera · 20 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797786748,
-  "s": "BBC News · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-  "ts": 1797785188,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "World",
-  "t": "Jordan executes nine convicted of ‘terrorist’ crimes",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-  "ts": 1797784787,
-  "s": "Al Jazeera · 20 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-  "ts": 1797783807,
-  "s": "BBC News · 20 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
