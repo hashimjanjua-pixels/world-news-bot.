@@ -118,6 +118,17 @@
   "lo": 77.2
  },
  {
+  "c": "Europe",
+  "t": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797805155,
+  "s": "BBC News · 20 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Middle East",
   "t": "What will the end of the UN mission in Lebanon mean?",
   "d": "",
@@ -406,16 +417,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Asia",
-  "t": "Rohingya ‘held for ransom’ on uninhabited Thai island",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
-  "ts": 1797778997,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
  }
 ]
