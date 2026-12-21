@@ -1,6 +1,69 @@
 [
  {
   "c": "Asia",
+  "t": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+  "ts": 1797860458,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "World",
+  "t": "Four Seasons singer Frankie Valli dies aged 92",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797859568,
+  "s": "BBC News · 21 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+  "ts": 1797859464,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "Middle East",
+  "t": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
+  "ts": 1797858836,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Europe",
+  "t": "European investigators to help Serbia establish cause of deadly explosion",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797858510,
+  "s": "BBC News · 21 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
+  "c": "Americas",
+  "t": "Aliens and Terminator actor Lance Henriksen dies at 86",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797858096,
+  "s": "BBC News · 21 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Asia",
   "t": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
   "d": "",
   "u": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
@@ -348,59 +411,5 @@
   "p": "Australia",
   "la": -33.9,
   "lo": 151.2
- },
- {
-  "c": "World",
-  "t": "Malaysia’s PM under pressure after coalition partner quits",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
-  "ts": 1797835181,
-  "s": "Al Jazeera · 21 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797834280,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "World",
-  "t": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
-  "ts": 1797833749,
-  "s": "Al Jazeera · 21 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Equatorial Guinea president's son freed after repaying money for plane sale",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797833407,
-  "s": "BBC News · 21 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
-  "ts": 1797833133,
-  "s": "Al Jazeera · 21 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Judge gets emotional freeing man wrongly jailed for 16 years",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
-  "ts": 1797831569,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
