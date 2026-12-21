@@ -1,5 +1,57 @@
 [
  {
+  "c": "Americas",
+  "t": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+  "ts": 1797815997,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+  "ts": 1797814283,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "Cyberattack targets Libya’s government websites, disrupts services",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+  "ts": 1797813467,
+  "s": "Al Jazeera · 21 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+  "ts": 1797811826,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+  "ts": 1797811200,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Middle East",
   "t": "Students narrowly escape university fire in Hama, Syria",
   "d": "",
@@ -362,57 +414,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797777503,
-  "s": "BBC News · 20 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Asia",
-  "t": "Fire kills furniture factory workers in India",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-  "ts": 1797775464,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Americas",
-  "t": "US border security chief vows to ramp up ICE arrests next year",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
-  "ts": 1797773736,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Arsenal vs Manchester United LIVE: Premier League",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
-  "ts": 1797773065,
-  "s": "Al Jazeera · 20 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-  "ts": 1797772428,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
