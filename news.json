@@ -1,5 +1,49 @@
 [
  {
+  "c": "Americas",
+  "t": "Rory Stewart: The United States may no longer be on our side",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
+  "ts": 1797872400,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+  "ts": 1797871869,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "France’s foreign minister briefly visits Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+  "ts": 1797871673,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "Greenland's PM says plan made in case he was seized by US",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797871655,
+  "s": "BBC News · 21 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Europe",
   "t": "Serbian police arrest former PM and eight others over corruption",
   "d": "",
@@ -367,49 +411,5 @@
   "p": "Egypt",
   "la": 30,
   "lo": 31.2
- },
- {
-  "c": "Middle East",
-  "t": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
-  "ts": 1797846463,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Europe",
-  "t": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797846089,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "Real Madrid down Deportivo 3-0 as Mbappe scores twice, Atletico win",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win?traffic_source=rss",
-  "ts": 1797845731,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Spain",
-  "la": 40.4,
-  "lo": -3.7
- },
- {
-  "c": "Middle East",
-  "t": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-  "ts": 1797845314,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "Gulf region",
-  "la": 24.7,
-  "lo": 46.7
  }
 ]
