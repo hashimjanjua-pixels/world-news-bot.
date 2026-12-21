@@ -154,6 +154,14 @@
   "lo": 32.5
  },
  {
+  "c": "World",
+  "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797864819,
+  "s": "BBC News · 21 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "Russia rejects links to Serbia blast as EU investigators launch probe",
   "d": "",
@@ -406,16 +414,5 @@
   "p": "Bangladesh",
   "la": 23.8,
   "lo": 90.4
- },
- {
-  "c": "Asia",
-  "t": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
-  "ts": 1797848688,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
  }
 ]
