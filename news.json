@@ -1,5 +1,40 @@
 [
  {
+  "c": "World",
+  "t": "Malaysia’s PM under pressure after coalition partner quits",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
+  "ts": 1797835181,
+  "s": "Al Jazeera · 21 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797834280,
+  "s": "BBC News · 21 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "World",
+  "t": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
+  "ts": 1797833749,
+  "s": "Al Jazeera · 21 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
+  "ts": 1797833133,
+  "s": "Al Jazeera · 21 Dec 2026"
+ },
+ {
   "c": "Americas",
   "t": "Judge gets emotional freeing man wrongly jailed for 16 years",
   "d": "",
@@ -373,46 +408,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "Storm to cause 'problems with Christmas travel' in the US",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797790830,
-  "s": "BBC News · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Chile suspends Anglo American copper mine after toxic river spill",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-  "ts": 1797790195,
-  "s": "Al Jazeera · 20 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797789428,
-  "s": "BBC News · 20 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Americas",
-  "t": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-  "ts": 1797789317,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
