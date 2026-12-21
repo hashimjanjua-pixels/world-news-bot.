@@ -1,5 +1,35 @@
 [
  {
+  "c": "Americas",
+  "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797892280,
+  "s": "BBC News · 21 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+  "ts": 1797890852,
+  "s": "Al Jazeera · 21 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+  "ts": 1797890159,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
   "c": "Africa",
   "t": "Famine threatens South Sudan as millions face worsening hunger",
   "d": "",
@@ -91,6 +121,17 @@
   "u": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
   "ts": 1797883250,
   "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797883129,
+  "s": "BBC News · 21 Dec 2026",
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
@@ -379,46 +420,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Europe",
-  "t": "European investigators to help Serbia establish cause of deadly explosion",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797858510,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "Serbia",
-  "la": 44.8,
-  "lo": 20.5
- },
- {
-  "c": "Americas",
-  "t": "Aliens and Terminator actor Lance Henriksen dies at 86",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797858096,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
-  "ts": 1797857380,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "World",
-  "t": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797857255,
-  "s": "BBC News · 21 Dec 2026"
  }
 ]
