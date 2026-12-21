@@ -1,6 +1,72 @@
 [
  {
   "c": "Europe",
+  "t": "Serbian police arrest former PM and eight others over corruption",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+  "ts": 1797869306,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+  "ts": 1797869283,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Europe",
+  "t": "Is UK PM Andy Burnham on track to end homelessness?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
+  "ts": 1797869055,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Middle East",
+  "t": "At least three killed after Israel shells UNRWA building in Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+  "ts": 1797868881,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Europe",
+  "t": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss",
+  "ts": 1797868162,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Africa",
+  "t": "Sudan drone attack kills more than 40 civilians, says MSF",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+  "ts": 1797868092,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Europe",
   "t": "Russia rejects links to Serbia blast as EU investigators launch probe",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
@@ -345,68 +411,5 @@
   "p": "Gulf region",
   "la": 24.7,
   "lo": 46.7
- },
- {
-  "c": "World",
-  "t": "Arsenal leave Man United bottom of the table for Christmas – key takeaways",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/21/manchester-united-relegation-christmas-arsenal-fernandes-pochettino?traffic_source=rss",
-  "ts": 1797844306,
-  "s": "Al Jazeera · 21 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Gaza at a crossroads: Can Palestinians move beyond survival?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss",
-  "ts": 1797843725,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Two more ships attacked in Hormuz as Iran remains defiant",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-  "ts": 1797842270,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
-  "ts": 1797841739,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
-  "ts": 1797841457,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Middle East",
-  "t": "Iran’s security establishment is taking over rationing and losing cover",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
-  "ts": 1797840223,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
