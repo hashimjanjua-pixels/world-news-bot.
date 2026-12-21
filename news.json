@@ -1,5 +1,35 @@
 [
  {
+  "c": "Europe",
+  "t": "Russia rejects links to Serbia blast as EU investigators launch probe",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+  "ts": 1797863662,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "Americas",
+  "t": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797863343,
+  "s": "BBC News · 21 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Football match in Benin halted after swarm of bees invades pitch",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+  "ts": 1797861674,
+  "s": "Al Jazeera · 21 Dec 2026"
+ },
+ {
   "c": "Asia",
   "t": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
   "d": "",
@@ -378,38 +408,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Asia",
-  "t": "China confirms three MERS cases to WHO",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
-  "ts": 1797839896,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Middle East",
-  "t": "How Israel turned Jordan’s water scarcity into political dependency",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
-  "ts": 1797839894,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Asia",
-  "t": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797837904,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
  }
 ]
