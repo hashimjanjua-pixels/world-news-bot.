@@ -1,6 +1,77 @@
 [
  {
   "c": "Middle East",
+  "t": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+  "ts": 1797850264,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Europe",
+  "t": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+  "ts": 1797849785,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Asia",
+  "t": "Thai authorities rescue 240 people, probe suspected trafficking network",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+  "ts": 1797849335,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
+ },
+ {
+  "c": "Asia",
+  "t": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
+  "ts": 1797848688,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
+  "c": "World",
+  "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797848576,
+  "s": "BBC News · 21 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
+  "ts": 1797848045,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "World",
+  "t": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+  "ts": 1797847861,
+  "s": "Al Jazeera · 21 Dec 2026"
+ },
+ {
+  "c": "Middle East",
   "t": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
@@ -328,79 +399,5 @@
   "p": "Yemen",
   "la": 15.4,
   "lo": 44.2
- },
- {
-  "c": "Asia",
-  "t": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797819032,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "Americas",
-  "t": "US braces for storm that could bring Christmas travel disruption",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797818965,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "US Senate passes chip export controls amid Nvidia scandal",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-  "ts": 1797817588,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
-  "ts": 1797815997,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-  "ts": 1797814283,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "Cyberattack targets Libya’s government websites, disrupts services",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-  "ts": 1797813467,
-  "s": "Al Jazeera · 21 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797811942,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
  }
 ]
