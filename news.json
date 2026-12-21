@@ -1,5 +1,60 @@
 [
  {
+  "c": "Middle East",
+  "t": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+  "ts": 1797841739,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+  "ts": 1797841457,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran’s security establishment is taking over rationing and losing cover",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
+  "ts": 1797840223,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Asia",
+  "t": "China confirms three MERS cases to WHO",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+  "ts": 1797839896,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Middle East",
+  "t": "How Israel turned Jordan’s water scarcity into political dependency",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+  "ts": 1797839894,
+  "s": "Al Jazeera · 21 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "World",
   "t": "Malaysia’s PM under pressure after coalition partner quits",
   "d": "",
@@ -28,6 +83,14 @@
  },
  {
   "c": "World",
+  "t": "Equatorial Guinea president's son freed after repaying money for plane sale",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797833407,
+  "s": "BBC News · 21 Dec 2026"
+ },
+ {
+  "c": "World",
   "t": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
@@ -47,11 +110,52 @@
  },
  {
   "c": "World",
+  "t": "Four Seasons singer Frankie Valli has died aged 92",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797831300,
+  "s": "BBC News · 21 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797830951,
+  "s": "BBC News · 21 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "World",
   "t": "Death toll rises to 19 in Ecuador floods linked to El Nino",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
   "ts": 1797830453,
   "s": "Al Jazeera · 21 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "European investigators to help Serbia establish cause of deadly explosion",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797830099,
+  "s": "BBC News · 21 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
+  "c": "Asia",
+  "t": "China detains 60 people in diseased pork scandal",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797829606,
+  "s": "BBC News · 21 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
  },
  {
   "c": "Middle East",
@@ -82,6 +186,17 @@
   "p": "Iraq",
   "la": 33.3,
   "lo": 44.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797823239,
+  "s": "BBC News · 21 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
  },
  {
   "c": "World",
@@ -290,123 +405,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "What will the end of the UN mission in Lebanon mean?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-  "ts": 1797801415,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-  "ts": 1797800774,
-  "s": "BBC News · 20 Dec 2026",
-  "p": "Gulf region",
-  "la": 24.7,
-  "lo": 46.7
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-  "ts": 1797799628,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "Local New York governments sue Trump over Lake Ontario name change",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-  "ts": 1797799202,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Who is Iran’s new oil minister, Hamid Bovard?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-  "ts": 1797797948,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Americas",
-  "t": "'Dunesday' helps smash US box office record with $465m weekend",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797797113,
-  "s": "BBC News · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-  "ts": 1797796883,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Beirut shooting leaves one person dead after Hezbollah rally",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-  "ts": 1797795177,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-  "ts": 1797791864,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Manchester United go bottom of Premier League table after defeat to Arsenal",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
-  "ts": 1797791597,
-  "s": "Al Jazeera · 20 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-  "ts": 1797791129,
-  "s": "Al Jazeera · 20 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
