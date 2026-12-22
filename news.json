@@ -1,6 +1,28 @@
 [
  {
   "c": "Middle East",
+  "t": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+  "ts": 1797971272,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Europe",
+  "t": "What we know about Ukraine's new ballistic missile",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797969843,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
   "t": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
   "d": "",
   "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
@@ -17,6 +39,17 @@
   "u": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
   "ts": 1797969471,
   "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Trump confirms deal to sell historic building near White House to his library foundation",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797969109,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "Africa",
@@ -57,6 +90,17 @@
   "d": "",
   "u": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
   "ts": 1797967515,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+  "ts": 1797966910,
   "s": "Al Jazeera · 22 Dec 2026",
   "p": "United States",
   "la": 38.9,
@@ -373,49 +417,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Asia",
-  "t": "China warns the US over threats to Cuba. What can it do?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
-  "ts": 1797944701,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Middle East",
-  "t": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
-  "ts": 1797944455,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Europe",
-  "t": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
-  "ts": 1797944309,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Europe",
-  "t": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797944255,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
  }
 ]
