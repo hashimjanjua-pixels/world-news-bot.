@@ -1,5 +1,27 @@
 [
  {
+  "c": "Asia",
+  "t": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+  "ts": 1797912933,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Palestinian man saves puppy after Israeli demolition",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+  "ts": 1797911922,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "World",
   "t": "New York mass shooter convicted of hate crimes, may face death penalty",
   "d": "",
@@ -383,27 +405,5 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
- },
- {
-  "c": "Americas",
-  "t": "Rory Stewart: The United States may no longer be on our side",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
-  "ts": 1797872400,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
-  "ts": 1797871869,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
