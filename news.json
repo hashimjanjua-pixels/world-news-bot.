@@ -1,5 +1,90 @@
 [
  {
+  "c": "Asia",
+  "t": "China warns the US over threats to Cuba. What can it do?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
+  "ts": 1797944701,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+  "ts": 1797944455,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Europe",
+  "t": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+  "ts": 1797944309,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "Europe",
+  "t": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797944255,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran blames US for deadly drone strike in Iraq",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797943633,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Al-Hilal’s Watkins dismisses Premier League return amid Man United link",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss",
+  "ts": 1797943611,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Gulf region",
+  "la": 24.7,
+  "lo": 46.7
+ },
+ {
+  "c": "World",
+  "t": "Major Xbox outage stops some gamers from logging in and playing games",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797943471,
+  "s": "BBC News · 22 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797943354,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
   "d": "",
@@ -337,82 +422,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
   "ts": 1797916305,
-  "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "NASA chief urges Space Force protection amid ‘threatening assets’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
-  "ts": 1797915976,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Death toll rises to 19 as search for Ecuador flood victims continues",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-  "ts": 1797915902,
-  "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-  "ts": 1797915641,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Asia",
-  "t": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
-  "ts": 1797912933,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "Middle East",
-  "t": "Palestinian man saves puppy after Israeli demolition",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
-  "ts": 1797911922,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "New York mass shooter convicted of hate crimes, may face death penalty",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-  "ts": 1797910806,
-  "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-  "ts": 1797909849,
-  "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "UN Security Council recommends Catherine Pollard as interim chief",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-  "ts": 1797908594,
   "s": "Al Jazeera · 22 Dec 2026"
  }
 ]
