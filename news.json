@@ -1,5 +1,60 @@
 [
  {
+  "c": "Africa",
+  "t": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797961090,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Asia",
+  "t": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
+  "ts": 1797960641,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Africa",
+  "t": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797960264,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli attacks kill five Palestinians across Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+  "ts": 1797959714,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Houthis and Yemen government trade blame after strike kills 17",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797959511,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
   "c": "Europe",
   "t": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
   "d": "",
@@ -359,60 +414,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "Asia",
-  "t": "China decries US disruption of its Latin America ties after visas revoked",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-  "ts": 1797939955,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Asia",
-  "t": "India vs Sri Lanka LIVE: First T20 cricket international",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
-  "ts": 1797938243,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Middle East",
-  "t": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-  "ts": 1797936851,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Asia",
-  "t": "Is Japan’s $410bn defence overhaul aimed at countering China?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
-  "ts": 1797935085,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Middle East",
-  "t": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-  "ts": 1797934710,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
