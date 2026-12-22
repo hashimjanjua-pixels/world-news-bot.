@@ -1,5 +1,32 @@
 [
  {
+  "c": "World",
+  "t": "Six members of Maradona's medical team guilty of contributing to his death",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797954694,
+  "s": "BBC News · 22 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+  "ts": 1797952971,
+  "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+  "ts": 1797952707,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Middle East",
   "t": "US approves $12bn ballistic warning system sale to Saudi Arabia",
   "d": "",
@@ -387,38 +414,5 @@
   "u": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
   "ts": 1797930703,
   "s": "BBC News · 22 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
-  "ts": 1797930455,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Europe",
-  "t": "The German government risks losing the public on foreign policy",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
-  "ts": 1797927509,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Germany",
-  "la": 52.5,
-  "lo": 13.4
- },
- {
-  "c": "Middle East",
-  "t": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-  "ts": 1797927260,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
