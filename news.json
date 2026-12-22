@@ -324,6 +324,14 @@
   "lo": 35.5
  },
  {
+  "c": "World",
+  "t": "Six members of Maradona's medical team guilty of contributing to his death",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797962286,
+  "s": "BBC News · 22 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
   "d": "",
@@ -418,13 +426,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "Diego Maradona: The people’s anti-colonial footballer",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
-  "ts": 1797955438,
-  "s": "Al Jazeera · 22 Dec 2026"
  }
 ]
