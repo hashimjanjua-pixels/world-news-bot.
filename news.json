@@ -1,6 +1,50 @@
 [
  {
   "c": "Middle East",
+  "t": "Father tries to build a life in Spain after Israel killed his wife and son",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+  "ts": 1797975112,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Are Hezbollah protests an existential fight?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+  "ts": 1797974779,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Americas",
+  "t": "Blackouts and high prices dim Christmas in Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
+  "ts": 1797974506,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Cuba",
+  "la": 23.1,
+  "lo": -82.4
+ },
+ {
+  "c": "Africa",
+  "t": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+  "ts": 1797974342,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Egypt",
+  "la": 30,
+  "lo": 31.2
+ },
+ {
+  "c": "Middle East",
   "t": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
@@ -42,6 +86,14 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "SpaceX makes historic double catch of Starship rocket",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797970414,
+  "s": "BBC News · 22 Dec 2026"
  },
  {
   "c": "Europe",
@@ -365,57 +417,5 @@
   "u": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
   "ts": 1797951263,
   "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Chilean police use water cannons against river pollution protesters",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
-  "ts": 1797950792,
-  "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "China and EU criticise US move to restrict AI chip exports",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797950308,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Middle East",
-  "t": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
-  "ts": 1797950276,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797948468,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Iran undergoes another shutdown amid energy woes, flu outbreak",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
-  "ts": 1797947141,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
