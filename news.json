@@ -1,5 +1,49 @@
 [
  {
+  "c": "Europe",
+  "t": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+  "ts": 1797965279,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Europe",
+  "t": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+  "ts": 1797964688,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
+  "c": "Americas",
+  "t": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+  "ts": 1797964457,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "France’s Macron proposes new multinational force in Lebanon",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+  "ts": 1797964188,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Middle East",
   "t": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
   "d": "",
@@ -370,49 +414,5 @@
   "p": "Yemen",
   "la": 15.4,
   "lo": 44.2
- },
- {
-  "c": "Middle East",
-  "t": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
-  "ts": 1797941557,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Bodies of Iranians killed in drone strike arrive in Iran",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
-  "ts": 1797941553,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797941460,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797940602,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
