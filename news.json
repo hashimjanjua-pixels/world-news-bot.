@@ -1,5 +1,27 @@
 [
  {
+  "c": "Europe",
+  "t": "As the AfD enters power, some in eastern Germany organise to resist",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
+  "ts": 1797923148,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Germany",
+  "la": 52.5,
+  "lo": 13.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Are Israel’s far-right media outlets and Nation State Law under attack?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
+  "ts": 1797922938,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Asia",
   "t": "Why cleaning human waste in Pakistan is a question of caste",
   "d": "",
@@ -380,24 +402,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Africa",
-  "t": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-  "ts": 1797881752,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "World",
-  "t": "Two polar bears killed in Iceland after rare sighting in country",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-  "ts": 1797879517,
-  "s": "BBC News · 21 Dec 2026"
  }
 ]
