@@ -1,5 +1,76 @@
 [
  {
+  "c": "Americas",
+  "t": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+  "ts": 1797933419,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Argentina",
+  "la": -34.6,
+  "lo": -58.4
+ },
+ {
+  "c": "Asia",
+  "t": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
+  "ts": 1797933067,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
+  "c": "Americas",
+  "t": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+  "ts": 1797931612,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+  "ts": 1797931520,
+  "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797930827,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "World",
+  "t": "Singapore jails man who punched passenger for reclining seat on flight",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797930703,
+  "s": "BBC News · 22 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+  "ts": 1797930455,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
   "c": "Europe",
   "t": "The German government risks losing the public on foreign policy",
   "d": "",
@@ -331,76 +402,5 @@
   "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
   "ts": 1797893217,
   "s": "BBC News · 21 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797893075,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797892280,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
-  "ts": 1797890852,
-  "s": "Al Jazeera · 21 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-  "ts": 1797890159,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Africa",
-  "t": "Famine threatens South Sudan as millions face worsening hunger",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-  "ts": 1797889289,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Americas",
-  "t": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-  "ts": 1797889031,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Venezuela",
-  "la": 10.5,
-  "lo": -66.9
- },
- {
-  "c": "World",
-  "t": "Manchester United go rock bottom of the Premier League",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
-  "ts": 1797888515,
-  "s": "Al Jazeera · 21 Dec 2026"
  }
 ]
