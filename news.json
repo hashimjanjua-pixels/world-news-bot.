@@ -1,5 +1,16 @@
 [
  {
+  "c": "Middle East",
+  "t": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+  "ts": 1797936851,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Asia",
   "t": "Is Japan’s $410bn defence overhaul aimed at countering China?",
   "d": "",
@@ -298,6 +309,17 @@
   "s": "Al Jazeera · 22 Dec 2026"
  },
  {
+  "c": "Americas",
+  "t": "US passes bill to ban prediction market bets on death and war",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797908157,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "SpaceX catches Starship booster, part one of double catch",
   "d": "",
@@ -386,24 +408,5 @@
   "p": "North Korea",
   "la": 39,
   "lo": 125.8
- },
- {
-  "c": "World",
-  "t": "Who is Saddam Haftar, the new military commander of east Libya?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
-  "ts": 1797896532,
-  "s": "Al Jazeera · 21 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Iraq condemns drone strike amid suspicion of assassination",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-  "ts": 1797896281,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
  }
 ]
