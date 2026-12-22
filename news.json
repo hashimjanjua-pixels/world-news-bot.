@@ -1,5 +1,49 @@
 [
  {
+  "c": "Middle East",
+  "t": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+  "ts": 1797947141,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli students shave heads in solidarity with detained Palestinian",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+  "ts": 1797946577,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli drone strike kills three in central Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+  "ts": 1797946561,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
+  "ts": 1797946305,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "Asia",
   "t": "China warns the US over threats to Cuba. What can it do?",
   "d": "",
@@ -351,6 +395,17 @@
   "lo": 32.5
  },
  {
+  "c": "Africa",
+  "t": "Inside the fight to stop Ebola spreading in DR Congo",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+  "ts": 1797924932,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
   "c": "Europe",
   "t": "As the AfD enters power, some in eastern Germany organise to resist",
   "d": "",
@@ -371,57 +426,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797922491,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Why cleaning human waste in Pakistan is a question of caste",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
-  "ts": 1797919265,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
- },
- {
-  "c": "Middle East",
-  "t": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797919217,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-  "ts": 1797917427,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "UN appoints caretaker chief as search for Guterres successor stalls",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-  "ts": 1797916305,
-  "s": "Al Jazeera · 22 Dec 2026"
  }
 ]
