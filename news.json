@@ -1,5 +1,27 @@
 [
  {
+  "c": "Asia",
+  "t": "MERS cases confirmed in China: Here’s what you need to know",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+  "ts": 1797926159,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Africa",
+  "t": "Famine to hit several areas of South Sudan imminently, experts warn",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+  "ts": 1797925400,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
   "c": "Europe",
   "t": "As the AfD enters power, some in eastern Germany organise to resist",
   "d": "",
@@ -31,6 +53,17 @@
   "p": "Pakistan",
   "la": 33.7,
   "lo": 73
+ },
+ {
+  "c": "Middle East",
+  "t": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797919217,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
  },
  {
   "c": "Middle East",
@@ -369,38 +402,5 @@
   "p": "Egypt",
   "la": 30,
   "lo": 31.2
- },
- {
-  "c": "Europe",
-  "t": "Spain’s traffic authority hit by cyberattack, services disrupted",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-  "ts": 1797884851,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Spain",
-  "la": 40.4,
-  "lo": -3.7
- },
- {
-  "c": "Middle East",
-  "t": "US issues travel restrictions on four members of UK-based Palestine Action",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
-  "ts": 1797883250,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797883129,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
