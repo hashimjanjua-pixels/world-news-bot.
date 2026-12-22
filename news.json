@@ -1,5 +1,27 @@
 [
  {
+  "c": "Asia",
+  "t": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
+  "ts": 1797935085,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+  "ts": 1797934710,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Americas",
   "t": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
   "d": "",
@@ -146,6 +168,17 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797922491,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "Asia",
@@ -372,35 +405,5 @@
   "p": "Iraq",
   "la": 33.3,
   "lo": 44.4
- },
- {
-  "c": "Middle East",
-  "t": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-  "ts": 1797896131,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
- },
- {
-  "c": "Americas",
-  "t": "Why Canada is asking citizens to keep cash on hand",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797894167,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "Canada",
-  "la": 45.4,
-  "lo": -75.7
- },
- {
-  "c": "World",
-  "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797893217,
-  "s": "BBC News · 21 Dec 2026"
  }
 ]
