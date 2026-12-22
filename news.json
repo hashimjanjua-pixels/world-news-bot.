@@ -1,5 +1,90 @@
 [
  {
+  "c": "World",
+  "t": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+  "ts": 1797941754,
+  "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
+  "ts": 1797941724,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Enemies on Yemen’s battlefield, loving brothers on the phone",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
+  "ts": 1797941639,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
+  "ts": 1797941557,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Bodies of Iranians killed in drone strike arrive in Iran",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+  "ts": 1797941553,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797941460,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797940602,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Asia",
+  "t": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+  "ts": 1797940333,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "Asia",
   "t": "China decries US disruption of its Latin America ties after visas revoked",
   "d": "",
@@ -329,84 +414,5 @@
   "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
   "ts": 1797908594,
   "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "US passes bill to ban prediction market bets on death and war",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797908157,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "SpaceX catches Starship booster, part one of double catch",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
-  "ts": 1797906784,
-  "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Eisenkot leaves for first meeting with President Trump",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-  "ts": 1797906380,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Africa",
-  "t": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
-  "ts": 1797905847,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
- },
- {
-  "c": "World",
-  "t": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
-  "ts": 1797904814,
-  "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Six-storey building collapses in Konya, Turkiye",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
-  "ts": 1797903061,
-  "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Poland detains four suspected of Russia-linked arson plots",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
-  "ts": 1797901943,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Middle East",
-  "t": "Sirens sound as Kuwait comes under Iranian attack",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-  "ts": 1797898807,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
