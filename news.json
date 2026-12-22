@@ -1,5 +1,54 @@
 [
  {
+  "c": "Middle East",
+  "t": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+  "ts": 1797917427,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "UN appoints caretaker chief as search for Guterres successor stalls",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+  "ts": 1797916305,
+  "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "NASA chief urges Space Force protection amid ‘threatening assets’",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+  "ts": 1797915976,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Death toll rises to 19 as search for Ecuador flood victims continues",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+  "ts": 1797915902,
+  "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+  "ts": 1797915641,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Asia",
   "t": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
   "d": "",
@@ -350,60 +399,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Europe",
-  "t": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797878149,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-  "ts": 1797877581,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Europe",
-  "t": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-  "ts": 1797875967,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "Greece",
-  "la": 37.98,
-  "lo": 23.7
- },
- {
-  "c": "Africa",
-  "t": "Sudan gold mine collapse kills at least 30 people",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-  "ts": 1797874326,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Europe",
-  "t": "Russia accused of involvement in deadly Serbia factory blasts",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-  "ts": 1797872885,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
  }
 ]
