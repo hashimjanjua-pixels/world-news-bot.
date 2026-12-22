@@ -1,11 +1,71 @@
 [
  {
+  "c": "Europe",
+  "t": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+  "ts": 1797957668,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Spain",
+  "la": 40.4,
+  "lo": -3.7
+ },
+ {
+  "c": "World",
+  "t": "Maradona doctors given prison terms of up to 10 years over his death",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+  "ts": 1797957636,
+  "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+  "ts": 1797957318,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "World",
+  "t": "Diego Maradona: The people’s anti-colonial footballer",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
+  "ts": 1797955438,
+  "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "India’s coal mine disaster: Families clash with government over delays",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
+  "ts": 1797954913,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "World",
   "t": "Six members of Maradona's medical team guilty of contributing to his death",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
   "ts": 1797954694,
   "s": "BBC News · 22 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Fifth baby dies from cold as Israel restricts aid to Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
+  "ts": 1797954633,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
  },
  {
   "c": "World",
@@ -354,65 +414,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Americas",
-  "t": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-  "ts": 1797933419,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Argentina",
-  "la": -34.6,
-  "lo": -58.4
- },
- {
-  "c": "Asia",
-  "t": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
-  "ts": 1797933067,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
- },
- {
-  "c": "Americas",
-  "t": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-  "ts": 1797931612,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
-  "ts": 1797931520,
-  "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797930827,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
- },
- {
-  "c": "World",
-  "t": "Singapore jails man who punched passenger for reclining seat on flight",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797930703,
-  "s": "BBC News · 22 Dec 2026"
  }
 ]
