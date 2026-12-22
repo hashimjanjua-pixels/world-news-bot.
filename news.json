@@ -1,5 +1,32 @@
 [
  {
+  "c": "Africa",
+  "t": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+  "ts": 1797905847,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "World",
+  "t": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+  "ts": 1797904814,
+  "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Six-storey building collapses in Konya, Turkiye",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+  "ts": 1797903061,
+  "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "Poland detains four suspected of Russia-linked arson plots",
   "d": "",
@@ -83,6 +110,14 @@
   "p": "Canada",
   "la": 45.4,
   "lo": -75.7
+ },
+ {
+  "c": "World",
+  "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797893217,
+  "s": "BBC News · 21 Dec 2026"
  },
  {
   "c": "Americas",
@@ -382,49 +417,5 @@
   "p": "United Kingdom",
   "la": 51.5,
   "lo": -0.1
- },
- {
-  "c": "Middle East",
-  "t": "At least three killed after Israel shells UNRWA building in Gaza",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
-  "ts": 1797868881,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Asia",
-  "t": "China vows measures against US laws to restrict AI chip exports",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797868481,
-  "s": "BBC News · 21 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Europe",
-  "t": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss",
-  "ts": 1797868162,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Africa",
-  "t": "Sudan drone attack kills more than 40 civilians, says MSF",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
-  "ts": 1797868092,
-  "s": "Al Jazeera · 21 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
