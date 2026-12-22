@@ -1,6 +1,61 @@
 [
  {
   "c": "Middle East",
+  "t": "Crane falls onto six-storey apartment building in Istanbul",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+  "ts": 1797977826,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Turkey",
+  "la": 39.9,
+  "lo": 32.9
+ },
+ {
+  "c": "Middle East",
+  "t": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797977823,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "Mexico’s president condemns death of another Mexican in US ICE custody",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+  "ts": 1797977619,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "More than 70 quarantined in Swiss border city after measles outbreak",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+  "ts": 1797977172,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "France",
+  "la": 48.9,
+  "lo": 2.4
+ },
+ {
+  "c": "Americas",
+  "t": "Maradona’s medical team sentenced over football legend’s death",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+  "ts": 1797975266,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Argentina",
+  "la": -34.6,
+  "lo": -58.4
+ },
+ {
+  "c": "Middle East",
   "t": "Father tries to build a life in Spain after Israel killed his wife and son",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
@@ -368,54 +423,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
-  "ts": 1797952971,
-  "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-  "ts": 1797952707,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-  "ts": 1797951968,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Gulf region",
-  "la": 24.7,
-  "lo": 46.7
- },
- {
-  "c": "Asia",
-  "t": "Grieving families receive bodies of miners killed in India blast",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
-  "ts": 1797951497,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "World",
-  "t": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
-  "ts": 1797951263,
-  "s": "Al Jazeera · 22 Dec 2026"
  }
 ]
