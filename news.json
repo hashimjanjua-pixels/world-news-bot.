@@ -1,5 +1,68 @@
 [
  {
+  "c": "Middle East",
+  "t": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+  "ts": 1797969687,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+  "ts": 1797969471,
+  "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Can the war in Sudan widen into a regional conflict?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+  "ts": 1797968430,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: French FM visits Gaza crossing",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+  "ts": 1797968363,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+  "ts": 1797967841,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "US FCC appeals a court ruling in Disney licence renewal dispute",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+  "ts": 1797967515,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Europe",
   "t": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
   "d": "",
@@ -258,6 +321,17 @@
  },
  {
   "c": "Middle East",
+  "t": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797948468,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
   "t": "Iran undergoes another shutdown amid energy woes, flu outbreak",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
@@ -343,76 +417,5 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
- },
- {
-  "c": "Middle East",
-  "t": "Iran blames US for deadly drone strike in Iraq",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797943633,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Al-Hilal’s Watkins dismisses Premier League return amid Man United link",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss",
-  "ts": 1797943611,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Gulf region",
-  "la": 24.7,
-  "lo": 46.7
- },
- {
-  "c": "World",
-  "t": "Major Xbox outage stops some gamers from logging in and playing games",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797943471,
-  "s": "BBC News · 22 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797943354,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
-  "ts": 1797941754,
-  "s": "Al Jazeera · 22 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
-  "ts": 1797941724,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Middle East",
-  "t": "Enemies on Yemen’s battlefield, loving brothers on the phone",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
-  "ts": 1797941639,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
  }
 ]
