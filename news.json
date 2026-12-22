@@ -1,6 +1,66 @@
 [
  {
   "c": "Middle East",
+  "t": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+  "ts": 1797951968,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Gulf region",
+  "la": 24.7,
+  "lo": 46.7
+ },
+ {
+  "c": "Asia",
+  "t": "Grieving families receive bodies of miners killed in India blast",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+  "ts": 1797951497,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "World",
+  "t": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+  "ts": 1797951263,
+  "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Chilean police use water cannons against river pollution protesters",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
+  "ts": 1797950792,
+  "s": "Al Jazeera · 22 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "China and EU criticise US move to restrict AI chip exports",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+  "ts": 1797950308,
+  "s": "BBC News · 22 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
+  "ts": 1797950276,
+  "s": "Al Jazeera · 22 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
   "t": "Iran undergoes another shutdown amid energy woes, flu outbreak",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
@@ -360,71 +420,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Asia",
-  "t": "MERS cases confirmed in China: Here’s what you need to know",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-  "ts": 1797926159,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Asia",
-  "t": "India bans foreigners from joining anti-government protests",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797925568,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Africa",
-  "t": "Famine to hit several areas of South Sudan imminently, experts warn",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
-  "ts": 1797925400,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Africa",
-  "t": "Inside the fight to stop Ebola spreading in DR Congo",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-  "ts": 1797924932,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
- },
- {
-  "c": "Europe",
-  "t": "As the AfD enters power, some in eastern Germany organise to resist",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
-  "ts": 1797923148,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Germany",
-  "la": 52.5,
-  "lo": 13.4
- },
- {
-  "c": "Middle East",
-  "t": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
-  "ts": 1797922938,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
