@@ -1,5 +1,27 @@
 [
  {
+  "c": "Americas",
+  "t": "Severe weather sweeps across US on busiest travel day before Christmas",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798064180,
+  "s": "BBC News · 23 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+  "ts": 1798062864,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Asia",
   "t": "South Korean students protest ousting of Supreme Court chief justice",
   "d": "",
@@ -212,6 +234,17 @@
  },
  {
   "c": "Europe",
+  "t": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798051395,
+  "s": "BBC News · 23 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Europe",
   "t": "IBU ban on Russian athletes remains in place after CAS ruling",
   "d": "",
   "u": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
@@ -250,6 +283,17 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+  "ts": 1798044988,
+  "s": "BBC News · 23 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
  },
  {
   "c": "Europe",
@@ -375,47 +419,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss",
   "ts": 1798036797,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Argentina",
-  "la": -34.6,
-  "lo": -58.4
- },
- {
-  "c": "World",
-  "t": "Man United’s Lammens says Forest game is ‘most important of our lives’",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss",
-  "ts": 1798036053,
-  "s": "Al Jazeera · 23 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
-  "ts": 1798035410,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Europe",
-  "t": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
-  "ts": 1798034625,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Italy",
-  "la": 41.9,
-  "lo": 12.5
- },
- {
-  "c": "Americas",
-  "t": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
-  "ts": 1798034605,
   "s": "Al Jazeera · 23 Dec 2026",
   "p": "Argentina",
   "la": -34.6,
