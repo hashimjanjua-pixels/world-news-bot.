@@ -1,5 +1,38 @@
 [
  {
+  "c": "Middle East",
+  "t": "Are the US and Israel shifting strategy in the war on Iran?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+  "ts": 1798020448,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+  "ts": 1798020414,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Africa",
+  "t": "Kenya declares itself free of Ebola after 42 days with no new cases",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798018459,
+  "s": "BBC News · 23 Dec 2026",
+  "p": "Kenya",
+  "la": -1.3,
+  "lo": 36.8
+ },
+ {
   "c": "Europe",
   "t": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
   "d": "",
@@ -369,38 +402,5 @@
   "u": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
   "ts": 1797985436,
   "s": "BBC News · 23 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-  "ts": 1797985105,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-  "ts": 1797984000,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Americas",
-  "t": "Inside Trump's $25m deal to buy American Red Cross building",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797981430,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
