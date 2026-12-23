@@ -1,6 +1,17 @@
 [
  {
   "c": "Americas",
+  "t": "Argentina approves tax breaks to attract AI data centre investment",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+  "ts": 1798047415,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Argentina",
+  "la": -34.6,
+  "lo": -58.4
+ },
+ {
+  "c": "Americas",
   "t": "Is NATO still fit for purpose? Military chief on a changing threat",
   "d": "",
   "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
@@ -412,16 +423,5 @@
   "p": "Kenya",
   "la": -1.3,
   "lo": 36.8
- },
- {
-  "c": "Europe",
-  "t": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
-  "ts": 1798017743,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
