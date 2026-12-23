@@ -1,6 +1,61 @@
 [
  {
   "c": "Middle East",
+  "t": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
+  "ts": 1798035410,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Europe",
+  "t": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
+  "ts": 1798034625,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Italy",
+  "la": 41.9,
+  "lo": 12.5
+ },
+ {
+  "c": "Americas",
+  "t": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
+  "ts": 1798034605,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Argentina",
+  "la": -34.6,
+  "lo": -58.4
+ },
+ {
+  "c": "Middle East",
+  "t": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
+  "ts": 1798034019,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "French students from Jewish schools ‘volunteered at Israeli bases’",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
+  "ts": 1798033667,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
   "t": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
@@ -64,6 +119,17 @@
  },
  {
   "c": "Middle East",
+  "t": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
+  "ts": 1798030520,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
   "t": "Israeli forces intensify occupied West Bank raids, arrest dozens",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
@@ -83,6 +149,17 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798023543,
+  "s": "BBC News · 23 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
  },
  {
   "c": "Americas",
@@ -346,70 +423,5 @@
   "p": "Germany",
   "la": 52.5,
   "lo": 13.4
- },
- {
-  "c": "Americas",
-  "t": "US says all Somali refugees must leave by February 15 or face deportation",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-  "ts": 1798001658,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "UK man filmed threatening to ‘go to mosque and kill’",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
-  "ts": 1798000698,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "World",
-  "t": "Clint Eastwood dead at 96",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
-  "ts": 1798000454,
-  "s": "Al Jazeera · 23 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797998092,
-  "s": "BBC News · 23 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "World",
-  "t": "Plane’s dicey landing in Las Vegas",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
-  "ts": 1797995449,
-  "s": "Al Jazeera · 23 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797994982,
-  "s": "BBC News · 23 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
-  "ts": 1797994549,
-  "s": "Al Jazeera · 23 Dec 2026"
  }
 ]
