@@ -1,5 +1,16 @@
 [
  {
+  "c": "Americas",
+  "t": "‘Toyflation’ hits Christmas gift prices in US",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+  "ts": 1798056067,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Middle East",
   "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
   "d": "",
@@ -230,6 +241,17 @@
   "lo": -0.1
  },
  {
+  "c": "Middle East",
+  "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798039597,
+  "s": "BBC News · 23 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Europe",
   "t": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
   "d": "",
@@ -398,27 +420,5 @@
   "p": "Japan",
   "la": 35.7,
   "lo": 139.7
- },
- {
-  "c": "Middle East",
-  "t": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
-  "ts": 1798030692,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
-  "ts": 1798030520,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
