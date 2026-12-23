@@ -1,5 +1,27 @@
 [
  {
+  "c": "Americas",
+  "t": "Is NATO still fit for purpose? Military chief on a changing threat",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+  "ts": 1798045200,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Finland says unmanned object shot down after crossing eastern border with Russia",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+  "ts": 1798044876,
+  "s": "BBC News · 23 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
   "c": "Middle East",
   "t": "People in Lebanon adapt to protests and road closures",
   "d": "",
@@ -401,24 +423,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "World",
-  "t": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
-  "ts": 1798017090,
-  "s": "Al Jazeera · 23 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
-  "ts": 1798015363,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
