@@ -1,5 +1,71 @@
 [
  {
+  "c": "Europe",
+  "t": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798013066,
+  "s": "BBC News · 23 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Europe",
+  "t": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798013026,
+  "s": "BBC News · 23 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+  "ts": 1798012534,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+  "ts": 1798012525,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Americas",
+  "t": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+  "ts": 1798010599,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Asia",
+  "t": "Pakistan launches deadly air raids on Afghanistan",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+  "ts": 1798009553,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
   "c": "Americas",
   "t": "US military kills two people in strike on alleged drug boat in Caribbean",
   "d": "",
@@ -339,71 +405,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "Mexico’s president condemns death of another Mexican in US ICE custody",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-  "ts": 1797977619,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "More than 70 quarantined in Swiss border city after measles outbreak",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-  "ts": 1797977172,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "France",
-  "la": 48.9,
-  "lo": 2.4
- },
- {
-  "c": "Americas",
-  "t": "Maradona’s medical team sentenced over football legend’s death",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-  "ts": 1797975266,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Argentina",
-  "la": -34.6,
-  "lo": -58.4
- },
- {
-  "c": "Europe",
-  "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-  "ts": 1797975123,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Father tries to build a life in Spain after Israel killed his wife and son",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-  "ts": 1797975112,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Are Hezbollah protests an existential fight?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-  "ts": 1797974779,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
