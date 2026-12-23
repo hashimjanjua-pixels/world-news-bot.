@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+  "ts": 1798015363,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+  "ts": 1798014801,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "Europe",
   "t": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
   "d": "",
@@ -383,27 +405,5 @@
   "p": "Gulf region",
   "la": 24.7,
   "lo": 46.7
- },
- {
-  "c": "Middle East",
-  "t": "Crane falls onto six-storey apartment building in Istanbul",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-  "ts": 1797977826,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Turkey",
-  "la": 39.9,
-  "lo": 32.9
- },
- {
-  "c": "Middle East",
-  "t": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797977823,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
