@@ -1,5 +1,49 @@
 [
  {
+  "c": "Middle East",
+  "t": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+  "ts": 1797990585,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Anti-Eisenkot government protests in Israel",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+  "ts": 1797990527,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Eisenkot thanks ‘best friend of Israel’ Trump",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+  "ts": 1797988845,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+  "ts": 1797988122,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "World",
   "t": "SpaceX completes historic double-catch of orbital rocket",
   "d": "",
@@ -375,50 +419,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
   "ts": 1797961837,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Africa",
-  "t": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797961090,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
- },
- {
-  "c": "Asia",
-  "t": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
-  "ts": 1797960641,
-  "s": "Al Jazeera · 22 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Africa",
-  "t": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797960264,
-  "s": "BBC News · 22 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
- },
- {
-  "c": "Middle East",
-  "t": "Israeli attacks kill five Palestinians across Gaza",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-  "ts": 1797959714,
   "s": "Al Jazeera · 22 Dec 2026",
   "p": "Gaza",
   "la": 31.5,
