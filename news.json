@@ -1,5 +1,13 @@
 [
  {
+  "c": "World",
+  "t": "Chile shuts down major copper mine amid environmental contamination crisis",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+  "ts": 1798065174,
+  "s": "Al Jazeera · 23 Dec 2026"
+ },
+ {
   "c": "Americas",
   "t": "Severe weather sweeps across US on busiest travel day before Christmas",
   "d": "",
@@ -412,16 +420,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "Argentine president mocks opposition members of parliament",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss",
-  "ts": 1798036797,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Argentina",
-  "la": -34.6,
-  "lo": -58.4
  }
 ]
