@@ -1,5 +1,46 @@
 [
  {
+  "c": "World",
+  "t": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798041739,
+  "s": "BBC News · 23 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+  "ts": 1798041143,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Kenya",
+  "la": -1.3,
+  "lo": 36.8
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran’s strategy for a wider war and building economic resilience",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+  "ts": 1798040585,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Europe",
+  "t": "Chelsea’s Cole Palmer has home burgled during Premier League game",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
+  "ts": 1798040154,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
   "c": "Europe",
   "t": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
   "d": "",
@@ -113,6 +154,17 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
   "ts": 1798032468,
   "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+  "ts": 1798032305,
+  "s": "BBC News · 23 Dec 2026",
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
@@ -368,60 +420,5 @@
   "p": "Serbia",
   "la": 44.8,
   "lo": 20.5
- },
- {
-  "c": "Middle East",
-  "t": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
-  "ts": 1798012534,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-  "ts": 1798012525,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Americas",
-  "t": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
-  "ts": 1798010599,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Pakistan launches deadly air raids on Afghanistan",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
-  "ts": 1798009553,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
- },
- {
-  "c": "Americas",
-  "t": "US military kills two people in strike on alleged drug boat in Caribbean",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-  "ts": 1798008592,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
