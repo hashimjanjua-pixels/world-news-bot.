@@ -1,5 +1,27 @@
 [
  {
+  "c": "Europe",
+  "t": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+  "ts": 1798068207,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+  "ts": 1798067304,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "World",
   "t": "Chile shuts down major copper mine amid environmental contamination crisis",
   "d": "",
@@ -398,27 +420,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Europe",
-  "t": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
-  "ts": 1798038333,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Europe",
-  "t": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
-  "ts": 1798038188,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
