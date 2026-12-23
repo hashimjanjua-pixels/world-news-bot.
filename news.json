@@ -1,6 +1,47 @@
 [
  {
   "c": "Middle East",
+  "t": "Israeli attacks kill at least four people in Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+  "ts": 1798022345,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Asia",
+  "t": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+  "ts": 1798021665,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
+  "c": "Middle East",
+  "t": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+  "ts": 1798021618,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "World",
+  "t": "Dozens killed in second deadly mudslide in Peru in a week",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798021131,
+  "s": "BBC News · 23 Dec 2026"
+ },
+ {
+  "c": "Middle East",
   "t": "Are the US and Israel shifting strategy in the war on Iran?",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
@@ -367,40 +408,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
   "ts": 1797986846,
   "s": "Al Jazeera · 23 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-  "ts": 1797986186,
-  "s": "BBC News · 23 Dec 2026",
-  "p": "Brazil",
-  "la": -15.8,
-  "lo": -47.9
- },
- {
-  "c": "World",
-  "t": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-  "ts": 1797986008,
-  "s": "Al Jazeera · 23 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-  "ts": 1797985468,
-  "s": "BBC News · 23 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Somalia's national airline is back, but for how long can it stay airborne?",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-  "ts": 1797985436,
-  "s": "BBC News · 23 Dec 2026"
  }
 ]
