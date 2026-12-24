@@ -1,5 +1,27 @@
 [
  {
+  "c": "Asia",
+  "t": "At least 19 people killed in suicide bombing at Pakistan funeral",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798126272,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
+  "c": "Middle East",
+  "t": "Three killed, seven injured in car explosion in Syria’s Damascus",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+  "ts": 1798124434,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Syria",
+  "la": 33.5,
+  "lo": 36.3
+ },
+ {
   "c": "World",
   "t": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
   "d": "",
@@ -28,6 +50,17 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
+ },
+ {
+  "c": "Asia",
+  "t": "US and China agree to extend trade truce by six months",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798122311,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
  },
  {
   "c": "World",
@@ -372,32 +405,5 @@
   "p": "Bangladesh",
   "la": 23.8,
   "lo": 90.4
- },
- {
-  "c": "World",
-  "t": "Malaysia king orders ministers who resigned to stay on amid political row",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
-  "ts": 1798096421,
-  "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Chilean police clash with protestors over copper mine spill",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
-  "ts": 1798095316,
-  "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Why I find little comfort in the Christmas truce in Ukraine",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-  "ts": 1798094787,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
