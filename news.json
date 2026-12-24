@@ -1,6 +1,39 @@
 [
  {
   "c": "Middle East",
+  "t": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+  "ts": 1798137482,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Africa",
+  "t": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+  "ts": 1798135312,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Asia",
+  "t": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+  "ts": 1798134982,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Middle East",
   "t": "Yemen’s children take on the burden of feeding families as war rages",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
@@ -366,38 +399,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "International Stabilisation Force to deploy in Gaza by February",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
-  "ts": 1798109062,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Europe",
-  "t": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-  "ts": 1798108472,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "Holiday travellers face delays as storms sweep across US",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-  "ts": 1798106373,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
