@@ -1,5 +1,24 @@
 [
  {
+  "c": "World",
+  "t": "Can West Africa stay economically united after the Sahel split?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+  "ts": 1798079624,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+  "ts": 1798078217,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Americas",
   "t": "US judge halts Trump administration’s bid to expel Somali refugees",
   "d": "",
@@ -392,27 +411,5 @@
   "u": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
   "ts": 1798050452,
   "s": "Al Jazeera · 23 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Argentina approves tax breaks to attract AI data centre investment",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-  "ts": 1798047415,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Argentina",
-  "la": -34.6,
-  "lo": -58.4
- },
- {
-  "c": "Americas",
-  "t": "Is NATO still fit for purpose? Military chief on a changing threat",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
-  "ts": 1798045200,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
