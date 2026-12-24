@@ -1,5 +1,43 @@
 [
  {
+  "c": "World",
+  "t": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+  "ts": 1798131629,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Belgium's king uses Christmas message to call for end to political crisis",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+  "ts": 1798131488,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "Brussels",
+  "la": 50.8,
+  "lo": 4.4
+ },
+ {
+  "c": "Africa",
+  "t": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+  "ts": 1798131441,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Egypt",
+  "la": 30,
+  "lo": 31.2
+ },
+ {
+  "c": "World",
+  "t": "26 miners rescued from flooded gold mine in northern Bolivia",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+  "ts": 1798130177,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
   "c": "Asia",
   "t": "Two Indian crew missing after tankers struck off Oman coast",
   "d": "",
@@ -361,49 +399,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Church vandalised ahead of Christmas in Syria",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
-  "ts": 1798100579,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Syria",
-  "la": 33.5,
-  "lo": 36.3
- },
- {
-  "c": "Asia",
-  "t": "South Korean students protest against chief justice’s impeachment",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-  "ts": 1798099644,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "South Korea",
-  "la": 37.5,
-  "lo": 127
- },
- {
-  "c": "Middle East",
-  "t": "The Arab world must tame the panther of identity",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
-  "ts": 1798099475,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
- },
- {
-  "c": "Asia",
-  "t": "Can India challenge China’s manufacturing dominance?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-  "ts": 1798098387,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
  }
 ]
