@@ -1,5 +1,46 @@
 [
  {
+  "c": "World",
+  "t": "Death toll from Nepal flood disaster rises to 4,568",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+  "ts": 1798102660,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Suicide attack kills several at funeral in Pakistan",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+  "ts": 1798102010,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
+  "c": "Europe",
+  "t": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+  "ts": 1798100713,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Church vandalised ahead of Christmas in Syria",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+  "ts": 1798100579,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Syria",
+  "la": 33.5,
+  "lo": 36.3
+ },
+ {
   "c": "Asia",
   "t": "South Korean students protest against chief justice’s impeachment",
   "d": "",
@@ -20,6 +61,17 @@
   "p": "Iraq",
   "la": 33.3,
   "lo": 44.4
+ },
+ {
+  "c": "Asia",
+  "t": "Can India challenge China’s manufacturing dominance?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+  "ts": 1798098387,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
  },
  {
   "c": "Asia",
@@ -350,57 +402,5 @@
   "p": "South Korea",
   "la": 37.5,
   "lo": 127
- },
- {
-  "c": "Middle East",
-  "t": "International force to deploy to Gaza by February: Board of Peace official",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
-  "ts": 1798062193,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Borrowing to eat: How Yemeni families are surviving on credit",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
-  "ts": 1798061685,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Middle East",
-  "t": "Beirut port blast: Are victims’ families closer to justice?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
-  "ts": 1798061610,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Americas",
-  "t": "Is Trump planning to invade Cuba? What we know",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
-  "ts": 1798061607,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Record El Nino unleashes deadly South American floods ahead of holidays",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-  "ts": 1798061521,
-  "s": "Al Jazeera · 23 Dec 2026"
  }
 ]
