@@ -1,5 +1,62 @@
 [
  {
+  "c": "Middle East",
+  "t": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
+  "ts": 1798119354,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
+  "ts": 1798118669,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Huge fire rips through hundreds of homes in Cape Town",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
+  "ts": 1798118294,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "South Africa",
+  "la": -26.2,
+  "lo": 28
+ },
+ {
+  "c": "Middle East",
+  "t": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+  "ts": 1798117219,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "How advertising and commerce shaped Christmas traditions",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
+  "ts": 1798117089,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Sale of Meta smart glasses banned in Netherlands",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798115520,
+  "s": "BBC News · 24 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
   "d": "",
@@ -312,6 +369,17 @@
   "lo": 20.5
  },
  {
+  "c": "Asia",
+  "t": "US and China agree to extend trade truce by six months",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798087847,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
   "c": "Middle East",
   "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
   "d": "",
@@ -337,73 +405,5 @@
   "u": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
   "ts": 1798084017,
   "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Trump signs $1.4 trillion farm bill into law",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-  "ts": 1798083821,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Peru landslide death toll jumps as rescue efforts continue",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798083498,
-  "s": "BBC News · 24 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Bolivia floods destroy homes as El Nino brings heavy rains",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
-  "ts": 1798082747,
-  "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798082417,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "South Korea",
-  "la": 37.5,
-  "lo": 127
- },
- {
-  "c": "World",
-  "t": "Can West Africa stay economically united after the Sahel split?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-  "ts": 1798079624,
-  "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-  "ts": 1798078217,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "US judge halts Trump administration’s bid to expel Somali refugees",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-  "ts": 1798074761,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
