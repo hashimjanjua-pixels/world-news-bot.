@@ -1,5 +1,43 @@
 [
  {
+  "c": "World",
+  "t": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+  "ts": 1798147756,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Christmas Eve storms bring flight chaos and flood warnings to US",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798147353,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+  "ts": 1798145762,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "World",
+  "t": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798145683,
+  "s": "BBC News · 24 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
   "d": "",
@@ -363,44 +401,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
   "ts": 1798117089,
-  "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798115723,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "South Africa",
-  "la": -26.2,
-  "lo": 28
- },
- {
-  "c": "World",
-  "t": "Sale of Meta smart glasses banned in Netherlands",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798115520,
-  "s": "BBC News · 24 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798113893,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "World",
-  "t": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
-  "ts": 1798113614,
   "s": "Al Jazeera · 24 Dec 2026"
  }
 ]
