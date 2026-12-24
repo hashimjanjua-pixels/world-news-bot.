@@ -1,5 +1,16 @@
 [
  {
+  "c": "Americas",
+  "t": "What’s behind the record $1 trillion US holiday shopping spree?",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+  "ts": 1798150101,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "The UN’s blue helmets: Who risks their lives to keep the peace?",
   "d": "",
@@ -66,6 +77,17 @@
   "u": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
   "ts": 1798143569,
   "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Europe",
+  "t": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+  "ts": 1798142036,
+  "s": "BBC News · 24 Dec 2026",
   "p": "Ukraine",
   "la": 49,
   "lo": 32
@@ -383,24 +405,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
   "ts": 1798118669,
   "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "Huge fire rips through hundreds of homes in Cape Town",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
-  "ts": 1798118294,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "South Africa",
-  "la": -26.2,
-  "lo": 28
- },
- {
-  "c": "World",
-  "t": "Peru landslide death toll jumps as rescue efforts continue",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798117674,
-  "s": "BBC News · 24 Dec 2026"
  }
 ]
