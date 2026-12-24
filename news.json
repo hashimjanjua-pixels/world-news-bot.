@@ -1,5 +1,43 @@
 [
  {
+  "c": "World",
+  "t": "Malaysia king orders ministers who resigned to stay on amid political row",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+  "ts": 1798096421,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Chilean police clash with protestors over copper mine spill",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+  "ts": 1798095316,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Why I find little comfort in the Christmas truce in Ukraine",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+  "ts": 1798094787,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+  "ts": 1798093792,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "Europe",
   "t": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
   "d": "",
@@ -360,47 +398,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
   "ts": 1798056067,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798055703,
-  "s": "BBC News · 23 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "Middle East",
-  "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-  "ts": 1798055440,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
- },
- {
-  "c": "World",
-  "t": "Dozens dead in second landslide to hit Peru in a week",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
-  "ts": 1798055312,
-  "s": "Al Jazeera · 23 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "US confirms death of Mahmood Habibi after more than four years missing",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
-  "ts": 1798054849,
   "s": "Al Jazeera · 23 Dec 2026",
   "p": "United States",
   "la": 38.9,
