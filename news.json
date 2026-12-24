@@ -1,5 +1,51 @@
 [
  {
+  "c": "World",
+  "t": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+  "ts": 1798123639,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+  "ts": 1798123159,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "Europe",
+  "t": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+  "ts": 1798122996,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "World",
+  "t": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798122168,
+  "s": "BBC News · 24 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+  "ts": 1798121966,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
   "d": "",
@@ -66,6 +112,17 @@
   "u": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
   "ts": 1798117089,
   "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798115723,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "South Africa",
+  "la": -26.2,
+  "lo": 28
  },
  {
   "c": "World",
@@ -342,71 +399,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-  "ts": 1798093792,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Europe",
-  "t": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-  "ts": 1798091104,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-  "ts": 1798089700,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-  "ts": 1798089674,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Serbia",
-  "la": 44.8,
-  "lo": 20.5
- },
- {
-  "c": "Asia",
-  "t": "US and China agree to extend trade truce by six months",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798087847,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Middle East",
-  "t": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-  "ts": 1798087000,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
  }
 ]
