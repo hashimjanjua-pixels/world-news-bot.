@@ -1,5 +1,43 @@
 [
  {
+  "c": "Europe",
+  "t": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798113893,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "World",
+  "t": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+  "ts": 1798113614,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
+  "ts": 1798112944,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Turkiye begins transfer of Russian S-400 missile systems",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+  "ts": 1798112624,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
   "c": "Asia",
   "t": "India vs Sri Lanka LIVE: Second T20 cricket international",
   "d": "",
@@ -367,43 +405,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "World",
-  "t": "Catherine Pollard becomes first woman to lead UN on interim basis",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-  "ts": 1798072839,
-  "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "US and China agree to extend trade truce by six months",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798072769,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Asia",
-  "t": "US and China extend trade truce by 6 months, Trump administration says",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-  "ts": 1798072220,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "World",
-  "t": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-  "ts": 1798070480,
-  "s": "Al Jazeera · 24 Dec 2026"
  }
 ]
