@@ -1,5 +1,27 @@
 [
  {
+  "c": "Americas",
+  "t": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
+  "ts": 1798139876,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Astronauts spacewalk to fix International Space Station cooling equipment",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+  "ts": 1798138274,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Middle East",
   "t": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
   "d": "",
@@ -377,27 +399,5 @@
   "p": "Pakistan",
   "la": 33.7,
   "lo": 73
- },
- {
-  "c": "Europe",
-  "t": "Ukraine and European allies call for 48-hour truce to extend into January",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-  "ts": 1798109616,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-  "ts": 1798109202,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
