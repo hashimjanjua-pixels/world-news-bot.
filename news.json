@@ -1,5 +1,46 @@
 [
  {
+  "c": "Americas",
+  "t": "US judge halts Trump administration’s bid to expel Somali refugees",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+  "ts": 1798074761,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Catherine Pollard becomes first woman to lead UN on interim basis",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+  "ts": 1798072839,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "US and China agree to extend trade truce by six months",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798072769,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Asia",
+  "t": "US and China extend trade truce by 6 months, Trump administration says",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+  "ts": 1798072220,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
   "c": "World",
   "t": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
   "d": "",
@@ -208,6 +249,17 @@
   "lo": -77
  },
  {
+  "c": "Asia",
+  "t": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798055703,
+  "s": "BBC News · 23 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
   "c": "Middle East",
   "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
   "d": "",
@@ -362,60 +414,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-  "ts": 1798044988,
-  "s": "BBC News · 23 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Europe",
-  "t": "Finland says unmanned object shot down after crossing eastern border with Russia",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-  "ts": 1798044876,
-  "s": "BBC News · 23 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Middle East",
-  "t": "People in Lebanon adapt to protests and road closures",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-  "ts": 1798043891,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-  "ts": 1798043663,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-  "ts": 1798042378,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
