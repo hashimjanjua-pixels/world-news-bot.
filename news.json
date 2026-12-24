@@ -1,5 +1,54 @@
 [
  {
+  "c": "World",
+  "t": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+  "ts": 1798070480,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+  "ts": 1798070400,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Europe",
+  "t": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798070042,
+  "s": "BBC News · 23 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Asia",
+  "t": "Myanmar to pause offensives over Christmas as air strikes continue",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+  "ts": 1798069035,
+  "s": "Al Jazeera · 23 Dec 2026",
+  "p": "Myanmar",
+  "la": 19.8,
+  "lo": 96.2
+ },
+ {
+  "c": "World",
+  "t": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+  "ts": 1798068976,
+  "s": "Al Jazeera · 23 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
   "d": "",
@@ -368,57 +417,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798041739,
-  "s": "BBC News · 23 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-  "ts": 1798041143,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Kenya",
-  "la": -1.3,
-  "lo": 36.8
- },
- {
-  "c": "Middle East",
-  "t": "Iran’s strategy for a wider war and building economic resilience",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-  "ts": 1798040585,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Europe",
-  "t": "Chelsea’s Cole Palmer has home burgled during Premier League game",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
-  "ts": 1798040154,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Middle East",
-  "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798039597,
-  "s": "BBC News · 23 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
