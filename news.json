@@ -1,5 +1,57 @@
 [
  {
+  "c": "Asia",
+  "t": "India vs Sri Lanka LIVE: Second T20 cricket international",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
+  "ts": 1798111958,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Asia",
+  "t": "Australian mainland set for first white Christmas in 20 years",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798111745,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
+  "c": "World",
+  "t": "LeBron James sells stake in youth league, retains Nike ‘lifetime’ status",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
+  "ts": 1798111639,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798110933,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Asia",
+  "t": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss",
+  "ts": 1798110698,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
   "c": "Europe",
   "t": "Ukraine and European allies call for 48-hour truce to extend into January",
   "d": "",
@@ -353,57 +405,5 @@
   "u": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
   "ts": 1798070480,
   "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-  "ts": 1798070400,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Europe",
-  "t": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798070042,
-  "s": "BBC News · 23 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Asia",
-  "t": "Myanmar to pause offensives over Christmas as air strikes continue",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-  "ts": 1798069035,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Myanmar",
-  "la": 19.8,
-  "lo": 96.2
- },
- {
-  "c": "World",
-  "t": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-  "ts": 1798068976,
-  "s": "Al Jazeera · 23 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-  "ts": 1798068207,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
