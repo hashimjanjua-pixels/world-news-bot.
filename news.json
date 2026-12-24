@@ -1,5 +1,49 @@
 [
  {
+  "c": "Asia",
+  "t": "South Korean students protest against chief justice’s impeachment",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+  "ts": 1798099644,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "South Korea",
+  "la": 37.5,
+  "lo": 127
+ },
+ {
+  "c": "Middle East",
+  "t": "The Arab world must tame the panther of identity",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+  "ts": 1798099475,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Iraq",
+  "la": 33.3,
+  "lo": 44.4
+ },
+ {
+  "c": "Asia",
+  "t": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+  "ts": 1798098067,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
+  "c": "Asia",
+  "t": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+  "ts": 1798097607,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
+ },
+ {
   "c": "World",
   "t": "Malaysia king orders ministers who resigned to stay on amid political row",
   "d": "",
@@ -358,49 +402,5 @@
   "u": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
   "ts": 1798061521,
   "s": "Al Jazeera · 23 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-  "ts": 1798058707,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-  "ts": 1798058569,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Is Iran’s influence in the Middle East waning?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-  "ts": 1798057775,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Americas",
-  "t": "‘Toyflation’ hits Christmas gift prices in US",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-  "ts": 1798056067,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
