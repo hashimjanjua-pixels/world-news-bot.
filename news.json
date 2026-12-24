@@ -113,6 +113,17 @@
  },
  {
   "c": "Americas",
+  "t": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798139787,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "Canada",
+  "la": 45.4,
+  "lo": -75.7
+ },
+ {
+  "c": "Americas",
   "t": "Astronauts spacewalk to fix International Space Station cooling equipment",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
@@ -225,6 +236,14 @@
   "p": "Egypt",
   "la": 30,
   "lo": 31.2
+ },
+ {
+  "c": "World",
+  "t": "Sale of Meta smart glasses banned in Netherlands",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798130454,
+  "s": "BBC News · 24 Dec 2026"
  },
  {
   "c": "World",
@@ -383,24 +402,5 @@
   "u": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
   "ts": 1798117674,
   "s": "BBC News · 24 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-  "ts": 1798117219,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "How advertising and commerce shaped Christmas traditions",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
-  "ts": 1798117089,
-  "s": "Al Jazeera · 24 Dec 2026"
  }
 ]
