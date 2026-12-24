@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+  "ts": 1798140979,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Three killed, several injured in Damascus taxi explosion",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+  "ts": 1798140498,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Syria",
+  "la": 33.5,
+  "lo": 36.3
+ },
+ {
   "c": "Americas",
   "t": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
   "d": "",
@@ -72,6 +94,17 @@
   "u": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
   "ts": 1798132911,
   "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+  "ts": 1798132475,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
  },
  {
   "c": "World",
@@ -369,35 +402,5 @@
   "p": "Australia",
   "la": -33.9,
   "lo": 151.2
- },
- {
-  "c": "World",
-  "t": "LeBron James sells stake in youth league, retains Nike ‘lifetime’ status",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
-  "ts": 1798111639,
-  "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798110933,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss",
-  "ts": 1798110698,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
  }
 ]
