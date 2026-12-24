@@ -1,11 +1,41 @@
 [
  {
+  "c": "Middle East",
+  "t": "Yemen’s children take on the burden of feeding families as war rages",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+  "ts": 1798133884,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "World",
+  "t": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+  "ts": 1798132911,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
   "c": "World",
   "t": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
   "ts": 1798131629,
   "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Can India challenge China’s manufacturing dominance?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+  "ts": 1798131600,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
  },
  {
   "c": "Europe",
@@ -369,35 +399,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "World",
-  "t": "Death toll from Nepal flood disaster rises to 4,568",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-  "ts": 1798102660,
-  "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Suicide attack kills several at funeral in Pakistan",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
-  "ts": 1798102010,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
- },
- {
-  "c": "Europe",
-  "t": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-  "ts": 1798100713,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
