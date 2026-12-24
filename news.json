@@ -1,6 +1,28 @@
 [
  {
   "c": "Asia",
+  "t": "Two Indian crew missing after tankers struck off Oman coast",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+  "ts": 1798128251,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+  "ts": 1798127710,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Asia",
   "t": "At least 19 people killed in suicide bombing at Pakistan funeral",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
@@ -383,27 +405,5 @@
   "p": "China",
   "la": 39.9,
   "lo": 116.4
- },
- {
-  "c": "Asia",
-  "t": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-  "ts": 1798098067,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
- },
- {
-  "c": "Asia",
-  "t": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
-  "ts": 1798097607,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
  }
 ]
