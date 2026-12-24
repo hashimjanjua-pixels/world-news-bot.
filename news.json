@@ -1,6 +1,47 @@
 [
  {
   "c": "Middle East",
+  "t": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+  "ts": 1798144239,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+  "ts": 1798143899,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+  "ts": 1798143569,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "World",
+  "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+  "ts": 1798141943,
+  "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Middle East",
   "t": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
@@ -361,46 +402,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
   "ts": 1798113614,
   "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
-  "ts": 1798112944,
-  "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Turkiye begins transfer of Russian S-400 missile systems",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-  "ts": 1798112624,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Asia",
-  "t": "India vs Sri Lanka LIVE: Second T20 cricket international",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
-  "ts": 1798111958,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Asia",
-  "t": "Australian mainland set for first white Christmas in 20 years",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798111745,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
  }
 ]
