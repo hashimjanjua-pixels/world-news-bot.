@@ -1,5 +1,49 @@
 [
  {
+  "c": "Europe",
+  "t": "Ukraine and European allies call for 48-hour truce to extend into January",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+  "ts": 1798109616,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+  "ts": 1798109202,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "International Stabilisation Force to deploy in Gaza by February",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+  "ts": 1798109062,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Europe",
+  "t": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+  "ts": 1798108472,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Americas",
   "t": "Holiday travellers face delays as storms sweep across US",
   "d": "",
@@ -361,46 +405,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
-  "ts": 1798067304,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Chile shuts down major copper mine amid environmental contamination crisis",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-  "ts": 1798065174,
-  "s": "Al Jazeera · 23 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Severe weather sweeps across US on busiest travel day before Christmas",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798064180,
-  "s": "BBC News · 23 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-  "ts": 1798062864,
-  "s": "Al Jazeera · 23 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
