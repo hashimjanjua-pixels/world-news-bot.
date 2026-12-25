@@ -1,5 +1,27 @@
 [
  {
+  "c": "Asia",
+  "t": "Australian mainland set for first white Christmas in 20 years",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798155925,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
+  "c": "Middle East",
+  "t": "In call with Macron, Iranian president rejects cyberattack accusations",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+  "ts": 1798155420,
+  "s": "Al Jazeera · 24 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "World",
   "t": "Libya’s eastern commander hands military command to son in succession move",
   "d": "",
@@ -383,27 +405,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
   "ts": 1798121966,
   "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
-  "ts": 1798120486,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
-  "ts": 1798119354,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
