@@ -1,5 +1,49 @@
 [
  {
+  "c": "Americas",
+  "t": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+  "ts": 1798202335,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "‘Somali refugees can seek other relief options against deportation,’ says U",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+  "ts": 1798201219,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+  "ts": 1798200358,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Africa",
+  "t": "Sudan accuses RSF of launching attacks from Ethiopia",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+  "ts": 1798200327,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
   "c": "Middle East",
   "t": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
   "d": "",
@@ -370,43 +414,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Christmas Eve storms bring flight chaos and flood warnings to US",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798161675,
-  "s": "BBC News · 25 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Gaza’s Christians mark fourth Christmas amid genocide",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-  "ts": 1798161547,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Libya reopens Tripoli International Airport after 12 years of closure",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-  "ts": 1798161321,
-  "s": "Al Jazeera · 25 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "A Christmas message from the International Space Station",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-  "ts": 1798158969,
-  "s": "Al Jazeera · 25 Dec 2026"
  }
 ]
