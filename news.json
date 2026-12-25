@@ -1,5 +1,27 @@
 [
  {
+  "c": "Europe",
+  "t": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798233274,
+  "s": "BBC News · 25 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Europe",
+  "t": "UK homeless remain on streets despite PM’s festive pledge",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+  "ts": 1798232170,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
   "c": "Africa",
   "t": "Christmas gifts bring cheer to children with Ebola in DR Congo",
   "d": "",
@@ -407,27 +429,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
   "ts": 1798188561,
   "s": "Al Jazeera · 25 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "A Christmas of grief for Venezuela families six months after earthquake",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-  "ts": 1798188384,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Venezuela",
-  "la": 10.5,
-  "lo": -66.9
- },
- {
-  "c": "Americas",
-  "t": "In Argentina and beyond, IMF surcharges are undermining democracy",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-  "ts": 1798186501,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Argentina",
-  "la": -34.6,
-  "lo": -58.4
  }
 ]
