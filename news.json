@@ -1,5 +1,16 @@
 [
  {
+  "c": "Africa",
+  "t": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+  "ts": 1798218053,
+  "s": "BBC News · 25 Dec 2026",
+  "p": "South Africa",
+  "la": -26.2,
+  "lo": 28
+ },
+ {
   "c": "Asia",
   "t": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
   "d": "",
@@ -406,16 +417,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Africa",
-  "t": "Khartoum’s Christians look to church for hope after years of Sudan war",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-  "ts": 1798176535,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
