@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+  "ts": 1798198377,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Europe",
+  "t": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+  "ts": 1798197451,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
   "c": "Asia",
   "t": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
   "d": "",
@@ -386,27 +408,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
   "ts": 1798158969,
   "s": "Al Jazeera · 25 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798158148,
-  "s": "BBC News · 25 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
- },
- {
-  "c": "Americas",
-  "t": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-  "ts": 1798158085,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
