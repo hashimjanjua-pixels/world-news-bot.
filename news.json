@@ -1,6 +1,36 @@
 [
  {
   "c": "Middle East",
+  "t": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+  "ts": 1798166220,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+  "ts": 1798165855,
+  "s": "Al Jazeera · 25 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Can Libya overcome its divisions and build a unified army?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+  "ts": 1798165816,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
   "t": "Gaza’s Christians mark fourth Christmas amid genocide",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
@@ -375,38 +405,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-  "ts": 1798127710,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Asia",
-  "t": "At least 19 people killed in suicide bombing at Pakistan funeral",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798126272,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
- },
- {
-  "c": "Middle East",
-  "t": "Three killed, seven injured in car explosion in Syria’s Damascus",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-  "ts": 1798124434,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Syria",
-  "la": 33.5,
-  "lo": 36.3
  }
 ]
