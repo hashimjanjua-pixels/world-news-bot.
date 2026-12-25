@@ -1,5 +1,38 @@
 [
  {
+  "c": "Africa",
+  "t": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+  "ts": 1798231912,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "Europe",
+  "t": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+  "ts": 1798229918,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+  "ts": 1798229572,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Asia",
   "t": "Pakistan shuts Al Jazeera bureau in Islamabad",
   "d": "",
@@ -396,35 +429,5 @@
   "p": "Argentina",
   "la": -34.6,
   "lo": -58.4
- },
- {
-  "c": "World",
-  "t": "Christmas is becoming a luxury for too many Africans",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
-  "ts": 1798185978,
-  "s": "Al Jazeera · 25 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Japan boosts five-year spending on US troops to record $10.25bn",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-  "ts": 1798184878,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Japan",
-  "la": 35.7,
-  "lo": 139.7
- },
- {
-  "c": "Europe",
-  "t": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-  "ts": 1798183591,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
