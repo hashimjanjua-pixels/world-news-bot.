@@ -1,5 +1,27 @@
 [
  {
+  "c": "Europe",
+  "t": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+  "ts": 1798208972,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Asia",
+  "t": "China launches remote-sensing satellites",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+  "ts": 1798208891,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
   "c": "World",
   "t": "Where is Santa: How a wrong phone call started a Christmas tradition",
   "d": "",
@@ -392,27 +414,5 @@
   "p": "DR Congo",
   "la": -4.3,
   "lo": 15.3
- },
- {
-  "c": "Africa",
-  "t": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-  "ts": 1798169493,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
- },
- {
-  "c": "Europe",
-  "t": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798168582,
-  "s": "BBC News · 25 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
