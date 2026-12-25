@@ -1,5 +1,35 @@
 [
  {
+  "c": "World",
+  "t": "A Christmas message from the International Space Station",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+  "ts": 1798158969,
+  "s": "Al Jazeera · 25 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+  "ts": 1798158085,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+  "ts": 1798156800,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Asia",
   "t": "Australian mainland set for first white Christmas in 20 years",
   "d": "",
@@ -28,6 +58,17 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
   "ts": 1798154898,
   "s": "Al Jazeera · 24 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Where's Santa? Trump answers kids' calls to Norad tracker",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798152949,
+  "s": "BBC News · 24 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "Americas",
@@ -367,43 +408,5 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
- },
- {
-  "c": "Europe",
-  "t": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-  "ts": 1798122996,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Asia",
-  "t": "US and China agree to extend trade truce by six months",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798122311,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "World",
-  "t": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798122168,
-  "s": "BBC News · 24 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
-  "ts": 1798121966,
-  "s": "Al Jazeera · 24 Dec 2026"
  }
 ]
