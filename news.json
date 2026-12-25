@@ -1,6 +1,36 @@
 [
  {
   "c": "World",
+  "t": "Christmas is becoming a luxury for too many Africans",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+  "ts": 1798185978,
+  "s": "Al Jazeera · 25 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Japan boosts five-year spending on US troops to record $10.25bn",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+  "ts": 1798184878,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Japan",
+  "la": 35.7,
+  "lo": 139.7
+ },
+ {
+  "c": "Europe",
+  "t": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+  "ts": 1798183591,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "World",
   "t": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
   "d": "",
   "u": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
@@ -372,38 +402,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-  "ts": 1798143899,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-  "ts": 1798143569,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-  "ts": 1798142036,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
