@@ -1,6 +1,66 @@
 [
  {
   "c": "World",
+  "t": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
+  "ts": 1798182688,
+  "s": "Al Jazeera · 25 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Peru landslide death toll climbs to 64 as rescue operations continue",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+  "ts": 1798181702,
+  "s": "Al Jazeera · 25 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+  "ts": 1798181274,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraq’s prime minister says army to be deployed across country",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+  "ts": 1798180804,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Iraq",
+  "la": 33.3,
+  "lo": 44.4
+ },
+ {
+  "c": "Asia",
+  "t": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
+  "ts": 1798180623,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
+  "c": "Africa",
+  "t": "Moment building collapses in Egypt’s Assiut governorate",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
+  "ts": 1798179438,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Egypt",
+  "la": 30,
+  "lo": 31.2
+ },
+ {
+  "c": "World",
   "t": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
   "d": "",
   "u": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
@@ -345,68 +405,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "World",
-  "t": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-  "ts": 1798141943,
-  "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-  "ts": 1798140979,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "Three killed, several injured in Damascus taxi explosion",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-  "ts": 1798140498,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Syria",
-  "la": 33.5,
-  "lo": 36.3
- },
- {
-  "c": "Americas",
-  "t": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
-  "ts": 1798139876,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798139787,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "Canada",
-  "la": 45.4,
-  "lo": -75.7
- },
- {
-  "c": "Americas",
-  "t": "Astronauts spacewalk to fix International Space Station cooling equipment",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-  "ts": 1798138274,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
