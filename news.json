@@ -1,6 +1,36 @@
 [
  {
   "c": "World",
+  "t": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+  "ts": 1798178139,
+  "s": "Al Jazeera · 25 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "A Ukrainian soldier prays for peace on Christmas",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+  "ts": 1798177678,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Africa",
+  "t": "Khartoum’s Christians look to church for hope after years of Sudan war",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+  "ts": 1798176535,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "World",
   "t": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
@@ -378,38 +408,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-  "ts": 1798137482,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Africa",
-  "t": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-  "ts": 1798135312,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Asia",
-  "t": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
-  "ts": 1798134982,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
  }
 ]
