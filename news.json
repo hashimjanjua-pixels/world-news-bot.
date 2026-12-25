@@ -1,5 +1,38 @@
 [
  {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+  "ts": 1798224331,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Asia",
+  "t": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+  "ts": 1798222988,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
+  "c": "Middle East",
+  "t": "How is Iran exporting oil despite the US naval blockade?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+  "ts": 1798222700,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Africa",
   "t": "Stampede at Nigeria Christmas charity event kills 19",
   "d": "",
@@ -387,38 +420,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Iraq’s prime minister says army to be deployed across country",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-  "ts": 1798180804,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
- },
- {
-  "c": "Asia",
-  "t": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
-  "ts": 1798180623,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "Africa",
-  "t": "Moment building collapses in Egypt’s Assiut governorate",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
-  "ts": 1798179438,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Egypt",
-  "la": 30,
-  "lo": 31.2
  }
 ]
