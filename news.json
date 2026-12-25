@@ -1,5 +1,35 @@
 [
  {
+  "c": "World",
+  "t": "Where is Santa: How a wrong phone call started a Christmas tradition",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+  "ts": 1798208109,
+  "s": "Al Jazeera · 25 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "China warns of global economic chaos over US chip law",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+  "ts": 1798207280,
+  "s": "BBC News · 25 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Americas",
+  "t": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+  "ts": 1798205186,
+  "s": "BBC News · 25 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Europe",
   "t": "Russia says ceasefire holding as both sides report thousands of violations",
   "d": "",
@@ -384,35 +414,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-  "ts": 1798168061,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
-  "ts": 1798166220,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
-  "ts": 1798165855,
-  "s": "Al Jazeera · 25 Dec 2026"
  }
 ]
