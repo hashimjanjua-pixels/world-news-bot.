@@ -1,5 +1,60 @@
 [
  {
+  "c": "Americas",
+  "t": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+  "ts": 1798172189,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+  "ts": 1798171081,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Africa",
+  "t": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+  "ts": 1798170337,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "Africa",
+  "t": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+  "ts": 1798169493,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "Europe",
+  "t": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798168582,
+  "s": "BBC News · 25 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Middle East",
   "t": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
   "d": "",
@@ -66,6 +121,17 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
   "ts": 1798158969,
   "s": "Al Jazeera · 25 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798158148,
+  "s": "BBC News · 25 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
  },
  {
   "c": "Americas",
@@ -348,62 +414,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "World",
-  "t": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-  "ts": 1798131629,
-  "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Can India challenge China’s manufacturing dominance?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-  "ts": 1798131600,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Europe",
-  "t": "Belgium's king uses Christmas message to call for end to political crisis",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-  "ts": 1798131488,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "Brussels",
-  "la": 50.8,
-  "lo": 4.4
- },
- {
-  "c": "Africa",
-  "t": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
-  "ts": 1798131441,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Egypt",
-  "la": 30,
-  "lo": 31.2
- },
- {
-  "c": "World",
-  "t": "Sale of Meta smart glasses banned in Netherlands",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798130454,
-  "s": "BBC News · 24 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "26 miners rescued from flooded gold mine in northern Bolivia",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-  "ts": 1798130177,
-  "s": "Al Jazeera · 24 Dec 2026"
  }
 ]
