@@ -1,5 +1,35 @@
 [
  {
+  "c": "World",
+  "t": "Europe’s far right says it is saving Christmas; but from whom?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+  "ts": 1798211511,
+  "s": "Al Jazeera · 25 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Finland says it likely shot down an armed Russian cruise missile",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+  "ts": 1798211400,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "Asia",
+  "t": "Supply chain ‘chaos’: China warns US against signing export bill",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+  "ts": 1798210940,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
   "c": "Europe",
   "t": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
   "d": "",
@@ -61,6 +91,17 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
+ },
+ {
+  "c": "Europe",
+  "t": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798203828,
+  "s": "BBC News · 25 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
  },
  {
   "c": "Americas",
@@ -373,46 +414,5 @@
   "p": "China",
   "la": 39.9,
   "lo": 116.4
- },
- {
-  "c": "World",
-  "t": "Christmas Eve flooding hits California’s Bay Area",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
-  "ts": 1798172631,
-  "s": "Al Jazeera · 25 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
-  "ts": 1798172189,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-  "ts": 1798171081,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Africa",
-  "t": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
-  "ts": 1798170337,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
  }
 ]
