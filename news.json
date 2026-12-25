@@ -1,5 +1,16 @@
 [
  {
+  "c": "Asia",
+  "t": "Analyst criticises closure of Al Jazeera in Pakistan",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+  "ts": 1798235889,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
   "c": "Europe",
   "t": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
   "d": "",
@@ -421,13 +432,5 @@
   "p": "China",
   "la": 39.9,
   "lo": 116.4
- },
- {
-  "c": "World",
-  "t": "Pope Leo XIV calls for peace around the world at Christmas mass",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-  "ts": 1798188561,
-  "s": "Al Jazeera · 25 Dec 2026"
  }
 ]
