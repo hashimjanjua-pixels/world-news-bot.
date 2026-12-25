@@ -1,5 +1,16 @@
 [
  {
+  "c": "Middle East",
+  "t": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+  "ts": 1798236819,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Asia",
   "t": "Analyst criticises closure of Al Jazeera in Pakistan",
   "d": "",
@@ -421,16 +432,5 @@
   "p": "Syria",
   "la": 33.5,
   "lo": 36.3
- },
- {
-  "c": "Asia",
-  "t": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-  "ts": 1798188891,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
  }
 ]
