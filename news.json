@@ -1,5 +1,57 @@
 [
  {
+  "c": "Middle East",
+  "t": "Syrians celebrate Christmas amid instability",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+  "ts": 1798189252,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Syria",
+  "la": 33.5,
+  "lo": 36.3
+ },
+ {
+  "c": "Asia",
+  "t": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+  "ts": 1798188891,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "World",
+  "t": "Pope Leo XIV calls for peace around the world at Christmas mass",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+  "ts": 1798188561,
+  "s": "Al Jazeera · 25 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "A Christmas of grief for Venezuela families six months after earthquake",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+  "ts": 1798188384,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Venezuela",
+  "la": 10.5,
+  "lo": -66.9
+ },
+ {
+  "c": "Americas",
+  "t": "In Argentina and beyond, IMF surcharges are undermining democracy",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+  "ts": 1798186501,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Argentina",
+  "la": -34.6,
+  "lo": -58.4
+ },
+ {
   "c": "World",
   "t": "Christmas is becoming a luxury for too many Africans",
   "d": "",
@@ -353,54 +405,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "World",
-  "t": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-  "ts": 1798147756,
-  "s": "Al Jazeera · 24 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Christmas Eve storms bring flight chaos and flood warnings to US",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798147353,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-  "ts": 1798145762,
-  "s": "BBC News · 24 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "World",
-  "t": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798145683,
-  "s": "BBC News · 24 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-  "ts": 1798144239,
-  "s": "Al Jazeera · 24 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
