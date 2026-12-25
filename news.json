@@ -1,6 +1,28 @@
 [
  {
   "c": "Africa",
+  "t": "Stampede at Nigeria Christmas charity event kills 19",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+  "ts": 1798221432,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Air attack kills two at Yemen fuel port",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+  "ts": 1798221118,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Africa",
   "t": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
@@ -398,24 +420,5 @@
   "p": "Egypt",
   "la": 30,
   "lo": 31.2
- },
- {
-  "c": "World",
-  "t": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
-  "ts": 1798178139,
-  "s": "Al Jazeera · 25 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "A Ukrainian soldier prays for peace on Christmas",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-  "ts": 1798177678,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
