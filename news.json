@@ -1,5 +1,16 @@
 [
  {
+  "c": "Asia",
+  "t": "Pakistan shuts Al Jazeera bureau in Islamabad",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+  "ts": 1798227943,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
   "c": "Middle East",
   "t": "Israeli strikes leave widespread destruction across Gaza",
   "d": "",
@@ -415,13 +426,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "World",
-  "t": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
-  "ts": 1798182688,
-  "s": "Al Jazeera · 25 Dec 2026"
  }
 ]
