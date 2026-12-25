@@ -1,6 +1,28 @@
 [
  {
   "c": "Middle East",
+  "t": "Israeli strikes leave widespread destruction across Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+  "ts": 1798226144,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+  "ts": 1798225963,
+  "s": "Al Jazeera · 25 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
   "t": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
@@ -401,24 +423,5 @@
   "u": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
   "ts": 1798182688,
   "s": "Al Jazeera · 25 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Peru landslide death toll climbs to 64 as rescue operations continue",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-  "ts": 1798181702,
-  "s": "Al Jazeera · 25 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-  "ts": 1798181274,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
