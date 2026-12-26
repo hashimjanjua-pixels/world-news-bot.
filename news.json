@@ -1,5 +1,27 @@
 [
  {
+  "c": "Asia",
+  "t": "North Korea’s leader attends opening of ski resort with daughter in tow",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+  "ts": 1798263124,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "North Korea",
+  "la": 39,
+  "lo": 125.8
+ },
+ {
+  "c": "Americas",
+  "t": "At least 14 elderly killed in retirement home fire in southern Brazil",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798262619,
+  "s": "BBC News · 26 Dec 2026",
+  "p": "Brazil",
+  "la": -15.8,
+  "lo": -47.9
+ },
+ {
   "c": "Americas",
   "t": "US warship spotted near Cuba as military tensions escalate",
   "d": "",
@@ -9,6 +31,17 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "Asia",
+  "t": "Japan's defence minister admits communication failures in soldier's death",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798261800,
+  "s": "BBC News · 26 Dec 2026",
+  "p": "Japan",
+  "la": 35.7,
+  "lo": 139.7
  },
  {
   "c": "Middle East",
@@ -381,44 +414,11 @@
   "lo": 44.2
  },
  {
-  "c": "Africa",
-  "t": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-  "ts": 1798218053,
-  "s": "BBC News · 25 Dec 2026",
-  "p": "South Africa",
-  "la": -26.2,
-  "lo": 28
- },
- {
-  "c": "Asia",
-  "t": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-  "ts": 1798214967,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "South Korea",
-  "la": 37.5,
-  "lo": 127
- },
- {
-  "c": "Europe",
-  "t": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798214940,
-  "s": "BBC News · 25 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
   "c": "World",
-  "t": "Europe’s far right says it is saving Christmas; but from whom?",
+  "t": "Harry Potter fans and critics give their verdicts on new TV show",
   "d": "",
-  "u": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-  "ts": 1798211511,
-  "s": "Al Jazeera · 25 Dec 2026"
+  "u": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798220562,
+  "s": "BBC News · 25 Dec 2026"
  }
 ]
