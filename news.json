@@ -1,6 +1,17 @@
 [
  {
   "c": "Asia",
+  "t": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+  "ts": 1798301663,
+  "s": "BBC News · 26 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
+ },
+ {
+  "c": "Asia",
   "t": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
@@ -163,6 +174,17 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "At least 14 elderly people killed in retirement home fire in Brazil",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798287029,
+  "s": "BBC News · 26 Dec 2026",
+  "p": "Brazil",
+  "la": -15.8,
+  "lo": -47.9
  },
  {
   "c": "Asia",
@@ -392,27 +414,5 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
- },
- {
-  "c": "Africa",
-  "t": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
-  "ts": 1798264072,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "South Africa",
-  "la": -26.2,
-  "lo": 28
- },
- {
-  "c": "Asia",
-  "t": "North Korea’s leader attends opening of ski resort with daughter in tow",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
-  "ts": 1798263124,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "North Korea",
-  "la": 39,
-  "lo": 125.8
  }
 ]
