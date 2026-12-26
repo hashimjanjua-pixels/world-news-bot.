@@ -1,5 +1,16 @@
 [
  {
+  "c": "Americas",
+  "t": "As the US threatens Cuba, what are the possible scenarios?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+  "ts": 1798287462,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Asia",
   "t": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
   "d": "",
@@ -394,16 +405,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Israeli military officer tells class to shoot four-year-old children",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-  "ts": 1798247312,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
