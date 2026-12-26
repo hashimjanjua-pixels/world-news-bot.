@@ -1,5 +1,35 @@
 [
  {
+  "c": "Middle East",
+  "t": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798329012,
+  "s": "BBC News · 26 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+  "ts": 1798327567,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+  "ts": 1798327544,
+  "s": "Al Jazeera · 26 Dec 2026"
+ },
+ {
   "c": "World",
   "t": "How Europe’s security organisation narrowly avoided a breakdown",
   "d": "",
@@ -390,38 +420,5 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
- },
- {
-  "c": "Americas",
-  "t": "As the US threatens Cuba, what are the possible scenarios?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-  "ts": 1798287462,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "At least 14 elderly people killed in retirement home fire in Brazil",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798287029,
-  "s": "BBC News · 26 Dec 2026",
-  "p": "Brazil",
-  "la": -15.8,
-  "lo": -47.9
- },
- {
-  "c": "Asia",
-  "t": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-  "ts": 1798285813,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
  }
 ]
