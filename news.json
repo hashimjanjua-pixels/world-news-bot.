@@ -1,6 +1,28 @@
 [
  {
   "c": "Middle East",
+  "t": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798309667,
+  "s": "BBC News · 26 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Africa",
+  "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798309123,
+  "s": "BBC News · 26 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Middle East",
   "t": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
@@ -397,25 +419,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
   "ts": 1798268809,
-  "s": "Al Jazeera · 26 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Al Jazeera network banned from operating in Pakistan",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798268751,
-  "s": "BBC News · 26 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
- },
- {
-  "c": "World",
-  "t": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
-  "ts": 1798268662,
   "s": "Al Jazeera · 26 Dec 2026"
  }
 ]
