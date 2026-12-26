@@ -1,5 +1,27 @@
 [
  {
+  "c": "Europe",
+  "t": "King Charles warns of technology’s potential for harm in Christmas message",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+  "ts": 1798244366,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+  "ts": 1798243200,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "World",
   "t": "Pro-unification parties agree to form Northern Cyprus government",
   "d": "",
@@ -404,27 +426,5 @@
   "p": "Bangladesh",
   "la": 23.8,
   "lo": 90.4
- },
- {
-  "c": "Middle East",
-  "t": "What’s behind a viral photo Israeli officers took with elderly Palestinian?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-  "ts": 1798195044,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Africa",
-  "t": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-  "ts": 1798193052,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
