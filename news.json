@@ -1,5 +1,13 @@
 [
  {
+  "c": "World",
+  "t": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+  "ts": 1798313494,
+  "s": "Al Jazeera · 26 Dec 2026"
+ },
+ {
   "c": "Asia",
   "t": "Can the US block China’s access to AI chips?",
   "d": "",
@@ -412,16 +420,5 @@
   "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
   "ts": 1798274060,
   "s": "BBC News · 26 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-  "ts": 1798271715,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
