@@ -1,5 +1,16 @@
 [
  {
+  "c": "Asia",
+  "t": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+  "ts": 1798298018,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
+ },
+ {
   "c": "Americas",
   "t": "US storm continues to disrupt holiday travel",
   "d": "",
@@ -9,6 +20,28 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+  "ts": 1798297529,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Africa",
+  "t": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+  "ts": 1798297460,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
  },
  {
   "c": "Asia",
@@ -381,35 +414,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Eisenkot to restore regular briefings for opposition head Netanyahu",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
-  "ts": 1798260831,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-  "ts": 1798258741,
-  "s": "Al Jazeera · 26 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "MahamaCares: After US aid cuts, Ghana looks within",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
-  "ts": 1798257251,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
