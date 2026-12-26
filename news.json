@@ -1,6 +1,50 @@
 [
  {
   "c": "Europe",
+  "t": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+  "ts": 1798248447,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli military officer tells class to shoot four-year-old children",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+  "ts": 1798247312,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Iranians mark Christmas amid war and economic hardship",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+  "ts": 1798246863,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+  "ts": 1798244929,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Iraq",
+  "la": 33.3,
+  "lo": 44.4
+ },
+ {
+  "c": "Europe",
   "t": "King Charles warns of technology’s potential for harm in Christmas message",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
@@ -382,49 +426,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Africa",
-  "t": "Sudan accuses RSF of launching attacks from Ethiopia",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-  "ts": 1798200327,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Middle East",
-  "t": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-  "ts": 1798198377,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Europe",
-  "t": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-  "ts": 1798197451,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Asia",
-  "t": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-  "ts": 1798195721,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
  }
 ]
