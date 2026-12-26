@@ -1,11 +1,33 @@
 [
  {
+  "c": "Europe",
+  "t": "Halal butchery in France faces online Islamophobic attacks",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+  "ts": 1798321493,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "France",
+  "la": 48.9,
+  "lo": 2.4
+ },
+ {
   "c": "Middle East",
   "t": "Hezbollah's top military commander targeted in air strike, Israel says",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
   "ts": 1798321090,
   "s": "BBC News · 26 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+  "ts": 1798321044,
+  "s": "Al Jazeera · 26 Dec 2026",
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
@@ -322,6 +344,17 @@
  },
  {
   "c": "Europe",
+  "t": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798290314,
+  "s": "BBC News · 26 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Europe",
   "t": "What to expect as Serbia heads to key presidential election?",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
@@ -396,35 +429,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "World",
-  "t": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
-  "ts": 1798281099,
-  "s": "Al Jazeera · 26 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-  "ts": 1798280709,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
- },
- {
-  "c": "Asia",
-  "t": "China says US must ‘stop threatening Cuba’",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-  "ts": 1798280692,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
  }
 ]
