@@ -1,6 +1,14 @@
 [
  {
   "c": "World",
+  "t": "How Europe’s security organisation narrowly avoided a breakdown",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+  "ts": 1798326352,
+  "s": "Al Jazeera · 26 Dec 2026"
+ },
+ {
+  "c": "World",
   "t": "Who are Manchester United’s top five January transfer window targets?",
   "d": "",
   "u": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
@@ -415,16 +423,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "Africa",
-  "t": "Ebola death toll surpasses 7,000 in DR Congo",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-  "ts": 1798284949,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
  }
 ]
