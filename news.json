@@ -1,5 +1,38 @@
 [
  {
+  "c": "Americas",
+  "t": "US warship spotted near Cuba as military tensions escalate",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+  "ts": 1798262198,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+  "ts": 1798261304,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+  "ts": 1798260831,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "World",
   "t": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
   "d": "",
@@ -387,38 +420,5 @@
   "u": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
   "ts": 1798211511,
   "s": "Al Jazeera · 25 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Finland says it likely shot down an armed Russian cruise missile",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-  "ts": 1798211400,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Asia",
-  "t": "Supply chain ‘chaos’: China warns US against signing export bill",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-  "ts": 1798210940,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Europe",
-  "t": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-  "ts": 1798208972,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
