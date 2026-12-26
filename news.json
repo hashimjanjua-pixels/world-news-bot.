@@ -1,5 +1,38 @@
 [
  {
+  "c": "Asia",
+  "t": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+  "ts": 1798285813,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Africa",
+  "t": "Ebola death toll surpasses 7,000 in DR Congo",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+  "ts": 1798284949,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "Asia",
+  "t": "India’s women Gen Z protesters fighting for change",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
+  "ts": 1798284600,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "World",
   "t": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
   "d": "",
@@ -372,38 +405,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Iranians mark Christmas amid war and economic hardship",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-  "ts": 1798246863,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
-  "ts": 1798244929,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
- },
- {
-  "c": "Europe",
-  "t": "King Charles warns of technology’s potential for harm in Christmas message",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-  "ts": 1798244366,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
  }
 ]
