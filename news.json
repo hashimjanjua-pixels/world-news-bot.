@@ -1,5 +1,38 @@
 [
  {
+  "c": "Middle East",
+  "t": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+  "ts": 1798290839,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Europe",
+  "t": "What to expect as Serbia heads to key presidential election?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+  "ts": 1798290057,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+  "ts": 1798288726,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Americas",
   "t": "As the US threatens Cuba, what are the possible scenarios?",
   "d": "",
@@ -368,39 +401,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
   "ts": 1798255591,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Africa",
-  "t": "Families in DR Congo grieve over Christmas after deadly floods",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
-  "ts": 1798253295,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
- },
- {
-  "c": "Americas",
-  "t": "US warship spotted off Cuban coast as fears of strike grow",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-  "ts": 1798252696,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-  "ts": 1798248447,
   "s": "Al Jazeera · 26 Dec 2026",
   "p": "Ukraine",
   "la": 49,
