@@ -1,5 +1,46 @@
 [
  {
+  "c": "Middle East",
+  "t": "War and inflation define uncertain future prospects for Iranians",
+  "d": "",
+  "u": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+  "ts": 1798266405,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "World",
+  "t": "17 people killed in landslides and floods in Ecuador",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+  "ts": 1798265634,
+  "s": "Al Jazeera · 26 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Government versus Hezbollah: Can Lebanon’s political system change?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+  "ts": 1798265351,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Africa",
+  "t": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
+  "ts": 1798264072,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "South Africa",
+  "la": -26.2,
+  "lo": 28
+ },
+ {
   "c": "Asia",
   "t": "North Korea’s leader attends opening of ski resort with daughter in tow",
   "d": "",
@@ -337,6 +378,17 @@
   "lo": 73
  },
  {
+  "c": "Africa",
+  "t": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+  "ts": 1798226798,
+  "s": "BBC News · 25 Dec 2026",
+  "p": "South Africa",
+  "la": -26.2,
+  "lo": 28
+ },
+ {
   "c": "Middle East",
   "t": "Israeli strikes leave widespread destruction across Gaza",
   "d": "",
@@ -368,57 +420,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Asia",
-  "t": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-  "ts": 1798222988,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
- },
- {
-  "c": "Middle East",
-  "t": "How is Iran exporting oil despite the US naval blockade?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-  "ts": 1798222700,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Africa",
-  "t": "Stampede at Nigeria Christmas charity event kills 19",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-  "ts": 1798221432,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
- },
- {
-  "c": "Middle East",
-  "t": "Air attack kills two at Yemen fuel port",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-  "ts": 1798221118,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "World",
-  "t": "Harry Potter fans and critics give their verdicts on new TV show",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798220562,
-  "s": "BBC News · 25 Dec 2026"
  }
 ]
