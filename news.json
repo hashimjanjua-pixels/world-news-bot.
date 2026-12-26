@@ -1,5 +1,24 @@
 [
  {
+  "c": "Europe",
+  "t": "Russia resumes strikes across Ukraine after ceasefire ends",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798277719,
+  "s": "BBC News · 26 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "World",
+  "t": "Chad says 56 soldiers killed in Boko Haram attack",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+  "ts": 1798276108,
+  "s": "Al Jazeera · 26 Dec 2026"
+ },
+ {
   "c": "World",
   "t": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
   "d": "",
@@ -383,27 +402,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Asia",
-  "t": "Analyst criticises closure of Al Jazeera in Pakistan",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-  "ts": 1798235889,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
- },
- {
-  "c": "Americas",
-  "t": "US storms leave thousands without power and travel disrupted on Christmas Day",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-  "ts": 1798233305,
-  "s": "BBC News · 25 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
