@@ -1,5 +1,16 @@
 [
  {
+  "c": "Americas",
+  "t": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+  "ts": 1798318048,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Mexico",
+  "la": 19.4,
+  "lo": -99.1
+ },
+ {
   "c": "Middle East",
   "t": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
   "d": "",
@@ -179,6 +190,14 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
+ },
+ {
+  "c": "World",
+  "t": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798298398,
+  "s": "BBC News · 26 Dec 2026"
  },
  {
   "c": "Asia",
@@ -407,21 +426,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "World",
-  "t": "Chad says 56 soldiers killed in Boko Haram attack",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-  "ts": 1798276108,
-  "s": "Al Jazeera · 26 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-  "ts": 1798274801,
-  "s": "Al Jazeera · 26 Dec 2026"
  }
 ]
