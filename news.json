@@ -1,5 +1,27 @@
 [
  {
+  "c": "Africa",
+  "t": "Families in DR Congo grieve over Christmas after deadly floods",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+  "ts": 1798253295,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "Americas",
+  "t": "US warship spotted off Cuban coast as fears of strike grow",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+  "ts": 1798252696,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Europe",
   "t": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
   "d": "",
@@ -404,27 +426,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "‘Somali refugees can seek other relief options against deportation,’ says U",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-  "ts": 1798201219,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-  "ts": 1798200358,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
