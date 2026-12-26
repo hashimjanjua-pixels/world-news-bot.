@@ -1,5 +1,54 @@
 [
  {
+  "c": "Americas",
+  "t": "MahamaCares: After US aid cuts, Ghana looks within",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+  "ts": 1798257251,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+  "ts": 1798256382,
+  "s": "Al Jazeera · 26 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "17 dead in Ecuador after El Nino-linked floods and landslides",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+  "ts": 1798255871,
+  "s": "Al Jazeera · 26 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+  "ts": 1798255833,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Philippines",
+  "la": 14.6,
+  "lo": 121
+ },
+ {
+  "c": "Europe",
+  "t": "Kyiv attacked by missiles as Christmas ceasefire ends",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+  "ts": 1798255591,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Africa",
   "t": "Families in DR Congo grieve over Christmas after deadly floods",
   "d": "",
@@ -371,60 +420,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
   "ts": 1798208109,
   "s": "Al Jazeera · 25 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "China warns of global economic chaos over US chip law",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-  "ts": 1798207280,
-  "s": "BBC News · 25 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Americas",
-  "t": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-  "ts": 1798205186,
-  "s": "BBC News · 25 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Russia says ceasefire holding as both sides report thousands of violations",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-  "ts": 1798205007,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Europe",
-  "t": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798203828,
-  "s": "BBC News · 25 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-  "ts": 1798202335,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
