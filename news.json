@@ -1,5 +1,27 @@
 [
  {
+  "c": "Asia",
+  "t": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+  "ts": 1798280709,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
+ },
+ {
+  "c": "Asia",
+  "t": "China says US must ‘stop threatening Cuba’",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+  "ts": 1798280692,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
   "c": "Africa",
   "t": "What’s happening along the Sudan-Ethiopia border?",
   "d": "",
@@ -386,21 +408,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "Pro-unification parties agree to form Northern Cyprus government",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-  "ts": 1798242658,
-  "s": "Al Jazeera · 25 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "AI Disaster Deadlines",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-  "ts": 1798241492,
-  "s": "Al Jazeera · 25 Dec 2026"
  }
 ]
