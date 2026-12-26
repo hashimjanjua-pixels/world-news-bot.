@@ -1,5 +1,21 @@
 [
  {
+  "c": "World",
+  "t": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+  "ts": 1798274801,
+  "s": "Al Jazeera · 26 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798274060,
+  "s": "BBC News · 26 Dec 2026"
+ },
+ {
   "c": "Africa",
   "t": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
   "d": "",
@@ -389,27 +405,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798233274,
-  "s": "BBC News · 25 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "UK homeless remain on streets despite PM’s festive pledge",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-  "ts": 1798232170,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
  }
 ]
