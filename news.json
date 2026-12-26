@@ -1,5 +1,38 @@
 [
  {
+  "c": "Africa",
+  "t": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+  "ts": 1798271715,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Americas",
+  "t": "At least 14 people killed in retirement home fire in southern Brazil",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+  "ts": 1798270235,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Brazil",
+  "la": -15.8,
+  "lo": -47.9
+ },
+ {
+  "c": "Middle East",
+  "t": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+  "ts": 1798269756,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "World",
   "t": "What the Middle East needs in 2027",
   "d": "",
@@ -378,38 +411,5 @@
   "p": "United Kingdom",
   "la": 51.5,
   "lo": -0.1
- },
- {
-  "c": "Africa",
-  "t": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-  "ts": 1798231912,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
- },
- {
-  "c": "Europe",
-  "t": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-  "ts": 1798229918,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-  "ts": 1798229572,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
