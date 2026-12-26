@@ -1,5 +1,21 @@
 [
  {
+  "c": "World",
+  "t": "Pro-unification parties agree to form Northern Cyprus government",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+  "ts": 1798242658,
+  "s": "Al Jazeera · 25 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "AI Disaster Deadlines",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+  "ts": 1798241492,
+  "s": "Al Jazeera · 25 Dec 2026"
+ },
+ {
   "c": "Americas",
   "t": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
   "d": "",
@@ -410,27 +426,5 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
- },
- {
-  "c": "Middle East",
-  "t": "Israeli army probe finds it killed its own soldier in Gaza",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-  "ts": 1798192446,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "The language of Jesus, on the lips of Syria’s children",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-  "ts": 1798190922,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Syria",
-  "la": 33.5,
-  "lo": 36.3
  }
 ]
