@@ -1,5 +1,51 @@
 [
  {
+  "c": "World",
+  "t": "What the Middle East needs in 2027",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
+  "ts": 1798268809,
+  "s": "Al Jazeera · 26 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Al Jazeera network banned from operating in Pakistan",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798268751,
+  "s": "BBC News · 26 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
+  "c": "World",
+  "t": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
+  "ts": 1798268662,
+  "s": "Al Jazeera · 26 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Humiliation is a pillar of Zionism",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+  "ts": 1798268434,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
+  "ts": 1798267495,
+  "s": "Al Jazeera · 26 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "War and inflation define uncertain future prospects for Iranians",
   "d": "",
@@ -365,60 +411,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Asia",
-  "t": "Pakistan shuts Al Jazeera bureau in Islamabad",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-  "ts": 1798227943,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
- },
- {
-  "c": "Africa",
-  "t": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-  "ts": 1798226798,
-  "s": "BBC News · 25 Dec 2026",
-  "p": "South Africa",
-  "la": -26.2,
-  "lo": 28
- },
- {
-  "c": "Middle East",
-  "t": "Israeli strikes leave widespread destruction across Gaza",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-  "ts": 1798226144,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-  "ts": 1798225963,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-  "ts": 1798224331,
-  "s": "Al Jazeera · 25 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
