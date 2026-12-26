@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+  "ts": 1798304129,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Americas",
+  "t": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+  "ts": 1798303166,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Asia",
   "t": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
   "d": "",
@@ -395,24 +417,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "17 people killed in landslides and floods in Ecuador",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-  "ts": 1798265634,
-  "s": "Al Jazeera · 26 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Government versus Hezbollah: Can Lebanon’s political system change?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-  "ts": 1798265351,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
