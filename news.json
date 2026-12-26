@@ -1,5 +1,27 @@
 [
  {
+  "c": "Americas",
+  "t": "US storm continues to disrupt holiday travel",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+  "ts": 1798297928,
+  "s": "BBC News · 26 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Asia",
+  "t": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+  "ts": 1798295437,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "North Korea",
+  "la": 39,
+  "lo": 125.8
+ },
+ {
   "c": "Europe",
   "t": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
   "d": "",
@@ -389,21 +411,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "World",
-  "t": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
-  "ts": 1798256382,
-  "s": "Al Jazeera · 26 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "17 dead in Ecuador after El Nino-linked floods and landslides",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
-  "ts": 1798255871,
-  "s": "Al Jazeera · 26 Dec 2026"
  }
 ]
