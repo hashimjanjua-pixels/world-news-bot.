@@ -1,6 +1,39 @@
 [
  {
   "c": "Europe",
+  "t": "Serbia’s student-backed Saicic projected to win presidential election",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+  "ts": 1798404619,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
+  "c": "Americas",
+  "t": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+  "ts": 1798404319,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+  "ts": 1798403846,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Europe",
   "t": "Polls close in Serbia's election for new president weeks after Vučić ousted",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
@@ -378,38 +411,5 @@
   "p": "DR Congo",
   "la": -4.3,
   "lo": 15.3
- },
- {
-  "c": "Asia",
-  "t": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
-  "ts": 1798370968,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Middle East",
-  "t": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-  "ts": 1798370675,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-  "ts": 1798370204,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
