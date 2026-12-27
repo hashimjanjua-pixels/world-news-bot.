@@ -1,6 +1,36 @@
 [
  {
   "c": "World",
+  "t": "People killed in crush at Cameroon stadium before Tiakola concert",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+  "ts": 1798344753,
+  "s": "BBC News · 27 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel releases footage of deadly airstrike in southern Syria",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+  "ts": 1798344661,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Europe",
+  "t": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+  "ts": 1798343734,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
+  "c": "World",
   "t": "Protesters tear down posters of Shah Rukh Khan’s latest film",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
@@ -387,35 +417,5 @@
   "p": "Nigeria",
   "la": 9.1,
   "lo": 7.5
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah supporters block Beirut airport road as protests resume",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-  "ts": 1798299721,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Europe",
-  "t": "Ukrainian war widow joins border guards after husband’s death",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-  "ts": 1798298860,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "World",
-  "t": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798298398,
-  "s": "BBC News · 26 Dec 2026"
  }
 ]
