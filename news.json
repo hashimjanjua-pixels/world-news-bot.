@@ -1,5 +1,16 @@
 [
  {
+  "c": "Americas",
+  "t": "Tracking the US warship spotted off Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+  "ts": 1798380159,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "El Niño-linked heatwave in Bolivia kills 13, president says",
   "d": "",
@@ -274,6 +285,17 @@
   "lo": 7.5
  },
  {
+  "c": "Americas",
+  "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798360391,
+  "s": "BBC News · 27 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Africa",
   "t": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
   "d": "",
@@ -395,27 +417,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-  "ts": 1798341119,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Africa",
-  "t": "Could Sudan’s eastern front trigger a wider regional conflict?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-  "ts": 1798338637,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
