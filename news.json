@@ -1,5 +1,16 @@
 [
  {
+  "c": "Asia",
+  "t": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+  "ts": 1798397211,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
+ },
+ {
   "c": "Africa",
   "t": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
   "d": "",
@@ -403,16 +414,5 @@
   "p": "Yemen",
   "la": 15.4,
   "lo": 44.2
- },
- {
-  "c": "Middle East",
-  "t": "Beirut flights to resume after street protests stopped air travel",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798363083,
-  "s": "BBC News · 27 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
