@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "Hezbollah's top military commander killed in Israeli air strike",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798374572,
+  "s": "BBC News · 27 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798372872,
+  "s": "BBC News · 27 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
   "c": "World",
   "t": "Trabzonspor and Salah: Can the team and its city harness his star power?",
   "d": "",
@@ -401,24 +423,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-  "ts": 1798327567,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
-  "ts": 1798327544,
-  "s": "Al Jazeera · 26 Dec 2026"
  }
 ]
