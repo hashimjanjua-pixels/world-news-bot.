@@ -1,6 +1,58 @@
 [
  {
   "c": "Middle East",
+  "t": "Israeli forces bombard several areas of southern Syria",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+  "ts": 1798376956,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+  "ts": 1798376835,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+  "ts": 1798376598,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "World",
+  "t": "Manchester United vs Nottingham Forest LIVE: Premier League",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
+  "ts": 1798376454,
+  "s": "Al Jazeera · 27 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
+  "ts": 1798374957,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
+  "c": "Middle East",
   "t": "Hezbollah's top military commander killed in Israeli air strike",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
@@ -9,6 +61,17 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "Why have US lawmakers warned Trump over attacking Cuba?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+  "ts": 1798373587,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "Middle East",
@@ -357,71 +420,5 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "Clashes erupt at anti-government protests in Israel",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
-  "ts": 1798335424,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Arab bus driver attacked by group of yeshiva Jews",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-  "ts": 1798330337,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "Dominican Republic seizes Cuba-bound fuel shipment",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-  "ts": 1798329602,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Cuba",
-  "la": 23.1,
-  "lo": -82.4
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-  "ts": 1798329600,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-  "ts": 1798329183,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798329012,
-  "s": "BBC News · 26 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
