@@ -1,5 +1,35 @@
 [
  {
+  "c": "Africa",
+  "t": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+  "ts": 1798399655,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Americas",
+  "t": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+  "ts": 1798399239,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+  "ts": 1798398263,
+  "s": "Al Jazeera · 27 Dec 2026"
+ },
+ {
   "c": "Asia",
   "t": "Rival protests erupt in Bangladesh over Hasina’s return plans",
   "d": "",
@@ -381,38 +411,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
-  "ts": 1798367625,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Brazil",
-  "la": -15.8,
-  "lo": -47.9
- },
- {
-  "c": "Americas",
-  "t": "Cuba approves homegrown Alzheimer’s drug",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
-  "ts": 1798366457,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Cuba",
-  "la": 23.1,
-  "lo": -82.4
- },
- {
-  "c": "Middle East",
-  "t": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-  "ts": 1798364468,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
  }
 ]
