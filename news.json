@@ -1,5 +1,57 @@
 [
  {
+  "c": "World",
+  "t": "Trabzonspor and Salah: Can the team and its city harness his star power?",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
+  "ts": 1798371326,
+  "s": "Al Jazeera · 27 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
+  "ts": 1798371266,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "Asia",
+  "t": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
+  "ts": 1798370968,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+  "ts": 1798370675,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+  "ts": 1798370204,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Middle East",
   "t": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
   "d": "",
@@ -368,54 +420,5 @@
   "u": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
   "ts": 1798327544,
   "s": "Al Jazeera · 26 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "How Europe’s security organisation narrowly avoided a breakdown",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-  "ts": 1798326352,
-  "s": "Al Jazeera · 26 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Who are Manchester United’s top five January transfer window targets?",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
-  "ts": 1798323597,
-  "s": "Al Jazeera · 26 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Halal butchery in France faces online Islamophobic attacks",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-  "ts": 1798321493,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "France",
-  "la": 48.9,
-  "lo": 2.4
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah's top military commander targeted in air strike, Israel says",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798321090,
-  "s": "BBC News · 26 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-  "ts": 1798321044,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
