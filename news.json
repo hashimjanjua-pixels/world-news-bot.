@@ -1,5 +1,16 @@
 [
  {
+  "c": "Middle East",
+  "t": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+  "ts": 1798411267,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "Europe",
   "t": "Serbia’s student-backed Saicic projected to win presidential election",
   "d": "",
@@ -400,16 +411,5 @@
   "u": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
   "ts": 1798371326,
   "s": "Al Jazeera · 27 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
-  "ts": 1798371266,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
  }
 ]
