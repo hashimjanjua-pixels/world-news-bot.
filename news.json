@@ -1,5 +1,43 @@
 [
  {
+  "c": "World",
+  "t": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+  "ts": 1798385835,
+  "s": "BBC News · 27 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+  "ts": 1798385001,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Brazil",
+  "la": -15.8,
+  "lo": -47.9
+ },
+ {
+  "c": "Americas",
+  "t": "‘US pressure on Cuba is causing enormous mental health crisis’",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
+  "ts": 1798384996,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+  "ts": 1798384897,
+  "s": "Al Jazeera · 27 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
   "d": "",
@@ -372,47 +410,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
   "ts": 1798355084,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Africa",
-  "t": "One killed as two trains collide in northern Egypt",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
-  "ts": 1798354753,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Egypt",
-  "la": 30,
-  "lo": 31.2
- },
- {
-  "c": "Middle East",
-  "t": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
-  "ts": 1798354686,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "Panic inside New Jersey shopping mall amid reports of active shooter",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
-  "ts": 1798351384,
-  "s": "Al Jazeera · 27 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
-  "ts": 1798347972,
   "s": "Al Jazeera · 27 Dec 2026",
   "p": "United States",
   "la": 38.9,
