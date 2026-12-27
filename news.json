@@ -1,5 +1,35 @@
 [
  {
+  "c": "World",
+  "t": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+  "ts": 1798343045,
+  "s": "Al Jazeera · 27 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+  "ts": 1798341700,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+  "ts": 1798341119,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Africa",
   "t": "Could Sudan’s eastern front trigger a wider regional conflict?",
   "d": "",
@@ -387,38 +417,5 @@
   "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
   "ts": 1798298398,
   "s": "BBC News · 26 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-  "ts": 1798298018,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
- },
- {
-  "c": "Americas",
-  "t": "US storm continues to disrupt holiday travel",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-  "ts": 1798297928,
-  "s": "BBC News · 26 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-  "ts": 1798297529,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
