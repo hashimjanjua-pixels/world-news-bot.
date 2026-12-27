@@ -1,5 +1,38 @@
 [
  {
+  "c": "Middle East",
+  "t": "Beirut flights to resume after street protests stopped air travel",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798363083,
+  "s": "BBC News · 27 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+  "ts": 1798362920,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+  "d": "",
+  "u": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+  "ts": 1798362030,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Europe",
   "t": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
   "d": "",
@@ -364,6 +397,17 @@
   "lo": -99.1
  },
  {
+  "c": "Africa",
+  "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798317916,
+  "s": "BBC News · 26 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
   "c": "Middle East",
   "t": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
   "d": "",
@@ -373,46 +417,5 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
- },
- {
-  "c": "World",
-  "t": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-  "ts": 1798313494,
-  "s": "Al Jazeera · 26 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Can the US block China’s access to AI chips?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-  "ts": 1798311840,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Middle East",
-  "t": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798311839,
-  "s": "BBC News · 26 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Europe",
-  "t": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-  "ts": 1798310652,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
