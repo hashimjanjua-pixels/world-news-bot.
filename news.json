@@ -1,5 +1,13 @@
 [
  {
+  "c": "World",
+  "t": "El Niño-linked heatwave in Bolivia kills 13, president says",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+  "ts": 1798378478,
+  "s": "BBC News · 27 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "Israeli forces bombard several areas of southern Syria",
   "d": "",
@@ -215,6 +223,17 @@
  },
  {
   "c": "Middle East",
+  "t": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798362838,
+  "s": "BBC News · 27 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
   "t": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
   "d": "",
   "u": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
@@ -398,27 +417,5 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
- },
- {
-  "c": "Americas",
-  "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798337226,
-  "s": "BBC News · 27 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-  "ts": 1798336424,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
