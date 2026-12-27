@@ -1,5 +1,16 @@
 [
  {
+  "c": "Middle East",
+  "t": "Arab bus driver attacked by group of yeshiva Jews",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+  "ts": 1798330337,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Americas",
   "t": "Dominican Republic seizes Cuba-bound fuel shipment",
   "d": "",
@@ -409,16 +420,5 @@
   "p": "South Africa",
   "la": -26.2,
   "lo": 28
- },
- {
-  "c": "Middle East",
-  "t": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-  "ts": 1798290839,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
