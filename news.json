@@ -1,5 +1,32 @@
 [
  {
+  "c": "Asia",
+  "t": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+  "ts": 1798414210,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
+ },
+ {
+  "c": "World",
+  "t": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+  "ts": 1798413079,
+  "s": "Al Jazeera · 27 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+  "ts": 1798412617,
+  "s": "Al Jazeera · 27 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
   "d": "",
@@ -381,35 +408,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "Why have US lawmakers warned Trump over attacking Cuba?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
-  "ts": 1798373587,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798372872,
-  "s": "BBC News · 27 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "World",
-  "t": "Trabzonspor and Salah: Can the team and its city harness his star power?",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
-  "ts": 1798371326,
-  "s": "Al Jazeera · 27 Dec 2026"
  }
 ]
