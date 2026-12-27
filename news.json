@@ -1,5 +1,16 @@
 [
  {
+  "c": "Europe",
+  "t": "Historic Paris BHV department store closes after 170 years",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+  "ts": 1798387779,
+  "s": "BBC News · 27 Dec 2026",
+  "p": "France",
+  "la": 48.9,
+  "lo": 2.4
+ },
+ {
   "c": "World",
   "t": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
   "d": "",
@@ -403,16 +414,5 @@
   "p": "Bangladesh",
   "la": 23.8,
   "lo": 90.4
- },
- {
-  "c": "Americas",
-  "t": "Trump has not lost his power to shape US politics",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
-  "ts": 1798355084,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
