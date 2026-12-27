@@ -1,6 +1,17 @@
 [
  {
   "c": "Middle East",
+  "t": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+  "ts": 1798364468,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Middle East",
   "t": "Beirut flights to resume after street protests stopped air travel",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
@@ -406,16 +417,5 @@
   "p": "Nigeria",
   "la": 9.1,
   "lo": 7.5
- },
- {
-  "c": "Middle East",
-  "t": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-  "ts": 1798316566,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
