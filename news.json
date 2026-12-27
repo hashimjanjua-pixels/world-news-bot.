@@ -1,5 +1,13 @@
 [
  {
+  "c": "World",
+  "t": "Panic inside New Jersey shopping mall amid reports of active shooter",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+  "ts": 1798351384,
+  "s": "Al Jazeera · 27 Dec 2026"
+ },
+ {
   "c": "Americas",
   "t": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
   "d": "",
@@ -406,16 +414,5 @@
   "p": "Bangladesh",
   "la": 23.8,
   "lo": 90.4
- },
- {
-  "c": "Asia",
-  "t": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-  "ts": 1798299965,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
  }
 ]
