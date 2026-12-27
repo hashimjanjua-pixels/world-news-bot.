@@ -1,5 +1,46 @@
 [
  {
+  "c": "Europe",
+  "t": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+  "ts": 1798361783,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Italy",
+  "la": 41.9,
+  "lo": 12.5
+ },
+ {
+  "c": "World",
+  "t": "Las Vegas continues sporting transformation with NBA expansion franchise",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+  "ts": 1798361698,
+  "s": "Al Jazeera · 27 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+  "ts": 1798360605,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Africa",
+  "t": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+  "ts": 1798359822,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
   "c": "Asia",
   "t": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
   "d": "",
@@ -373,46 +414,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798309667,
-  "s": "BBC News · 26 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Africa",
-  "t": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798309123,
-  "s": "BBC News · 26 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
- },
- {
-  "c": "Middle East",
-  "t": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-  "ts": 1798307687,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "World",
-  "t": "Peruvians fight on Christmas Day to settle disputes",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-  "ts": 1798305870,
-  "s": "Al Jazeera · 26 Dec 2026"
  }
 ]
