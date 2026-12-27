@@ -1,6 +1,17 @@
 [
  {
   "c": "Europe",
+  "t": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+  "ts": 1798390800,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "Europe",
   "t": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
@@ -406,13 +417,5 @@
   "p": "Italy",
   "la": 41.9,
   "lo": 12.5
- },
- {
-  "c": "World",
-  "t": "Las Vegas continues sporting transformation with NBA expansion franchise",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
-  "ts": 1798361698,
-  "s": "Al Jazeera · 27 Dec 2026"
  }
 ]
