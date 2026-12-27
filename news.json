@@ -1,5 +1,38 @@
 [
  {
+  "c": "Americas",
+  "t": "Dominican Republic seizes Cuba-bound fuel shipment",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+  "ts": 1798329602,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Cuba",
+  "la": 23.1,
+  "lo": -82.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+  "ts": 1798329600,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+  "ts": 1798329183,
+  "s": "Al Jazeera · 26 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Middle East",
   "t": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
   "d": "",
@@ -387,38 +420,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Europe",
-  "t": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798290314,
-  "s": "BBC News · 26 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "What to expect as Serbia heads to key presidential election?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
-  "ts": 1798290057,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Serbia",
-  "la": 44.8,
-  "lo": 20.5
- },
- {
-  "c": "Middle East",
-  "t": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-  "ts": 1798288726,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
