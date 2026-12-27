@@ -1,5 +1,46 @@
 [
  {
+  "c": "Africa",
+  "t": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+  "ts": 1798394676,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Ethiopia",
+  "la": 9,
+  "lo": 38.7
+ },
+ {
+  "c": "Africa",
+  "t": "Ebola cases soar to 14,000 in DR Congo",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+  "ts": 1798394505,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "DR Congo",
+  "la": -4.3,
+  "lo": 15.3
+ },
+ {
+  "c": "World",
+  "t": "Helicopter crash in Nepal kills all four on board",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+  "ts": 1798394350,
+  "s": "Al Jazeera · 27 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Wartime budget leaves Iranian workers facing runaway inflation",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+  "ts": 1798394088,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Europe",
   "t": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
   "d": "",
@@ -373,49 +414,5 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-  "ts": 1798362920,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798362838,
-  "s": "BBC News · 27 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-  "d": "",
-  "u": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
-  "ts": 1798362030,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Europe",
-  "t": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
-  "ts": 1798361783,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Italy",
-  "la": 41.9,
-  "lo": 12.5
  }
 ]
