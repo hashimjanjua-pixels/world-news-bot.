@@ -1,5 +1,38 @@
 [
  {
+  "c": "Middle East",
+  "t": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+  "ts": 1798369866,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
+  "ts": 1798369747,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+  "ts": 1798367625,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Brazil",
+  "la": -15.8,
+  "lo": -47.9
+ },
+ {
   "c": "Americas",
   "t": "Cuba approves homegrown Alzheimer’s drug",
   "d": "",
@@ -384,38 +417,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Europe",
-  "t": "Poland and Finland report new Russian military airspace violations",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-  "ts": 1798320348,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Europe",
-  "t": "Hand signal saves pregnant domestic abuse victim in the UK",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
-  "ts": 1798320111,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Americas",
-  "t": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
-  "ts": 1798318048,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Mexico",
-  "la": 19.4,
-  "lo": -99.1
  }
 ]
