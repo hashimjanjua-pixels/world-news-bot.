@@ -1,5 +1,49 @@
 [
  {
+  "c": "Asia",
+  "t": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+  "ts": 1798355823,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
+ },
+ {
+  "c": "Americas",
+  "t": "Trump has not lost his power to shape US politics",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+  "ts": 1798355084,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Africa",
+  "t": "One killed as two trains collide in northern Egypt",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+  "ts": 1798354753,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Egypt",
+  "la": 30,
+  "lo": 31.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+  "ts": 1798354686,
+  "s": "Al Jazeera · 27 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "World",
   "t": "Panic inside New Jersey shopping mall amid reports of active shooter",
   "d": "",
@@ -88,6 +132,17 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
+ },
+ {
+  "c": "Americas",
+  "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798337226,
+  "s": "BBC News · 27 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "Middle East",
@@ -359,60 +414,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
   "ts": 1798305870,
   "s": "Al Jazeera · 26 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-  "ts": 1798304704,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Indonesia",
-  "la": -6.2,
-  "lo": 106.8
- },
- {
-  "c": "Middle East",
-  "t": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-  "ts": 1798304129,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Europe",
-  "t": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798303688,
-  "s": "BBC News · 26 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Americas",
-  "t": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-  "ts": 1798303166,
-  "s": "Al Jazeera · 26 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-  "ts": 1798301663,
-  "s": "BBC News · 26 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
  }
 ]
