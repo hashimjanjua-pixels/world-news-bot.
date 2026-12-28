@@ -1,5 +1,27 @@
 [
  {
+  "c": "Asia",
+  "t": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+  "ts": 1798448786,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Africa",
+  "t": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+  "ts": 1798448121,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
   "c": "Americas",
   "t": "Smoke rises and explosions heard above Cuba after US strikes",
   "d": "",
@@ -380,27 +402,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-  "ts": 1798403846,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Europe",
-  "t": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-  "ts": 1798401699,
-  "s": "BBC News · 27 Dec 2026",
-  "p": "Serbia",
-  "la": 44.8,
-  "lo": 20.5
  }
 ]
