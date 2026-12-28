@@ -1,5 +1,71 @@
 [
  {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: political divisions spill into Israeli classrooms",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
+  "ts": 1798469728,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "Cubans in Miami celebrate US strikes on Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+  "ts": 1798469139,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
+  "ts": 1798468810,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Africa",
+  "t": "Can Sudan’s war finally end in 2027?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
+  "ts": 1798468658,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Americas",
+  "t": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
+  "ts": 1798468405,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+  "ts": 1798467955,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Africa",
   "t": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
   "d": "",
@@ -351,65 +417,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
   "ts": 1798435176,
   "s": "Al Jazeera · 28 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-  "ts": 1798430121,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Asia",
-  "t": "Japan executes two death-row inmates, local media report",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
-  "ts": 1798429291,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Japan",
-  "la": 35.7,
-  "lo": 139.7
- },
- {
-  "c": "World",
-  "t": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-  "ts": 1798428990,
-  "s": "Al Jazeera · 28 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Serbia's student-led movement declares victory in presidential election",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-  "ts": 1798427433,
-  "s": "BBC News · 28 Dec 2026",
-  "p": "Serbia",
-  "la": 44.8,
-  "lo": 20.5
- },
- {
-  "c": "World",
-  "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798426051,
-  "s": "BBC News · 28 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Three explosions in Beirut’s southern suburbs",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-  "ts": 1798424197,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
