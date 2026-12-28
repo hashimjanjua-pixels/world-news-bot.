@@ -1,6 +1,50 @@
 [
  {
   "c": "Americas",
+  "t": "Major airlines halt flights to Cuba after US air strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+  "ts": 1798477937,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+  "ts": 1798477200,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Greece",
+  "la": 37.98,
+  "lo": 23.7
+ },
+ {
+  "c": "Africa",
+  "t": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
+  "ts": 1798477129,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Middle East",
+  "t": "A happy memory turned into an obituary: The wedding photos of Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+  "ts": 1798476792,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
   "t": "Cuba is forced to fight on two fronts",
   "d": "",
   "u": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
@@ -382,49 +426,5 @@
   "p": "China",
   "la": 39.9,
   "lo": 116.4
- },
- {
-  "c": "Africa",
-  "t": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-  "ts": 1798448121,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Americas",
-  "t": "Smoke rises and explosions heard above Cuba after US strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
-  "ts": 1798446944,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798446563,
-  "s": "BBC News · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Political earthquake: Serbia elects student-backed professor as president",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-  "ts": 1798444307,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Serbia",
-  "la": 44.8,
-  "lo": 20.5
  }
 ]
