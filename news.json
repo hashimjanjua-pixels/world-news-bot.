@@ -1,5 +1,46 @@
 [
  {
+  "c": "World",
+  "t": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+  "ts": 1798489680,
+  "s": "Al Jazeera · 28 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Yemeni army commander leading troops against Houthis killed in Taiz",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+  "ts": 1798489438,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Americas",
+  "t": "Experts say US strike on Cuba violates domestic and international law",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+  "ts": 1798488131,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Africa",
+  "t": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+  "ts": 1798487862,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
   "c": "Asia",
   "t": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
   "d": "",
@@ -388,49 +429,5 @@
   "p": "Serbia",
   "la": 44.8,
   "lo": 20.5
- },
- {
-  "c": "Americas",
-  "t": "Bernie Sanders calls for urgent guardrails on AI",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
-  "ts": 1798457052,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
-  "ts": 1798455617,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Asia",
-  "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798455533,
-  "s": "BBC News · 28 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
- },
- {
-  "c": "Americas",
-  "t": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
-  "ts": 1798454674,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
