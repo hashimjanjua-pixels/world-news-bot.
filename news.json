@@ -1,5 +1,38 @@
 [
  {
+  "c": "Middle East",
+  "t": "Israeli attacks on Gaza kill one person as hospital generators fail",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+  "ts": 1798458824,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "World reacts to US military attack on Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
+  "ts": 1798458184,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Who is Radomir Saicic, Serbia’s new president?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
+  "ts": 1798458055,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
   "c": "Americas",
   "t": "Bernie Sanders calls for urgent guardrails on AI",
   "d": "",
@@ -372,38 +405,5 @@
   "u": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
   "ts": 1798419179,
   "s": "Al Jazeera · 28 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Serbia’s Saicic set to win presidential vote",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-  "ts": 1798418234,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Serbia",
-  "la": 44.8,
-  "lo": 20.5
- },
- {
-  "c": "Europe",
-  "t": "After France, who will shape the Sahel?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
-  "ts": 1798417987,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "France",
-  "la": 48.9,
-  "lo": 2.4
- },
- {
-  "c": "Americas",
-  "t": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-  "ts": 1798417034,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
