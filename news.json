@@ -1,6 +1,39 @@
 [
  {
   "c": "Americas",
+  "t": "Bernie Sanders calls for urgent guardrails on AI",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+  "ts": 1798457052,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+  "ts": 1798455617,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "Asia",
+  "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798455533,
+  "s": "BBC News · 28 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
+ },
+ {
+  "c": "Americas",
   "t": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
@@ -88,6 +121,17 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
   "ts": 1798446944,
   "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798446563,
+  "s": "BBC News · 28 Dec 2026",
   "p": "United States",
   "la": 38.9,
   "lo": -77
@@ -361,46 +405,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-  "ts": 1798416568,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-  "ts": 1798416000,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Asia",
-  "t": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-  "ts": 1798414210,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
- },
- {
-  "c": "World",
-  "t": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
-  "ts": 1798413079,
-  "s": "Al Jazeera · 27 Dec 2026"
  }
 ]
