@@ -1,6 +1,58 @@
 [
  {
   "c": "Americas",
+  "t": "Cuba is forced to fight on two fronts",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
+  "ts": 1798476479,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Cuba",
+  "la": 23.1,
+  "lo": -82.4
+ },
+ {
+  "c": "World",
+  "t": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
+  "ts": 1798476353,
+  "s": "Al Jazeera · 28 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "US Congress reacts to Trump’s military attack on Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
+  "ts": 1798475977,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "US markets dip amid geopolitical tensions and Cuba military strike",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+  "ts": 1798475706,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Did Cuba’s missiles, drones really pose a threat to the US?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
+  "ts": 1798474016,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
   "t": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
@@ -374,57 +426,5 @@
   "p": "Serbia",
   "la": 44.8,
   "lo": 20.5
- },
- {
-  "c": "World",
-  "t": "Why Netanyahu needs chaos",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
-  "ts": 1798442468,
-  "s": "Al Jazeera · 28 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
-  "ts": 1798442459,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Americas",
-  "t": "US strikes Cuba live: Trump announces Havana port attack",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-  "ts": 1798442158,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Japan executes man who stabbed 19 people in a care home",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-  "ts": 1798442127,
-  "s": "BBC News · 28 Dec 2026",
-  "p": "Japan",
-  "la": 35.7,
-  "lo": 139.7
- },
- {
-  "c": "Americas",
-  "t": "Trump says US launched strike against Cuba",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-  "ts": 1798442066,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
