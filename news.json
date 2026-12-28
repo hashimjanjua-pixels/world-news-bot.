@@ -1,6 +1,28 @@
 [
  {
   "c": "Americas",
+  "t": "Trump: Cuba was ‘a direct threat to our homeland’",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+  "ts": 1798480375,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Building in Istanbul collapses onto highway during demolition",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
+  "ts": 1798479438,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Turkey",
+  "la": 39.9,
+  "lo": 32.9
+ },
+ {
+  "c": "Americas",
   "t": "Major airlines halt flights to Cuba after US air strikes",
   "d": "",
   "u": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
@@ -407,24 +429,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "World",
-  "t": "Basketball court set on fire by flares during Turkish women’s cup final",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
-  "ts": 1798450907,
-  "s": "Al Jazeera · 28 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-  "ts": 1798448786,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
  }
 ]
