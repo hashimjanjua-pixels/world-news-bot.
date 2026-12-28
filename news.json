@@ -1,5 +1,49 @@
 [
  {
+  "c": "Americas",
+  "t": "Why did Trump strike Cuba now?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+  "ts": 1798497265,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+  "ts": 1798495172,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+  "ts": 1798495024,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "World reacts to US strikes on Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+  "ts": 1798494877,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Europe",
   "t": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
   "d": "",
@@ -385,49 +429,5 @@
   "p": "China",
   "la": 39.9,
   "lo": 116.4
- },
- {
-  "c": "Americas",
-  "t": "Cuba warns it will respond forcefully to any further US attacks",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
-  "ts": 1798463038,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "The slow death of media freedom in Pakistan",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/28/the-slow-death-of-media-freedom-in-pakistan?traffic_source=rss",
-  "ts": 1798462882,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
- },
- {
-  "c": "Americas",
-  "t": "US strikes Cuba: What we know so far",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
-  "ts": 1798461011,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Israeli attacks on Gaza kill one person as hospital generators fail",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
-  "ts": 1798458824,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
