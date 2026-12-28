@@ -1,5 +1,13 @@
 [
  {
+  "c": "World",
+  "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798426051,
+  "s": "BBC News · 28 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "Three explosions in Beirut’s southern suburbs",
   "d": "",
@@ -184,6 +192,14 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798411074,
+  "s": "BBC News · 27 Dec 2026"
  },
  {
   "c": "Europe",
@@ -398,24 +414,5 @@
   "p": "France",
   "la": 48.9,
   "lo": 2.4
- },
- {
-  "c": "World",
-  "t": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-  "ts": 1798385835,
-  "s": "BBC News · 27 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-  "ts": 1798385001,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Brazil",
-  "la": -15.8,
-  "lo": -47.9
  }
 ]
