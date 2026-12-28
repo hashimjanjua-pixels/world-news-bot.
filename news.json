@@ -1,5 +1,13 @@
 [
  {
+  "c": "World",
+  "t": "Red rebellion: Fans protest as United climb off bottom of table",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+  "ts": 1798435176,
+  "s": "Al Jazeera · 28 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
   "d": "",
@@ -400,16 +408,5 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
- },
- {
-  "c": "Middle East",
-  "t": "Gaza’s displaced children share their wishes for 2027",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-  "ts": 1798389063,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
