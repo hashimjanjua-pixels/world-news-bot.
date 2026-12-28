@@ -1,5 +1,27 @@
 [
  {
+  "c": "Europe",
+  "t": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+  "ts": 1798490521,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Spain",
+  "la": 40.4,
+  "lo": -3.7
+ },
+ {
+  "c": "Asia",
+  "t": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+  "ts": 1798489694,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "World",
   "t": "Six injured in ‘targeted’ attack at a Sikh temple in California",
   "d": "",
@@ -407,27 +429,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "World reacts to US military attack on Cuba",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
-  "ts": 1798458184,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Who is Radomir Saicic, Serbia’s new president?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
-  "ts": 1798458055,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Serbia",
-  "la": 44.8,
-  "lo": 20.5
  }
 ]
