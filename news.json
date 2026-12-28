@@ -1,5 +1,27 @@
 [
  {
+  "c": "Americas",
+  "t": "Smoke rises and explosions heard above Cuba after US strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+  "ts": 1798446944,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Political earthquake: Serbia elects student-backed professor as president",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+  "ts": 1798444307,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
   "c": "World",
   "t": "Why Netanyahu needs chaos",
   "d": "",
@@ -28,6 +50,17 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "Asia",
+  "t": "Japan executes man who stabbed 19 people in a care home",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+  "ts": 1798442127,
+  "s": "BBC News · 28 Dec 2026",
+  "p": "Japan",
+  "la": 35.7,
+  "lo": 139.7
  },
  {
   "c": "Americas",
@@ -61,6 +94,30 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
+ },
+ {
+  "c": "World",
+  "t": "Glimmer of hope for Manchester United amid fan protests",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
+  "ts": 1798441807,
+  "s": "Al Jazeera · 28 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "2026 was the year of protest; 2027 can be the year of solutions",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
+  "ts": 1798440740,
+  "s": "Al Jazeera · 28 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Residents flee flooded homes in Paraguay as river rises to a record level",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
+  "ts": 1798439499,
+  "s": "Al Jazeera · 28 Dec 2026"
  },
  {
   "c": "World",
@@ -345,68 +402,5 @@
   "p": "Serbia",
   "la": 44.8,
   "lo": 20.5
- },
- {
-  "c": "Middle East",
-  "t": "Can Iraq’s PM bring armed factions under government control?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-  "ts": 1798401229,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
- },
- {
-  "c": "Africa",
-  "t": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-  "ts": 1798399655,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Americas",
-  "t": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-  "ts": 1798399239,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-  "ts": 1798398263,
-  "s": "Al Jazeera · 27 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-  "ts": 1798397211,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
- },
- {
-  "c": "Africa",
-  "t": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-  "ts": 1798394676,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Ethiopia",
-  "la": 9,
-  "lo": 38.7
  }
 ]
