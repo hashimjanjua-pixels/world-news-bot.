@@ -1,6 +1,69 @@
 [
  {
   "c": "World",
+  "t": "Why Netanyahu needs chaos",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+  "ts": 1798442468,
+  "s": "Al Jazeera · 28 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+  "ts": 1798442459,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Americas",
+  "t": "US strikes Cuba live: Trump announces Havana port attack",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+  "ts": 1798442158,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Trump says US launched strike against Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+  "ts": 1798442066,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli air strike interrupts live report in eastern Lebanon",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+  "ts": 1798441934,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Asia",
+  "t": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+  "ts": 1798441889,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "World",
   "t": "Red rebellion: Fans protest as United climb off bottom of table",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
@@ -345,68 +408,5 @@
   "p": "Ethiopia",
   "la": 9,
   "lo": 38.7
- },
- {
-  "c": "Africa",
-  "t": "Ebola cases soar to 14,000 in DR Congo",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-  "ts": 1798394505,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
- },
- {
-  "c": "World",
-  "t": "Helicopter crash in Nepal kills all four on board",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-  "ts": 1798394350,
-  "s": "Al Jazeera · 27 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Wartime budget leaves Iranian workers facing runaway inflation",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-  "ts": 1798394088,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Funeral held for Hezbollah commander killed in Israeli strike",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798393870,
-  "s": "BBC News · 27 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Europe",
-  "t": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
-  "ts": 1798390800,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Europe",
-  "t": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
-  "ts": 1798389361,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
  }
 ]
