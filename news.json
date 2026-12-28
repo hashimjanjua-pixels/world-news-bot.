@@ -1,5 +1,65 @@
 [
  {
+  "c": "Americas",
+  "t": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
+  "ts": 1798454674,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
+  "ts": 1798453791,
+  "s": "Al Jazeera · 28 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+  "ts": 1798453772,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+  "ts": 1798452952,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Americas",
+  "t": "US strikes Cuba: The Caribbean island explained in maps and charts",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+  "ts": 1798451418,
+  "s": "Al Jazeera · 28 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Basketball court set on fire by flares during Turkish women’s cup final",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
+  "ts": 1798450907,
+  "s": "Al Jazeera · 28 Dec 2026"
+ },
+ {
   "c": "Asia",
   "t": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
   "d": "",
@@ -180,6 +240,17 @@
   "s": "Al Jazeera · 28 Dec 2026"
  },
  {
+  "c": "Europe",
+  "t": "Serbia's student-led movement declares victory in presidential election",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+  "ts": 1798427433,
+  "s": "BBC News · 28 Dec 2026",
+  "p": "Serbia",
+  "la": 44.8,
+  "lo": 20.5
+ },
+ {
   "c": "World",
   "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
   "d": "",
@@ -331,76 +402,5 @@
   "u": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
   "ts": 1798413079,
   "s": "Al Jazeera · 27 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-  "ts": 1798412752,
-  "s": "BBC News · 27 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "World",
-  "t": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
-  "ts": 1798412617,
-  "s": "Al Jazeera · 27 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798412266,
-  "s": "BBC News · 27 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
-  "ts": 1798411267,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798411074,
-  "s": "BBC News · 27 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Serbia’s student-backed Saicic projected to win presidential election",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-  "ts": 1798404619,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "Serbia",
-  "la": 44.8,
-  "lo": 20.5
- },
- {
-  "c": "Americas",
-  "t": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-  "ts": 1798404319,
-  "s": "Al Jazeera · 27 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
