@@ -1,6 +1,36 @@
 [
  {
   "c": "Americas",
+  "t": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+  "ts": 1798567282,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798566840,
+  "s": "BBC News · 29 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+  "ts": 1798566182,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Americas",
   "t": "Three dead after storms in US northeast as West Coast braces for more severe weather",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
@@ -154,6 +184,17 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
+ },
+ {
+  "c": "Europe",
+  "t": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798552350,
+  "s": "BBC News · 29 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
  },
  {
   "c": "Asia",
@@ -376,46 +417,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Europe",
-  "t": "Black Sun, Crusader cross: How far-right symbols spread across borders",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
-  "ts": 1798537092,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Italy",
-  "la": 41.9,
-  "lo": 12.5
- },
- {
-  "c": "Asia",
-  "t": "Seven killed as ethnic violence flares in India’s Manipur",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
-  "ts": 1798535829,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "World",
-  "t": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
-  "ts": 1798535324,
-  "s": "Al Jazeera · 29 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
-  "ts": 1798535138,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
