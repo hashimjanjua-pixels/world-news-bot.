@@ -1,5 +1,54 @@
 [
  {
+  "c": "World",
+  "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+  "ts": 1798526278,
+  "s": "Al Jazeera · 29 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+  "ts": 1798525885,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "World",
+  "t": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+  "ts": 1798525522,
+  "s": "Al Jazeera · 29 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+  "ts": 1798523100,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Americas",
+  "t": "Thousands march in Havana to condemn US military strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+  "ts": 1798521738,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Africa",
   "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
   "d": "",
@@ -377,60 +426,5 @@
   "p": "Turkey",
   "la": 39.9,
   "lo": 32.9
- },
- {
-  "c": "Americas",
-  "t": "Major airlines halt flights to Cuba after US air strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
-  "ts": 1798477937,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
-  "ts": 1798477200,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Greece",
-  "la": 37.98,
-  "lo": 23.7
- },
- {
-  "c": "Africa",
-  "t": "Displaced Darfur mothers sell children’s food paste to cover family needs",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
-  "ts": 1798477129,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Middle East",
-  "t": "A happy memory turned into an obituary: The wedding photos of Gaza",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-  "ts": 1798476792,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "Cuba is forced to fight on two fronts",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
-  "ts": 1798476479,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Cuba",
-  "la": 23.1,
-  "lo": -82.4
  }
 ]
