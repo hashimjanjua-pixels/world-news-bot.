@@ -1,5 +1,49 @@
 [
  {
+  "c": "Americas",
+  "t": "Cubans describe shrapnel falling on homes during US attack",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
+  "ts": 1798539514,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Africa’s cocoa farmers should not foot Europe’s green bill",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
+  "ts": 1798538592,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Brussels",
+  "la": 50.8,
+  "lo": 4.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+  "ts": 1798537405,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Europe",
+  "t": "Black Sun, Crusader cross: How far-right symbols spread across borders",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
+  "ts": 1798537092,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Italy",
+  "la": 41.9,
+  "lo": 12.5
+ },
+ {
   "c": "Asia",
   "t": "Seven killed as ethnic violence flares in India’s Manipur",
   "d": "",
@@ -379,46 +423,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "World",
-  "t": "Six injured in ‘targeted’ attack at a Sikh temple in California",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
-  "ts": 1798489680,
-  "s": "Al Jazeera · 28 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Yemeni army commander leading troops against Houthis killed in Taiz",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
-  "ts": 1798489438,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Europe",
-  "t": "Putin admits Russian cruise missile entered Finnish airspace",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-  "ts": 1798488197,
-  "s": "BBC News · 28 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Americas",
-  "t": "Experts say US strike on Cuba violates domestic and international law",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
-  "ts": 1798488131,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
