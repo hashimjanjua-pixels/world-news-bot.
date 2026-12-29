@@ -1,5 +1,46 @@
 [
  {
+  "c": "Americas",
+  "t": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+  "ts": 1798511444,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Africa",
+  "t": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+  "ts": 1798510299,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "World",
+  "t": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+  "ts": 1798509426,
+  "s": "Al Jazeera · 29 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "What does the US stand to gain from attacking Cuba?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+  "ts": 1798509296,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Asia",
   "t": "Southern Australia warned of ‘catastrophic’ bushfire risk",
   "d": "",
@@ -388,49 +429,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-  "ts": 1798469728,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "Cubans in Miami celebrate US strikes on Cuba",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
-  "ts": 1798469139,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
-  "ts": 1798468810,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Africa",
-  "t": "Can Sudan’s war finally end in 2027?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
-  "ts": 1798468658,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
