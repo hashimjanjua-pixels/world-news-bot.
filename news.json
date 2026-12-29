@@ -1,6 +1,50 @@
 [
  {
   "c": "Europe",
+  "t": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+  "ts": 1798549876,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
+  "ts": 1798549380,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Asia",
+  "t": "Avalanche kills four soldiers in Indian-administered Kashmir",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
+  "ts": 1798549273,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Lebanon’s second airport brings optimism over potential economic boost",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
+  "ts": 1798549227,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Europe",
   "t": "What ties does Cuba have to Russia and China, and could they act?",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
@@ -370,50 +414,6 @@
   "u": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
   "ts": 1798508470,
   "s": "BBC News · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Southern Australia warned of ‘catastrophic’ bushfire risk",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
-  "ts": 1798505773,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "Americas",
-  "t": "Trump blames Cuba for funding Black Lives Matter protests",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-  "ts": 1798503486,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Morocco’s Israel ties face public opposition over Gaza war",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-  "ts": 1798503074,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "Why did the US attack Cuba?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
-  "ts": 1798502968,
-  "s": "Al Jazeera · 29 Dec 2026",
   "p": "United States",
   "la": 38.9,
   "lo": -77
