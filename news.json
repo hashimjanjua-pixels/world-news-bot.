@@ -1,5 +1,24 @@
 [
  {
+  "c": "World",
+  "t": "Why a white man is fighting to keep a Caribbean island Black",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+  "ts": 1798577122,
+  "s": "Al Jazeera · 29 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Why has Trump attacked Cuba now?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+  "ts": 1798576966,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Americas",
   "t": "Argentina raises price of ‘golden passport’ offering investors citizenship",
   "d": "",
@@ -401,27 +420,5 @@
   "p": "Bangladesh",
   "la": 23.8,
   "lo": 90.4
- },
- {
-  "c": "Africa",
-  "t": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
-  "ts": 1798545312,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Americas",
-  "t": "In Miami, US strikes on Cuba draw mixed emotions",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
-  "ts": 1798544198,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
