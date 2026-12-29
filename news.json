@@ -1,6 +1,28 @@
 [
  {
   "c": "Americas",
+  "t": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+  "ts": 1798580697,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Cuba",
+  "la": 23.1,
+  "lo": -82.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Hezbollah supporters block Beirut roads over push to disarm group",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+  "ts": 1798580398,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Americas",
   "t": "Cubans tell of anxiety and fears over what could follow US strikes",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
@@ -9,6 +31,17 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "Asia",
+  "t": "Driver rescued alive after four days buried under snow in Kashmir",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+  "ts": 1798579075,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
  },
  {
   "c": "Europe",
@@ -387,38 +420,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
-  "ts": 1798549380,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Asia",
-  "t": "Avalanche kills four soldiers in Indian-administered Kashmir",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
-  "ts": 1798549273,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Middle East",
-  "t": "Lebanon’s second airport brings optimism over potential economic boost",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-  "ts": 1798549227,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
