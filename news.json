@@ -1,5 +1,35 @@
 [
  {
+  "c": "Asia",
+  "t": "Seven killed as ethnic violence flares in India’s Manipur",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+  "ts": 1798535829,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "World",
+  "t": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+  "ts": 1798535324,
+  "s": "Al Jazeera · 29 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+  "ts": 1798535138,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
   "c": "Europe",
   "t": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
   "d": "",
@@ -390,38 +420,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Africa",
-  "t": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-  "ts": 1798487862,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Europe",
-  "t": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798484414,
-  "s": "BBC News · 28 Dec 2026",
-  "p": "Italy",
-  "la": 41.9,
-  "lo": 12.5
- },
- {
-  "c": "Asia",
-  "t": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-  "ts": 1798483267,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Southeast Asia",
-  "la": 13.8,
-  "lo": 100.5
  }
 ]
