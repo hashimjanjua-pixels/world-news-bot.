@@ -1,5 +1,27 @@
 [
  {
+  "c": "Americas",
+  "t": "Cubans tell of anxiety and fears over what could follow US strikes",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798580072,
+  "s": "BBC News · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Over 5,700 people died trying to reach Spain this year, aid group says",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+  "ts": 1798578391,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Spain",
+  "la": 40.4,
+  "lo": -3.7
+ },
+ {
   "c": "World",
   "t": "Why a white man is fighting to keep a Caribbean island Black",
   "d": "",
@@ -398,27 +420,5 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
- },
- {
-  "c": "Europe",
-  "t": "What ties does Cuba have to Russia and China, and could they act?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
-  "ts": 1798548405,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Asia",
-  "t": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
-  "ts": 1798546077,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Bangladesh",
-  "la": 23.8,
-  "lo": 90.4
  }
 ]
