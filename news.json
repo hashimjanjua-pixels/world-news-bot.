@@ -1,5 +1,49 @@
 [
  {
+  "c": "Middle East",
+  "t": "US envoy likens Cuba to Houthis at emergency UN meeting",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+  "ts": 1798570372,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Asia",
+  "t": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+  "ts": 1798570271,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Americas",
+  "t": "US expands Tesla door handle probe to almost all vehicles in the country",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+  "ts": 1798570107,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Africa",
+  "t": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+  "ts": 1798569810,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
   "c": "Americas",
   "t": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
   "d": "",
@@ -373,49 +417,5 @@
   "p": "Cuba",
   "la": 23.1,
   "lo": -82.4
- },
- {
-  "c": "Americas",
-  "t": "Fight, submit or rise up? What are Cuba’s options after US attack?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
-  "ts": 1798540891,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Cubans describe shrapnel falling on homes during US attack",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
-  "ts": 1798539514,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Africa’s cocoa farmers should not foot Europe’s green bill",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
-  "ts": 1798538592,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Brussels",
-  "la": 50.8,
-  "lo": 4.4
- },
- {
-  "c": "Middle East",
-  "t": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-  "ts": 1798537405,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
