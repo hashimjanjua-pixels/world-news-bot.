@@ -1,5 +1,16 @@
 [
  {
+  "c": "Americas",
+  "t": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+  "ts": 1798527912,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
   "d": "",
@@ -415,16 +426,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Building in Istanbul collapses onto highway during demolition",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
-  "ts": 1798479438,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Turkey",
-  "la": 39.9,
-  "lo": 32.9
  }
 ]
