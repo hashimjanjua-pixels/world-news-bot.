@@ -1,5 +1,38 @@
 [
  {
+  "c": "Middle East",
+  "t": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+  "ts": 1798541964,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "The Cuba attack: A desperate attempt to distract",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
+  "ts": 1798541622,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Cuba",
+  "la": 23.1,
+  "lo": -82.4
+ },
+ {
+  "c": "Americas",
+  "t": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+  "ts": 1798540891,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Americas",
   "t": "Cubans describe shrapnel falling on homes during US attack",
   "d": "",
@@ -390,38 +423,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "World reacts to US strikes on Cuba",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
-  "ts": 1798494877,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
-  "ts": 1798490521,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Spain",
-  "la": 40.4,
-  "lo": -3.7
- },
- {
-  "c": "Asia",
-  "t": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-  "ts": 1798489694,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
  }
 ]
