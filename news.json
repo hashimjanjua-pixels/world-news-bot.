@@ -1,5 +1,27 @@
 [
  {
+  "c": "Europe",
+  "t": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+  "ts": 1798586689,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Palestinian-American father held in Israel’s Ofer prison without charge",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+  "ts": 1798585928,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "Americas",
   "t": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
   "d": "",
@@ -398,27 +420,5 @@
   "u": "https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form?traffic_source=rss",
   "ts": 1798552153,
   "s": "Al Jazeera · 29 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "US strike on Havana in maps and images",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798551292,
-  "s": "BBC News · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-  "ts": 1798549876,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
