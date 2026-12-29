@@ -1,5 +1,46 @@
 [
  {
+  "c": "Europe",
+  "t": "Finland boosts air defences after shooting down Russian missile",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+  "ts": 1798559612,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "World",
+  "t": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
+  "ts": 1798559570,
+  "s": "Al Jazeera · 29 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Gaza photographer: Wedding photos become reminders of life cut short",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
+  "ts": 1798559454,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+  "ts": 1798558333,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Americas",
   "t": "Protests erupt across US against attack on Cuba",
   "d": "",
@@ -370,49 +411,5 @@
   "u": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
   "ts": 1798525522,
   "s": "Al Jazeera · 29 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-  "ts": 1798523100,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Americas",
-  "t": "Thousands march in Havana to condemn US military strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
-  "ts": 1798521738,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Africa",
-  "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-  "ts": 1798521102,
-  "s": "BBC News · 29 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Americas",
-  "t": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-  "ts": 1798519097,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
