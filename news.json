@@ -1,5 +1,71 @@
 [
  {
+  "c": "Americas",
+  "t": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+  "ts": 1798575037,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Argentina",
+  "la": -34.6,
+  "lo": -58.4
+ },
+ {
+  "c": "Americas",
+  "t": "‘Hands off Cuba’: Protests continue over US air strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+  "ts": 1798574496,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Africa",
+  "t": "MSF suspends South Sudan clinics after staff attacks",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+  "ts": 1798574483,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Europe",
+  "t": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798574013,
+  "s": "BBC News · 29 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "Americas",
+  "t": "UN Security Council members spar over US strike on Cuba, international law",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+  "ts": 1798571705,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel joining UNICEF board despite killing over 20,000 children",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+  "ts": 1798571608,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Middle East",
   "t": "US envoy likens Cuba to Houthis at emergency UN meeting",
   "d": "",
@@ -357,65 +423,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "World",
-  "t": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss",
-  "ts": 1798544086,
-  "s": "Al Jazeera · 29 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
-  "ts": 1798543383,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Africa",
-  "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-  "ts": 1798543355,
-  "s": "BBC News · 29 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "World",
-  "t": "Pope welcomes Chow Chow puppy Max to Vatican",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798543192,
-  "s": "BBC News · 29 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
-  "ts": 1798541964,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "The Cuba attack: A desperate attempt to distract",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
-  "ts": 1798541622,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Cuba",
-  "la": 23.1,
-  "lo": -82.4
  }
 ]
