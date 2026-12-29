@@ -1,6 +1,28 @@
 [
  {
   "c": "Americas",
+  "t": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798564197,
+  "s": "BBC News · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Why has Trump accused Cuba of funding Black Lives Matter?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+  "ts": 1798563891,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
   "t": "Why is Trump doubling down on the Monroe Doctrine now?",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
@@ -395,24 +417,5 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
- },
- {
-  "c": "Europe",
-  "t": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798531139,
-  "s": "BBC News · 29 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "World",
-  "t": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
-  "ts": 1798530777,
-  "s": "Al Jazeera · 29 Dec 2026"
  }
 ]
