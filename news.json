@@ -1,5 +1,46 @@
 [
  {
+  "c": "Americas",
+  "t": "Why is Trump doubling down on the Monroe Doctrine now?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+  "ts": 1798562837,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Russian attack on Ukraine kills three people",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+  "ts": 1798562699,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+  "ts": 1798562341,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "Rival leaders manoeuvre for power as Libya unity talks falter",
+  "d": "",
+  "u": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+  "ts": 1798560934,
+  "s": "Al Jazeera · 29 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "Finland boosts air defences after shooting down Russian missile",
   "d": "",
@@ -112,6 +153,17 @@
   "s": "Al Jazeera · 29 Dec 2026"
  },
  {
+  "c": "Americas",
+  "t": "US strike on Havana in maps and images",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798551292,
+  "s": "BBC News · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Europe",
   "t": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
   "d": "",
@@ -217,6 +269,17 @@
   "p": "United Kingdom",
   "la": 51.5,
   "lo": -0.1
+ },
+ {
+  "c": "Africa",
+  "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+  "ts": 1798543355,
+  "s": "BBC News · 29 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
  },
  {
   "c": "World",
@@ -350,66 +413,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
   "ts": 1798530777,
-  "s": "Al Jazeera · 29 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Children in Yemen’s Sanaa live in fear of going to school",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
-  "ts": 1798530170,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Middle East",
-  "t": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
-  "ts": 1798529960,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
-  "ts": 1798527912,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-  "ts": 1798526278,
-  "s": "Al Jazeera · 29 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-  "ts": 1798525885,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "World",
-  "t": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
-  "ts": 1798525522,
   "s": "Al Jazeera · 29 Dec 2026"
  }
 ]
