@@ -1,5 +1,46 @@
 [
  {
+  "c": "Europe",
+  "t": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798531139,
+  "s": "BBC News · 29 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "World",
+  "t": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+  "ts": 1798530777,
+  "s": "Al Jazeera · 29 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Children in Yemen’s Sanaa live in fear of going to school",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+  "ts": 1798530170,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+  "ts": 1798529960,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "Americas",
   "t": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
   "d": "",
@@ -382,49 +423,5 @@
   "p": "Southeast Asia",
   "la": 13.8,
   "lo": 100.5
- },
- {
-  "c": "Americas",
-  "t": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
-  "ts": 1798483256,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Damage and destruction at Cuban site after US strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
-  "ts": 1798482001,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-  "ts": 1798481748,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "Trump: Cuba was ‘a direct threat to our homeland’",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
-  "ts": 1798480375,
-  "s": "Al Jazeera · 28 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
