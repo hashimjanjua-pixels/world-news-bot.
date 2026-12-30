@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+  "ts": 1798622215,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Europe",
+  "t": "Russian attacks on Ukraine kill at least one, trap miners underground",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+  "ts": 1798621803,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "World",
   "t": "Mongolia names 11-year-old boy as its highest Buddhist leader",
   "d": "",
@@ -140,6 +162,22 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "Peru deploys helicopters to rescue people amid record El Nino rains",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
+  "ts": 1798615231,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Vikings lead traditional torchlight procession in Scotland",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
+  "ts": 1798615196,
+  "s": "Al Jazeera · 30 Dec 2026"
  },
  {
   "c": "Asia",
@@ -361,46 +399,5 @@
   "p": "Germany",
   "la": 52.5,
   "lo": 13.4
- },
- {
-  "c": "World",
-  "t": "Adoption rights campaigner Philomena Lee dies aged 93",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798591622,
-  "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
-  "ts": 1798591512,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Africa",
-  "t": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
-  "ts": 1798588868,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-  "ts": 1798588800,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
