@@ -1,5 +1,76 @@
 [
  {
+  "c": "Middle East",
+  "t": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
+  "ts": 1798633400,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+  "ts": 1798633133,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Americas",
+  "t": "Six dead during US East Coast storm as West Coast braces for own disruption",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798632119,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Giant hailstones pelt Argentina during severe storm",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
+  "ts": 1798631958,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Argentina",
+  "la": -34.6,
+  "lo": -58.4
+ },
+ {
+  "c": "Africa",
+  "t": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+  "ts": 1798631785,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "World",
+  "t": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
+  "ts": 1798631466,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Corsican crime figure shot dead in French Riviera",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798631423,
+  "s": "BBC News · 30 Dec 2026"
+ },
+ {
   "c": "World",
   "t": "Fan violence halts football game in Mogadishu",
   "d": "",
@@ -328,76 +399,5 @@
   "u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
   "ts": 1798610632,
   "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
-  "ts": 1798609599,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "World",
-  "t": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
-  "ts": 1798608691,
-  "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-  "ts": 1798608600,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798606921,
-  "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-  "ts": 1798606765,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "South Korea",
-  "la": 37.5,
-  "lo": 127
- },
- {
-  "c": "Africa",
-  "t": "At least 41 killed in truck crash in central Nigeria",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
-  "ts": 1798603512,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
- },
- {
-  "c": "Americas",
-  "t": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
-  "ts": 1798603308,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
