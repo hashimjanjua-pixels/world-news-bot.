@@ -1,5 +1,54 @@
 [
  {
+  "c": "Asia",
+  "t": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
+  "ts": 1798643284,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Europe",
+  "t": "Germany questions legality of US strikes on Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+  "ts": 1798642932,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Germany",
+  "la": 52.5,
+  "lo": 13.4
+ },
+ {
+  "c": "World",
+  "t": "Bishop says more than 30 Christians beheaded in Mozambique",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798642896,
+  "s": "BBC News · 30 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
+  "ts": 1798642800,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+  "ts": 1798640800,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "Tourist bypasses security and parachutes from Tower of Pisa",
   "d": "",
@@ -350,57 +399,5 @@
   "p": "South Korea",
   "la": 37.5,
   "lo": 127
- },
- {
-  "c": "Asia",
-  "t": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
-  "ts": 1798618995,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "South Korea",
-  "la": 37.5,
-  "lo": 127
- },
- {
-  "c": "World",
-  "t": "In 2026, everyone could block and no one could build",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
-  "ts": 1798618185,
-  "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Dune to show in China after premiere cancelled over Dalai Lama row",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
-  "ts": 1798618057,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Europe",
-  "t": "Turkiye says Russian-made S-400 missile systems leave the country",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-  "ts": 1798617996,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Middle East",
-  "t": "Israel considers 427 new settlement homes in occupied West Bank",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-  "ts": 1798617571,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
