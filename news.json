@@ -1,5 +1,65 @@
 [
  {
+  "c": "Africa",
+  "t": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+  "ts": 1798588868,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+  "ts": 1798588800,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "World",
+  "t": "Astronauts complete spacewalk to repair ISS cooling system",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+  "ts": 1798588714,
+  "s": "Al Jazeera · 29 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Manchester City draw at Everton to stumble in Premier League title race",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+  "ts": 1798588327,
+  "s": "Al Jazeera · 29 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+  "ts": 1798587892,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+  "ts": 1798587723,
+  "s": "Al Jazeera · 29 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Europe",
   "t": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
   "d": "",
@@ -360,65 +420,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Africa",
-  "t": "South Africa beat England by 191 runs in second Test to level the series",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
-  "ts": 1798555167,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "South Africa",
-  "la": -26.2,
-  "lo": 28
- },
- {
-  "c": "World",
-  "t": "One dead and five injured after California Sikh temple shooting",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798554461,
-  "s": "BBC News · 29 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
-  "ts": 1798554270,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Europe",
-  "t": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798552350,
-  "s": "BBC News · 29 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Asia",
-  "t": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-  "ts": 1798552157,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "World",
-  "t": "Aston Villa vs Liverpool: Premier League – Predictions, teams and form",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form?traffic_source=rss",
-  "ts": 1798552153,
-  "s": "Al Jazeera · 29 Dec 2026"
  }
 ]
