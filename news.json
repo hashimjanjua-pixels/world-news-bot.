@@ -1,5 +1,54 @@
 [
  {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+  "ts": 1798659155,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+  "ts": 1798658514,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Snap agrees to pay up to $500m over teen safety and usage limits",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+  "ts": 1798658513,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798658266,
+  "s": "BBC News · 30 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+  "ts": 1798657685,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Americas",
   "t": "Trump says the US made billions in Venezuela. Is Cuba next?",
   "d": "",
@@ -36,6 +85,17 @@
   "u": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
   "ts": 1798653001,
   "s": "BBC News · 30 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798652788,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
  },
  {
   "c": "Europe",
@@ -339,65 +399,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-  "ts": 1798633133,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Americas",
-  "t": "Six dead during US East Coast storm as West Coast braces for own disruption",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798632119,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Giant hailstones pelt Argentina during severe storm",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
-  "ts": 1798631958,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Argentina",
-  "la": -34.6,
-  "lo": -58.4
- },
- {
-  "c": "Africa",
-  "t": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-  "ts": 1798631785,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
- },
- {
-  "c": "World",
-  "t": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
-  "ts": 1798631466,
-  "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Corsican crime figure shot dead in French Riviera",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798631423,
-  "s": "BBC News · 30 Dec 2026"
  }
 ]
