@@ -1,5 +1,24 @@
 [
  {
+  "c": "Americas",
+  "t": "Amsterdam protesters condemn US military strikes on Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+  "ts": 1798625746,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Adoption rights campaigner Philomena Lee dies",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798624451,
+  "s": "BBC News · 30 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
   "d": "",
@@ -380,24 +399,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "World",
-  "t": "The end of the world? Why some experts are worried - and others aren't",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798592629,
-  "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Muslims in German town to lose prayer space after AfD resolution",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
-  "ts": 1798592216,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Germany",
-  "la": 52.5,
-  "lo": 13.4
  }
 ]
