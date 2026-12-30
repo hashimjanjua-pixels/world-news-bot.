@@ -1,6 +1,66 @@
 [
  {
   "c": "World",
+  "t": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
+  "ts": 1798621249,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "From Saddam to Khamenei, the US has learned little about regime change",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
+  "ts": 1798621200,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+  "d": "",
+  "u": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+  "ts": 1798620962,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "Two fighter jets collide on airport runway",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
+  "ts": 1798620190,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+  "ts": 1798619119,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "South Korea",
+  "la": 37.5,
+  "lo": 127
+ },
+ {
+  "c": "Asia",
+  "t": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
+  "ts": 1798618995,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "South Korea",
+  "la": 37.5,
+  "lo": 127
+ },
+ {
+  "c": "World",
   "t": "In 2026, everyone could block and no one could build",
   "d": "",
   "u": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
@@ -69,6 +129,17 @@
   "u": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
   "ts": 1798615745,
   "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+  "ts": 1798615448,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
  },
  {
   "c": "Asia",
@@ -331,76 +402,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "Astronauts complete spacewalk to repair ISS cooling system",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
-  "ts": 1798588714,
-  "s": "Al Jazeera · 29 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Manchester City draw at Everton to stumble in Premier League title race",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
-  "ts": 1798588327,
-  "s": "Al Jazeera · 29 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-  "ts": 1798587892,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-  "ts": 1798587723,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Europe",
-  "t": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-  "ts": 1798586689,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Palestinian-American father held in Israel’s Ofer prison without charge",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-  "ts": 1798585928,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-  "ts": 1798580697,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Cuba",
-  "la": 23.1,
-  "lo": -82.4
  }
 ]
