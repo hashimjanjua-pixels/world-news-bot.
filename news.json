@@ -1,5 +1,62 @@
 [
  {
+  "c": "World",
+  "t": "Google says cutting-edge AI code stolen in Christmas hack",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798593661,
+  "s": "BBC News · 30 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+  "ts": 1798593205,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "The end of the world? Why some experts are worried - and others aren't",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798592629,
+  "s": "BBC News · 30 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Muslims in German town to lose prayer space after AfD resolution",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+  "ts": 1798592216,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Germany",
+  "la": 52.5,
+  "lo": 13.4
+ },
+ {
+  "c": "World",
+  "t": "Adoption rights campaigner Philomena Lee dies aged 93",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798591622,
+  "s": "BBC News · 30 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+  "ts": 1798591512,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Africa",
   "t": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
   "d": "",
@@ -357,68 +414,5 @@
   "u": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
   "ts": 1798560934,
   "s": "Al Jazeera · 29 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Finland boosts air defences after shooting down Russian missile",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-  "ts": 1798559612,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "World",
-  "t": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-  "ts": 1798559570,
-  "s": "Al Jazeera · 29 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Gaza photographer: Wedding photos become reminders of life cut short",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-  "ts": 1798559454,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-  "ts": 1798558333,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Americas",
-  "t": "Protests erupt across US against attack on Cuba",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-  "ts": 1798556840,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-  "ts": 1798555311,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
