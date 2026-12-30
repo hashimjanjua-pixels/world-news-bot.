@@ -1,5 +1,65 @@
 [
  {
+  "c": "World",
+  "t": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798637256,
+  "s": "BBC News · 30 Dec 2026"
+ },
+ {
+  "c": "World",
+  "t": "Train crashes into SUV stuck on railway tracks in New York",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
+  "ts": 1798636387,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
+  "ts": 1798636222,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Brazil",
+  "la": -15.8,
+  "lo": -47.9
+ },
+ {
+  "c": "Europe",
+  "t": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
+  "ts": 1798635218,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Asia",
+  "t": "New Dune film to be released in China despite cancellation of premiere",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798635081,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Europe",
+  "t": "German police suspect Leverkusen explosion that killed eight was deliberate",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
+  "ts": 1798634976,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Germany",
+  "la": 52.5,
+  "lo": 13.4
+ },
+ {
   "c": "Middle East",
   "t": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
   "d": "",
@@ -341,63 +401,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
   "ts": 1798615231,
-  "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Vikings lead traditional torchlight procession in Scotland",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
-  "ts": 1798615196,
-  "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798614560,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "Asia",
-  "t": "New Zealand denied historic Test series win over Australia by rain",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
-  "ts": 1798613811,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "World",
-  "t": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
-  "ts": 1798612122,
-  "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
-  "ts": 1798610755,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "World",
-  "t": "Google says hackers stole code from Gemini AI models",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
-  "ts": 1798610632,
   "s": "Al Jazeera · 30 Dec 2026"
  }
 ]
