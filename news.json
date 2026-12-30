@@ -1,5 +1,16 @@
 [
  {
+  "c": "Africa",
+  "t": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+  "ts": 1798667312,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
   "c": "Europe",
   "t": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
   "d": "",
@@ -394,16 +405,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
   "ts": 1798639555,
   "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Which countries support US aggression towards Cuba, and why?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
-  "ts": 1798639376,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
