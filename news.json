@@ -1,5 +1,46 @@
 [
  {
+  "c": "Americas",
+  "t": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798650281,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Record crises, eroding rules: Is the world becoming more unstable?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
+  "ts": 1798650000,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+  "ts": 1798649875,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+  "ts": 1798649497,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Asia",
   "t": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
   "d": "",
@@ -361,46 +402,5 @@
   "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
   "ts": 1798627655,
   "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "Co-pilot who survived Nigeria plane crash dies in hospital",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798626518,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
- },
- {
-  "c": "Americas",
-  "t": "Amsterdam protesters condemn US military strikes on Cuba",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-  "ts": 1798625746,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Adoption rights campaigner Philomena Lee dies",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798624451,
-  "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-  "ts": 1798622215,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
