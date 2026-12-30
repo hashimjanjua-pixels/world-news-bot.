@@ -1,5 +1,46 @@
 [
  {
+  "c": "World",
+  "t": "Fan violence halts football game in Mogadishu",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+  "ts": 1798630415,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Resident investigated after eight killed in German building collapse",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798630230,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "Germany",
+  "la": 52.5,
+  "lo": 13.4
+ },
+ {
+  "c": "Europe",
+  "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798630151,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
+  "ts": 1798630105,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Asia",
   "t": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
   "d": "",
@@ -20,6 +61,14 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
+ },
+ {
+  "c": "World",
+  "t": "Google says cutting-edge AI code stolen in Christmas hack",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798627655,
+  "s": "BBC News · 30 Dec 2026"
  },
  {
   "c": "Africa",
@@ -350,57 +399,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Trump says Rubio holding daily talks with Cuba after US strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-  "ts": 1798599573,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-  "ts": 1798597836,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Americas",
-  "t": "Four dead after storms in US northeast as West Coast braces for severe weather",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798597716,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Africa",
-  "t": "Nigerian presidential candidate pledges to restore fuel subsidies",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
-  "ts": 1798597180,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Nigeria",
-  "la": 9.1,
-  "lo": 7.5
- },
- {
-  "c": "World",
-  "t": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798596427,
-  "s": "BBC News · 30 Dec 2026"
  }
 ]
