@@ -1,6 +1,83 @@
 [
  {
   "c": "Europe",
+  "t": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798664607,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Middle East",
+  "t": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+  "ts": 1798664570,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Asia",
+  "t": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+  "ts": 1798664410,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+  "ts": 1798664139,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Americas",
+  "t": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+  "ts": 1798663300,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Colombia",
+  "la": 4.7,
+  "lo": -74.1
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+  "ts": 1798663236,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Europe",
+  "t": "Greece to enforce social media ban for under-15s from January 1",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+  "ts": 1798662904,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Greece",
+  "la": 37.98,
+  "lo": 23.7
+ },
+ {
+  "c": "Europe",
   "t": "New Ukraine peace talks possible in January, Kremlin says",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
@@ -328,76 +405,5 @@
   "u": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
   "ts": 1798639150,
   "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Israel joining UNICEF board despite killing more than 20,000 children",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
-  "ts": 1798639006,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
-  "ts": 1798638710,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "World",
-  "t": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798637256,
-  "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Train crashes into SUV stuck on railway tracks in New York",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
-  "ts": 1798636387,
-  "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-  "ts": 1798636222,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Brazil",
-  "la": -15.8,
-  "lo": -47.9
- },
- {
-  "c": "Europe",
-  "t": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
-  "ts": 1798635218,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Asia",
-  "t": "New Dune film to be released in China despite cancellation of premiere",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798635081,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
  }
 ]
