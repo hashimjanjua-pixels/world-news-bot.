@@ -1,5 +1,38 @@
 [
  {
+  "c": "Asia",
+  "t": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+  "ts": 1798628005,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Bangladesh",
+  "la": 23.8,
+  "lo": 90.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Why Iran has warned South Korea over naval operations near Hormuz",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+  "ts": 1798627757,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Africa",
+  "t": "Co-pilot who survived Nigeria plane crash dies in hospital",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798626518,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
   "c": "Americas",
   "t": "Amsterdam protesters condemn US military strikes on Cuba",
   "d": "",
@@ -369,35 +402,5 @@
   "u": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
   "ts": 1798596427,
   "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Cuba backlash puts distance between US and European allies",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798594391,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Google says cutting-edge AI code stolen in Christmas hack",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798593661,
-  "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-  "ts": 1798593205,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
