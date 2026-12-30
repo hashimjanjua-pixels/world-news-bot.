@@ -1,5 +1,76 @@
 [
  {
+  "c": "World",
+  "t": "In 2026, everyone could block and no one could build",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
+  "ts": 1798618185,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Dune to show in China after premiere cancelled over Dalai Lama row",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+  "ts": 1798618057,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Europe",
+  "t": "Turkiye says Russian-made S-400 missile systems leave the country",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+  "ts": 1798617996,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel considers 427 new settlement homes in occupied West Bank",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+  "ts": 1798617571,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "US mother arrested for leaving baby alone in car while shopping",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
+  "ts": 1798616423,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Trump says US talking to Cuba 'on daily basis' after strikes",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798616068,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "As a crypto millionaire eyes its coast, Nevis debates its future",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
+  "ts": 1798615745,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
   "c": "Asia",
   "t": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
   "d": "",
@@ -331,79 +402,5 @@
   "p": "Cuba",
   "la": 23.1,
   "lo": -82.4
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah supporters block Beirut roads over push to disarm group",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-  "ts": 1798580398,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Americas",
-  "t": "Cubans tell of anxiety and fears over what could follow US strikes",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798580072,
-  "s": "BBC News · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Driver rescued alive after four days buried under snow in Kashmir",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
-  "ts": 1798579075,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Europe",
-  "t": "Over 5,700 people died trying to reach Spain this year, aid group says",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
-  "ts": 1798578391,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Spain",
-  "la": 40.4,
-  "lo": -3.7
- },
- {
-  "c": "World",
-  "t": "Why a white man is fighting to keep a Caribbean island Black",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
-  "ts": 1798577122,
-  "s": "Al Jazeera · 29 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Why has Trump attacked Cuba now?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-  "ts": 1798576966,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-  "ts": 1798575037,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Argentina",
-  "la": -34.6,
-  "lo": -58.4
  }
 ]
