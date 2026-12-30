@@ -1,5 +1,35 @@
 [
  {
+  "c": "World",
+  "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798644739,
+  "s": "BBC News · 30 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+  "ts": 1798644695,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Africa",
+  "t": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+  "ts": 1798644356,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
   "c": "Asia",
   "t": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
   "d": "",
@@ -369,35 +399,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-  "d": "",
-  "u": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-  "ts": 1798620962,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Two fighter jets collide on airport runway",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
-  "ts": 1798620190,
-  "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-  "ts": 1798619119,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "South Korea",
-  "la": 37.5,
-  "lo": 127
  }
 ]
