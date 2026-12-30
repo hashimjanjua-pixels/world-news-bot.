@@ -1,5 +1,35 @@
 [
  {
+  "c": "Americas",
+  "t": "Trump says the US made billions in Venezuela. Is Cuba next?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+  "ts": 1798656961,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Ukrainians hope for respite ahead of new year ceasefire",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798655627,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "World",
+  "t": "California reels from another winter storm as New Year's parade faces uncertainty",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798654162,
+  "s": "BBC News · 30 Dec 2026"
+ },
+ {
   "c": "World",
   "t": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
   "d": "",
@@ -369,35 +399,5 @@
   "u": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
   "ts": 1798631423,
   "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Fan violence halts football game in Mogadishu",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
-  "ts": 1798630415,
-  "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Resident investigated after eight killed in German building collapse",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798630230,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "Germany",
-  "la": 52.5,
-  "lo": 13.4
- },
- {
-  "c": "Europe",
-  "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798630151,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
  }
 ]
