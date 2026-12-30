@@ -1,5 +1,54 @@
 [
  {
+  "c": "Asia",
+  "t": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798614560,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
+  "c": "Asia",
+  "t": "New Zealand denied historic Test series win over Australia by rain",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
+  "ts": 1798613811,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
+  "c": "World",
+  "t": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+  "ts": 1798612122,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
+  "ts": 1798610755,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "World",
+  "t": "Google says hackers stole code from Gemini AI models",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+  "ts": 1798610632,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
   "c": "Africa",
   "t": "Sudan’s year of war in numbers: Drones, displacement and hunger",
   "d": "",
@@ -28,6 +77,14 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798606921,
+  "s": "BBC News · 30 Dec 2026"
  },
  {
   "c": "Asia",
@@ -105,6 +162,14 @@
   "p": "Nigeria",
   "la": 9.1,
   "lo": 7.5
+ },
+ {
+  "c": "World",
+  "t": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798596427,
+  "s": "BBC News · 30 Dec 2026"
  },
  {
   "c": "Americas",
@@ -340,82 +405,5 @@
   "p": "Argentina",
   "la": -34.6,
   "lo": -58.4
- },
- {
-  "c": "Americas",
-  "t": "‘Hands off Cuba’: Protests continue over US air strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
-  "ts": 1798574496,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Africa",
-  "t": "MSF suspends South Sudan clinics after staff attacks",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-  "ts": 1798574483,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Europe",
-  "t": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798574013,
-  "s": "BBC News · 29 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
- },
- {
-  "c": "Americas",
-  "t": "UN Security Council members spar over US strike on Cuba, international law",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-  "ts": 1798571705,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Israel joining UNICEF board despite killing over 20,000 children",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
-  "ts": 1798571608,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "US envoy likens Cuba to Houthis at emergency UN meeting",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
-  "ts": 1798570372,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Asia",
-  "t": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
-  "ts": 1798570271,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
  }
 ]
