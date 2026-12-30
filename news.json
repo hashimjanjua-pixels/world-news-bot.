@@ -1,5 +1,35 @@
 [
  {
+  "c": "Africa",
+  "t": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+  "ts": 1798609599,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "World",
+  "t": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
+  "ts": 1798608691,
+  "s": "Al Jazeera · 30 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+  "ts": 1798608600,
+  "s": "Al Jazeera · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Asia",
   "t": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
   "d": "",
@@ -53,6 +83,17 @@
   "p": "Yemen",
   "la": 15.4,
   "lo": 44.2
+ },
+ {
+  "c": "Americas",
+  "t": "Four dead after storms in US northeast as West Coast braces for severe weather",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798597716,
+  "s": "BBC News · 30 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "Africa",
@@ -376,46 +417,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "Americas",
-  "t": "US expands Tesla door handle probe to almost all vehicles in the country",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
-  "ts": 1798570107,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Africa",
-  "t": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
-  "ts": 1798569810,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Americas",
-  "t": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-  "ts": 1798567282,
-  "s": "Al Jazeera · 29 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798566840,
-  "s": "BBC News · 29 Dec 2026"
  }
 ]
