@@ -1,5 +1,35 @@
 [
  {
+  "c": "Africa",
+  "t": "Why does Gadarif matter in Sudan’s war?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+  "ts": 1798675583,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "World",
+  "t": "Hong Kong lights up skies with its largest-ever drone show",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+  "ts": 1798675245,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+  "ts": 1798675200,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Middle East",
   "t": "Israeli president condemns racism after attacks on Palestinian citizens",
   "d": "",
@@ -378,35 +408,5 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
- },
- {
-  "c": "Asia",
-  "t": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
-  "ts": 1798643284,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Europe",
-  "t": "Germany questions legality of US strikes on Cuba",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-  "ts": 1798642932,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Germany",
-  "la": 52.5,
-  "lo": 13.4
- },
- {
-  "c": "World",
-  "t": "Bishop says more than 30 Christians beheaded in Mozambique",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798642896,
-  "s": "BBC News · 30 Dec 2026"
  }
 ]
