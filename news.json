@@ -1,5 +1,57 @@
 [
  {
+  "c": "Asia",
+  "t": "Trump signs law targeting Chinese vehicle technology over US security fears",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+  "ts": 1798741235,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Americas",
+  "t": "Cuba deploys military vehicle in Havana after US strike",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+  "ts": 1798740995,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+  "ts": 1798740832,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "Asia",
+  "t": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+  "ts": 1798740089,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Australia",
+  "la": -33.9,
+  "lo": 151.2
+ },
+ {
+  "c": "World",
+  "t": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+  "ts": 1798736953,
+  "s": "BBC News · 31 Dec 2026"
+ },
+ {
   "c": "Europe",
   "t": "2026 in review: Wars, elections and the year’s biggest stories",
   "d": "",
@@ -359,57 +411,5 @@
   "u": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
   "ts": 1798710637,
   "s": "Al Jazeera · 31 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Guatemala receives final US deportees as 73,000 return in 2026",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
-  "ts": 1798708457,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Dozens feared dead after avalanche buries Kashmir village",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798707965,
-  "s": "BBC News · 31 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-  "ts": 1798707839,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Middle East",
-  "t": "Oil prices spike after reports Trump considering new strikes on Iran",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-  "ts": 1798706361,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah protesters block roads near Lebanon’s central bank",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-  "ts": 1798706214,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
