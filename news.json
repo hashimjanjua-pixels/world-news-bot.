@@ -1,6 +1,50 @@
 [
  {
   "c": "Asia",
+  "t": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+  "ts": 1798684392,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Indonesia",
+  "la": -6.2,
+  "lo": 106.8
+ },
+ {
+  "c": "Americas",
+  "t": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+  "ts": 1798684022,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Brazil",
+  "la": -15.8,
+  "lo": -47.9
+ },
+ {
+  "c": "Americas",
+  "t": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+  "ts": 1798683967,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Mexico",
+  "la": 19.4,
+  "lo": -99.1
+ },
+ {
+  "c": "Europe",
+  "t": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+  "ts": 1798683941,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Asia",
   "t": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
@@ -367,43 +411,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "World",
-  "t": "Record crises, eroding rules: Is the world becoming more unstable?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
-  "ts": 1798650000,
-  "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-  "ts": 1798649875,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
-  "ts": 1798649497,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798648051,
-  "s": "BBC News · 30 Dec 2026"
  }
 ]
