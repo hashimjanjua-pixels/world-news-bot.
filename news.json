@@ -1,5 +1,43 @@
 [
  {
+  "c": "World",
+  "t": "Bishop says more than 30 Christians beheaded in Mozambique",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798679769,
+  "s": "BBC News · 31 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+  "ts": 1798677945,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Africa",
+  "t": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+  "ts": 1798677646,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "World",
+  "t": "California hit with record breaking storm, impacting millions",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+  "ts": 1798677002,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
   "c": "Africa",
   "t": "Why does Gadarif matter in Sudan’s war?",
   "d": "",
@@ -367,46 +405,5 @@
   "p": "Cuba",
   "la": 23.1,
   "lo": -82.4
- },
- {
-  "c": "Middle East",
-  "t": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-  "ts": 1798646192,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798644739,
-  "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-  "ts": 1798644695,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Africa",
-  "t": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-  "ts": 1798644356,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
