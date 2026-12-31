@@ -1,5 +1,54 @@
 [
  {
+  "c": "Europe",
+  "t": "Turkiye expects return to F-35 programme after removal of S-400s",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+  "ts": 1798716544,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "World",
+  "t": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+  "ts": 1798716493,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+  "ts": 1798715901,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Cuba",
+  "la": 23.1,
+  "lo": -82.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798715315,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "Turkey",
+  "la": 39.9,
+  "lo": 32.9
+ },
+ {
+  "c": "World",
+  "t": "What happened to the year of peacemaking?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
+  "ts": 1798714905,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
   "c": "World",
   "t": "Photos: New Year 2027 celebrations around the world",
   "d": "",
@@ -347,57 +396,5 @@
   "p": "China",
   "la": 39.9,
   "lo": 116.4
- },
- {
-  "c": "Americas",
-  "t": "Brazilian footballer Diogenes dies in speedboat accident",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
-  "ts": 1798694252,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Brazil",
-  "la": -15.8,
-  "lo": -47.9
- },
- {
-  "c": "Americas",
-  "t": "Inside the US exit from UNESCO and the $757m left unpaid",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
-  "ts": 1798693654,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Antonio Guterres bids farewell as the UN Secretary-General",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
-  "ts": 1798692862,
-  "s": "Al Jazeera · 31 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
-  "ts": 1798691315,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Africa",
-  "t": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798689825,
-  "s": "BBC News · 31 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
