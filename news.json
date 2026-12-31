@@ -1,6 +1,17 @@
 [
  {
   "c": "Americas",
+  "t": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+  "ts": 1798756068,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
   "t": "Trump says US working to get stranded Americans out of Cuba",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
@@ -409,16 +420,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
-  "ts": 1798720142,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
