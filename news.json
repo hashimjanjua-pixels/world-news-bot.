@@ -1,6 +1,63 @@
 [
  {
   "c": "Americas",
+  "t": "Who can hold the US accountable for the Havana strike?",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+  "ts": 1798701863,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+  "ts": 1798701451,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+  "ts": 1798701250,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "World",
+  "t": "Man United end year on a high as confidence returns with back-to-back wins",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
+  "ts": 1798701020,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Shamans in Peru urge peace, warn of natural disasters in 2027",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
+  "ts": 1798700868,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
+  "ts": 1798700182,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Americas",
   "t": "Brazil’s president dismisses US claims about Cuba’s drone programme",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
@@ -351,71 +408,5 @@
   "p": "Colombia",
   "la": 4.7,
   "lo": -74.1
- },
- {
-  "c": "Middle East",
-  "t": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-  "ts": 1798663236,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Europe",
-  "t": "Greece to enforce social media ban for under-15s from January 1",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-  "ts": 1798662904,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Greece",
-  "la": 37.98,
-  "lo": 23.7
- },
- {
-  "c": "Europe",
-  "t": "New Ukraine peace talks possible in January, Kremlin says",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-  "ts": 1798662375,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "In Lebanon’s capital, one crisis bleeds into the next",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
-  "ts": 1798660769,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-  "ts": 1798659155,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-  "ts": 1798658514,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
