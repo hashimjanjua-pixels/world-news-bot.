@@ -1,6 +1,55 @@
 [
  {
   "c": "Americas",
+  "t": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798706133,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "Dozens killed after tour bus plunges down slope in Turkiye",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+  "ts": 1798705817,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+  "ts": 1798704417,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "World",
+  "t": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+  "ts": 1798703736,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+  "ts": 1798703208,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Americas",
   "t": "Who can hold the US accountable for the Havana strike?",
   "d": "",
   "u": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
@@ -55,6 +104,28 @@
   "u": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
   "ts": 1798700182,
   "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Trump signs order banning money transfers to Somalia from or through US",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+  "ts": 1798699983,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
+  "ts": 1798699710,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
  },
  {
   "c": "Americas",
@@ -331,82 +402,5 @@
   "u": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
   "ts": 1798670817,
   "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "How are Cubans reacting to the US attack on Havana?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-  "ts": 1798670522,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Africa",
-  "t": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-  "ts": 1798667312,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Europe",
-  "t": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798664607,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-  "ts": 1798664570,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Asia",
-  "t": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-  "ts": 1798664410,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Middle East",
-  "t": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
-  "ts": 1798664139,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-  "ts": 1798663300,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Colombia",
-  "la": 4.7,
-  "lo": -74.1
  }
 ]
