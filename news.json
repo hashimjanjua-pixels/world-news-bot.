@@ -1,5 +1,38 @@
 [
  {
+  "c": "Asia",
+  "t": "Trump signs legislation to ban Chinese cars from US market",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798694766,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
+  "c": "Americas",
+  "t": "Brazilian footballer Diogenes dies in speedboat accident",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
+  "ts": 1798694252,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Brazil",
+  "la": -15.8,
+  "lo": -47.9
+ },
+ {
+  "c": "Americas",
+  "t": "Inside the US exit from UNESCO and the $757m left unpaid",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
+  "ts": 1798693654,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "Antonio Guterres bids farewell as the UN Secretary-General",
   "d": "",
@@ -381,36 +414,6 @@
   "u": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
   "ts": 1798656961,
   "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Ukrainians hope for respite ahead of new year ceasefire",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798655627,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "World",
-  "t": "California reels from another winter storm as New Year's parade faces uncertainty",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798654162,
-  "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798653726,
-  "s": "BBC News · 30 Dec 2026",
   "p": "United States",
   "la": 38.9,
   "lo": -77
