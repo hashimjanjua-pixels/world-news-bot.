@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "Israeli president condemns racist attacks against Arab minority",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+  "ts": 1798686358,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+  "ts": 1798686213,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Asia",
   "t": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
   "d": "",
@@ -392,24 +414,5 @@
   "p": "Cuba",
   "la": 23.1,
   "lo": -82.4
- },
- {
-  "c": "World",
-  "t": "Aston Villa vs Liverpool LIVE: Premier League",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
-  "ts": 1798650900,
-  "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798650281,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
