@@ -1,5 +1,73 @@
 [
  {
+  "c": "World",
+  "t": "Photos: New Year 2027 celebrations around the world",
+  "d": "",
+  "u": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+  "ts": 1798713487,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+  "ts": 1798713421,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Europe",
+  "t": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+  "ts": 1798711904,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Middle East",
+  "t": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+  "ts": 1798710984,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "What’s next for the global economy in 2027?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+  "ts": 1798710971,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+  "ts": 1798710701,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+  "ts": 1798710637,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
   "c": "Americas",
   "t": "Guatemala receives final US deportees as 73,000 return in 2026",
   "d": "",
@@ -331,79 +399,5 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
- },
- {
-  "c": "Middle East",
-  "t": "Israeli president condemns racist attacks against Arab minority",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-  "ts": 1798686358,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
-  "ts": 1798686213,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Asia",
-  "t": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-  "ts": 1798684392,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Indonesia",
-  "la": -6.2,
-  "lo": 106.8
- },
- {
-  "c": "Americas",
-  "t": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-  "ts": 1798684022,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Brazil",
-  "la": -15.8,
-  "lo": -47.9
- },
- {
-  "c": "Americas",
-  "t": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
-  "ts": 1798683967,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Mexico",
-  "la": 19.4,
-  "lo": -99.1
- },
- {
-  "c": "Europe",
-  "t": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
-  "ts": 1798683941,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "World",
-  "t": "California's Rose Parade postponed for first time ever over relentless storm",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798683596,
-  "s": "BBC News · 31 Dec 2026"
  }
 ]
