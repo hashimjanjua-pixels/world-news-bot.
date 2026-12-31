@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "Iran says scientists assassinated: How Israel carried out killings in Iran",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+  "ts": 1798719175,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Africa",
+  "t": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
+  "ts": 1798716693,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Egypt",
+  "la": 30,
+  "lo": 31.2
+ },
+ {
   "c": "Europe",
   "t": "Turkiye expects return to F-35 programme after removal of S-400s",
   "d": "",
@@ -47,6 +69,17 @@
   "u": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
   "ts": 1798714905,
   "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798714357,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
  },
  {
   "c": "World",
@@ -366,35 +399,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
-  "ts": 1798696894,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "World",
-  "t": "AI in 2027: What experts and investment banks predict",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
-  "ts": 1798696370,
-  "s": "Al Jazeera · 31 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Trump signs legislation to ban Chinese cars from US market",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798694766,
-  "s": "BBC News · 31 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
  }
 ]
