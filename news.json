@@ -1,5 +1,35 @@
 [
  {
+  "c": "Americas",
+  "t": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+  "ts": 1798698258,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
+  "t": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+  "ts": 1798696894,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "World",
+  "t": "AI in 2027: What experts and investment banks predict",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+  "ts": 1798696370,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
   "c": "Asia",
   "t": "Trump signs legislation to ban Chinese cars from US market",
   "d": "",
@@ -127,6 +157,14 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
+ },
+ {
+  "c": "World",
+  "t": "California's Rose Parade postponed for first time ever over relentless storm",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798683596,
+  "s": "BBC News · 31 Dec 2026"
  },
  {
   "c": "Asia",
@@ -375,44 +413,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
   "ts": 1798658514,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Snap agrees to pay up to $500m over teen safety and usage limits",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-  "ts": 1798658513,
-  "s": "Al Jazeera · 30 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798658266,
-  "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
-  "ts": 1798657685,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "Trump says the US made billions in Venezuela. Is Cuba next?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
-  "ts": 1798656961,
   "s": "Al Jazeera · 30 Dec 2026",
   "p": "United States",
   "la": 38.9,
