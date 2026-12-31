@@ -1,6 +1,39 @@
 [
  {
   "c": "Americas",
+  "t": "'The toughest year for Cubans' - BBC reports from Havana",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798751342,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "Cuba",
+  "la": 23.1,
+  "lo": -82.4
+ },
+ {
+  "c": "Americas",
+  "t": "Lula excludes former environment minister from new cabinet",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+  "ts": 1798750560,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Brazil",
+  "la": -15.8,
+  "lo": -47.9
+ },
+ {
+  "c": "Asia",
+  "t": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+  "ts": 1798749976,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Pakistan",
+  "la": 33.7,
+  "lo": 73
+ },
+ {
+  "c": "Americas",
   "t": "Colombian president warns of ‘intensified offensive’ after new drone attack",
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
@@ -387,35 +420,5 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
- },
- {
-  "c": "World",
-  "t": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
-  "ts": 1798716493,
-  "s": "Al Jazeera · 31 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798716336,
-  "s": "BBC News · 31 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
-  "ts": 1798715901,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Cuba",
-  "la": 23.1,
-  "lo": -82.4
  }
 ]
