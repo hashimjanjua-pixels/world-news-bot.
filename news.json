@@ -1,6 +1,28 @@
 [
  {
   "c": "Americas",
+  "t": "Trump says US working to get stranded Americans out of Cuba",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798753587,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Africa",
+  "t": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+  "ts": 1798751876,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Americas",
   "t": "'The toughest year for Cubans' - BBC reports from Havana",
   "d": "",
   "u": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
@@ -53,6 +75,17 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
+ },
+ {
+  "c": "Europe",
+  "t": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798748131,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
  },
  {
   "c": "Asia",
@@ -387,38 +420,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Iran says scientists assassinated: How Israel carried out killings in Iran",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
-  "ts": 1798719175,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Africa",
-  "t": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
-  "ts": 1798716693,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Egypt",
-  "la": 30,
-  "lo": 31.2
- },
- {
-  "c": "Europe",
-  "t": "Turkiye expects return to F-35 programme after removal of S-400s",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-  "ts": 1798716544,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
  }
 ]
