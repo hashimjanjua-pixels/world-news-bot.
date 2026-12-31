@@ -1,5 +1,35 @@
 [
  {
+  "c": "World",
+  "t": "Antonio Guterres bids farewell as the UN Secretary-General",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
+  "ts": 1798692862,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
+  "ts": 1798691315,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Africa",
+  "t": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798689825,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
   "c": "Middle East",
   "t": "Israeli president condemns racist attacks against Arab minority",
   "d": "",
@@ -375,44 +405,14 @@
   "s": "BBC News · 30 Dec 2026"
  },
  {
-  "c": "World",
-  "t": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798653001,
-  "s": "BBC News · 30 Dec 2026"
- },
- {
-  "c": "Europe",
-  "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798652788,
-  "s": "BBC News · 30 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
-  "ts": 1798652531,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Spain",
-  "la": 40.4,
-  "lo": -3.7
- },
- {
   "c": "Americas",
-  "t": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+  "t": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
   "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-  "ts": 1798652151,
+  "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798653726,
   "s": "BBC News · 30 Dec 2026",
-  "p": "Cuba",
-  "la": 23.1,
-  "lo": -82.4
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  }
 ]
