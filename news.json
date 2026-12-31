@@ -1,5 +1,27 @@
 [
  {
+  "c": "Americas",
+  "t": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+  "ts": 1798749256,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Colombia",
+  "la": 4.7,
+  "lo": -74.1
+ },
+ {
+  "c": "Asia",
+  "t": "Gurez avalanche in Kashmir region reported days after it struck",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+  "ts": 1798748933,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
   "c": "Asia",
   "t": "Cities across the world are welcoming 2027",
   "d": "",
@@ -395,24 +417,5 @@
   "p": "Cuba",
   "la": 23.1,
   "lo": -82.4
- },
- {
-  "c": "Middle East",
-  "t": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798715315,
-  "s": "BBC News · 31 Dec 2026",
-  "p": "Turkey",
-  "la": 39.9,
-  "lo": 32.9
- },
- {
-  "c": "World",
-  "t": "What happened to the year of peacemaking?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
-  "ts": 1798714905,
-  "s": "Al Jazeera · 31 Dec 2026"
  }
 ]
