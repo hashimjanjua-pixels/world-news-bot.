@@ -1,5 +1,68 @@
 [
  {
+  "c": "World",
+  "t": "Dozens killed after avalanche buries village in Kashmir",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+  "ts": 1798723718,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "Protests rock Indian city over ‘AI-generated exam paper’",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
+  "ts": 1798723709,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Americas",
+  "t": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+  "ts": 1798723146,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+  "ts": 1798721981,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Yemen",
+  "la": 15.4,
+  "lo": 44.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+  "ts": 1798720397,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+  "ts": 1798720142,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "Middle East",
   "t": "Iran says scientists assassinated: How Israel carried out killings in Iran",
   "d": "",
@@ -273,6 +336,17 @@
   "lo": -77
  },
  {
+  "c": "Asia",
+  "t": "Trump signs legislation to ban Chinese cars from US market",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798701623,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "China",
+  "la": 39.9,
+  "lo": 116.4
+ },
+ {
   "c": "World",
   "t": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
   "d": "",
@@ -324,77 +398,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
   "ts": 1798699983,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Europe",
-  "t": "New year ceasefire between Russia and Ukraine appears to be holding",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798699782,
-  "s": "BBC News · 31 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "World",
-  "t": "Former Liberia vice-president ordered back to prison over drug charges",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798699732,
-  "s": "BBC News · 31 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
-  "ts": 1798699710,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Middle East",
-  "t": "Why is Palestine uniting football’s fiercest rivals?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
-  "ts": 1798699491,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "I study war for a living. Here’s why I’m hopeful about 2027",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
-  "ts": 1798698908,
-  "s": "Al Jazeera · 31 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Cuba is no Venezuela",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
-  "ts": 1798698513,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Venezuela",
-  "la": 10.5,
-  "lo": -66.9
- },
- {
-  "c": "Americas",
-  "t": "Brazil’s president dismisses US claims about Cuba’s drone programme",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
-  "ts": 1798698258,
   "s": "Al Jazeera · 31 Dec 2026",
   "p": "United States",
   "la": 38.9,
