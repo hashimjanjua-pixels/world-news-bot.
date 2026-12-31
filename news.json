@@ -1,5 +1,46 @@
 [
  {
+  "c": "World",
+  "t": "Dozens feared dead after avalanche buries Kashmir village",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798707965,
+  "s": "BBC News · 31 Dec 2026"
+ },
+ {
+  "c": "Asia",
+  "t": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+  "ts": 1798707839,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Oil prices spike after reports Trump considering new strikes on Iran",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+  "ts": 1798706361,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Hezbollah protesters block roads near Lebanon’s central bank",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+  "ts": 1798706214,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
   "c": "Americas",
   "t": "Exhausted Cubans want lives to improve but question whether US strikes will help",
   "d": "",
@@ -17,6 +58,17 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
   "ts": 1798705817,
   "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Africa",
+  "t": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+  "ts": 1798705639,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
  },
  {
   "c": "Africa",
@@ -117,6 +169,25 @@
   "lo": -77
  },
  {
+  "c": "Europe",
+  "t": "New year ceasefire between Russia and Ukraine appears to be holding",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798699782,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "World",
+  "t": "Former Liberia vice-president ordered back to prison over drug charges",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798699732,
+  "s": "BBC News · 31 Dec 2026"
+ },
+ {
   "c": "Middle East",
   "t": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
   "d": "",
@@ -126,6 +197,36 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Why is Palestine uniting football’s fiercest rivals?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
+  "ts": 1798699491,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "I study war for a living. Here’s why I’m hopeful about 2027",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
+  "ts": 1798698908,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Americas",
+  "t": "Cuba is no Venezuela",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+  "ts": 1798698513,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Venezuela",
+  "la": 10.5,
+  "lo": -66.9
  },
  {
   "c": "Americas",
@@ -304,103 +405,5 @@
   "p": "Australia",
   "la": -33.9,
   "lo": 151.2
- },
- {
-  "c": "Americas",
-  "t": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
-  "ts": 1798680351,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Cuba",
-  "la": 23.1,
-  "lo": -82.4
- },
- {
-  "c": "World",
-  "t": "Bishop says more than 30 Christians beheaded in Mozambique",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798679769,
-  "s": "BBC News · 31 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-  "ts": 1798677945,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Africa",
-  "t": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-  "ts": 1798677646,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "World",
-  "t": "California hit with record breaking storm, impacting millions",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
-  "ts": 1798677002,
-  "s": "Al Jazeera · 31 Dec 2026"
- },
- {
-  "c": "Africa",
-  "t": "Why does Gadarif matter in Sudan’s war?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-  "ts": 1798675583,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "World",
-  "t": "Hong Kong lights up skies with its largest-ever drone show",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-  "ts": 1798675245,
-  "s": "Al Jazeera · 31 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-  "ts": 1798675200,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Israeli president condemns racism after attacks on Palestinian citizens",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-  "ts": 1798673359,
-  "s": "Al Jazeera · 30 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
-  "ts": 1798670817,
-  "s": "Al Jazeera · 30 Dec 2026"
  }
 ]
