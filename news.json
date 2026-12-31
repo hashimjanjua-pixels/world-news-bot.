@@ -1,5 +1,38 @@
 [
  {
+  "c": "Africa",
+  "t": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+  "ts": 1798733535,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Europe",
+  "t": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+  "ts": 1798733131,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Europe",
+  "t": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+  "ts": 1798733004,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "Middle East",
   "t": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
   "d": "",
@@ -378,35 +411,5 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
- },
- {
-  "c": "World",
-  "t": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-  "ts": 1798703736,
-  "s": "Al Jazeera · 31 Dec 2026"
- },
- {
-  "c": "Asia",
-  "t": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
-  "ts": 1798703208,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
- },
- {
-  "c": "Americas",
-  "t": "Who can hold the US accountable for the Havana strike?",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
-  "ts": 1798701863,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
