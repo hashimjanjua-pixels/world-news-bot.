@@ -1,6 +1,36 @@
 [
  {
   "c": "World",
+  "t": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
+  "ts": 1798725328,
+  "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+  "ts": 1798724933,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "Iraq",
+  "la": 33.3,
+  "lo": 44.4
+ },
+ {
+  "c": "Americas",
+  "t": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
+  "ts": 1798724540,
+  "s": "Al Jazeera · 31 Dec 2026",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
   "t": "Dozens killed after avalanche buries village in Kashmir",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
@@ -102,6 +132,17 @@
   "u": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
   "ts": 1798716493,
   "s": "Al Jazeera · 31 Dec 2026"
+ },
+ {
+  "c": "Europe",
+  "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798716336,
+  "s": "BBC News · 31 Dec 2026",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
  },
  {
   "c": "Americas",
@@ -364,43 +405,5 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
- },
- {
-  "c": "World",
-  "t": "Man United end year on a high as confidence returns with back-to-back wins",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
-  "ts": 1798701020,
-  "s": "Al Jazeera · 31 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Shamans in Peru urge peace, warn of natural disasters in 2027",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
-  "ts": 1798700868,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
-  "ts": 1798700182,
-  "s": "Al Jazeera · 31 Dec 2026"
- },
- {
-  "c": "Americas",
-  "t": "Trump signs order banning money transfers to Somalia from or through US",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
-  "ts": 1798699983,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
