@@ -1,5 +1,79 @@
 [
  {
+  "c": "Africa",
+  "t": "Nigeria recalls UN ambassador over Cuba remarks",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+  "ts": 1798767258,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "World",
+  "t": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798765735,
+  "s": "BBC News · 01 Jan 2027"
+ },
+ {
+  "c": "Europe",
+  "t": "European leaders address war, economic challenges in New Year messages",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+  "ts": 1798765539,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Americas",
+  "t": "Betting on the Cuba strike: What we know",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+  "ts": 1798765086,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Cuba",
+  "la": 23.1,
+  "lo": -82.4
+ },
+ {
+  "c": "Africa",
+  "t": "Kenya aid cuts deepen refugee hunger",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+  "ts": 1798763557,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Kenya",
+  "la": -1.3,
+  "lo": 36.8
+ },
+ {
+  "c": "Americas",
+  "t": "US raises tariffs on Canadian autos from 25 to 35 percent",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+  "ts": 1798762635,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+  "ts": 1798762577,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "World",
   "t": "Danes brave icy North Sea for New Year’s Eve swim",
   "d": "",
@@ -346,79 +420,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Europe",
-  "t": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-  "ts": 1798733004,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-  "ts": 1798732148,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Palestinian-American detained by Israel on hunger strike, says family",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-  "ts": 1798731870,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "US unemployment claims rise slightly as states recover from system breaches",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-  "ts": 1798731417,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-  "ts": 1798725328,
-  "s": "Al Jazeera · 31 Dec 2026"
- },
- {
-  "c": "Middle East",
-  "t": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-  "ts": 1798724933,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
- },
- {
-  "c": "Americas",
-  "t": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-  "ts": 1798724540,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
