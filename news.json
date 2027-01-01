@@ -1,5 +1,65 @@
 [
  {
+  "c": "Asia",
+  "t": "Kashmiri man mourns 28 family members killed in avalanche",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+  "ts": 1798818133,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Americas",
+  "t": "Cuba’s Castro makes first address since US attack",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+  "ts": 1798817423,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798816906,
+  "s": "BBC News · 01 Jan 2027"
+ },
+ {
+  "c": "Middle East",
+  "t": "Tens of thousands rally in Istanbul in support of Palestine",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+  "ts": 1798816464,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "World",
+  "t": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+  "ts": 1798815445,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
+  "c": "Middle East",
+  "t": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
+  "ts": 1798815096,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Middle East",
   "t": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
   "d": "",
@@ -348,71 +408,5 @@
   "p": "Nigeria",
   "la": 9.1,
   "lo": 7.5
- },
- {
-  "c": "Americas",
-  "t": "Latin America’s failure to stand together on Cuba emboldens Trump",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
-  "ts": 1798787198,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
-  "ts": 1798787056,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
- },
- {
-  "c": "Middle East",
-  "t": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
-  "ts": 1798786102,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "Middle East",
-  "t": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798784023,
-  "s": "BBC News · 01 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Europe",
-  "t": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-  "ts": 1798783328,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Spain",
-  "la": 40.4,
-  "lo": -3.7
- },
- {
-  "c": "Europe",
-  "t": "Putin hails war effort as Russians wish for peace",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-  "ts": 1798783275,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Russia",
-  "la": 55.7,
-  "lo": 37.6
  }
 ]
