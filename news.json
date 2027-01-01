@@ -1,6 +1,25 @@
 [
  {
   "c": "World",
+  "t": "Goma residents cling to hope for 2027 amid persistent insecurity",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+  "ts": 1798836070,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
+  "c": "Middle East",
+  "t": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+  "ts": 1798834714,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "World",
   "t": "Thousands take part in Dutch new year dive into sea",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
@@ -383,27 +402,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "Europe",
-  "t": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
-  "ts": 1798807979,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Asia",
-  "t": "Indian-administered Kashmir mourns avalanche victims",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
-  "ts": 1798804882,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
  }
 ]
