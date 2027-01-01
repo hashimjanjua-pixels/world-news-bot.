@@ -1,6 +1,17 @@
 [
  {
   "c": "Asia",
+  "t": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+  "ts": 1798824831,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Asia",
   "t": "New Year floods and landslides hit Indonesia",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
@@ -400,13 +411,5 @@
   "p": "United Kingdom",
   "la": 51.5,
   "lo": -0.1
- },
- {
-  "c": "World",
-  "t": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
-  "ts": 1798793019,
-  "s": "Al Jazeera · 01 Jan 2027"
  }
 ]
