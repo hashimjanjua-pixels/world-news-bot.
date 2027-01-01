@@ -1,6 +1,50 @@
 [
  {
   "c": "Europe",
+  "t": "Ukraine reports six civilians killed during new year truce with Russia",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+  "ts": 1798800239,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Americas",
+  "t": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798800097,
+  "s": "BBC News · 01 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+  "ts": 1798799821,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+  "ts": 1798799460,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Europe",
   "t": "New Year protests erupt in Berlin over house evictions",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
@@ -367,49 +411,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Asia",
-  "t": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-  "ts": 1798760845,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Africa",
-  "t": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-  "ts": 1798760746,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "DR Congo",
-  "la": -4.3,
-  "lo": 15.3
- },
- {
-  "c": "Americas",
-  "t": "Trump raises US auto tariffs on Canada in trade war escalation",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798759308,
-  "s": "BBC News · 31 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-  "ts": 1798756068,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
