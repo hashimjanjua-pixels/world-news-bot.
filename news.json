@@ -1,6 +1,25 @@
 [
  {
   "c": "World",
+  "t": "New year storm hits California",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+  "ts": 1798839966,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
+  "c": "Europe",
+  "t": "French police investigate new year explosion that injured dozens",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+  "ts": 1798838874,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "France",
+  "la": 48.9,
+  "lo": 2.4
+ },
+ {
+  "c": "World",
   "t": "Goma residents cling to hope for 2027 amid persistent insecurity",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
@@ -383,24 +402,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798809009,
-  "s": "BBC News · 01 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-  "ts": 1798808042,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
