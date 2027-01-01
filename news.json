@@ -1,5 +1,65 @@
 [
  {
+  "c": "Americas",
+  "t": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+  "ts": 1798813007,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+  "ts": 1798811657,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Europe",
+  "t": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
+  "ts": 1798811204,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "World",
+  "t": "Pope Leo warns against ‘worship of power’ in New Year address",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+  "ts": 1798809957,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
+  "c": "Americas",
+  "t": "The new year brings new wages, healthcare cuts and tariffs to the US",
+  "d": "",
+  "u": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+  "ts": 1798809734,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "World",
+  "t": "2026: Al Jazeera’s year in numbers",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss",
+  "ts": 1798809649,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
   "c": "World",
   "t": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
   "d": "",
@@ -354,62 +414,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
   "ts": 1798780632,
   "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "World",
-  "t": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
-  "ts": 1798779635,
-  "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "World",
-  "t": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
-  "ts": 1798778877,
-  "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "Americas",
-  "t": "Trump raises US auto tariffs on Canada in trade war escalation",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798776627,
-  "s": "BBC News · 01 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "Tornado hits LA as powerful storm upends California New Year celebrations",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798771931,
-  "s": "BBC News · 01 Jan 2027"
- },
- {
-  "c": "Americas",
-  "t": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-  "ts": 1798771631,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Gaza families live in dire conditions as world ushers in New Year",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
-  "ts": 1798771544,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
