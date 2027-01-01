@@ -1,5 +1,35 @@
 [
  {
+  "c": "World",
+  "t": "Who did New Year best? The world welcomes 2027",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+  "ts": 1798803439,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
+  "c": "Africa",
+  "t": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+  "ts": 1798802134,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798801409,
+  "s": "BBC News · 01 Jan 2027",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "Europe",
   "t": "Ukraine reports six civilians killed during new year truce with Russia",
   "d": "",
@@ -260,6 +290,17 @@
   "s": "Al Jazeera · 01 Jan 2027"
  },
  {
+  "c": "Americas",
+  "t": "Trump raises US auto tariffs on Canada in trade war escalation",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798776627,
+  "s": "BBC News · 01 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "World",
   "t": "Tornado hits LA as powerful storm upends California New Year celebrations",
   "d": "",
@@ -370,46 +411,5 @@
   "p": "Kenya",
   "la": -1.3,
   "lo": 36.8
- },
- {
-  "c": "Americas",
-  "t": "US raises tariffs on Canadian autos from 25 to 35 percent",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-  "ts": 1798762635,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-  "ts": 1798762577,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "Danes brave icy North Sea for New Year’s Eve swim",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-  "ts": 1798762017,
-  "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-  "ts": 1798761600,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
