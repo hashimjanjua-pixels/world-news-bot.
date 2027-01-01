@@ -1,5 +1,24 @@
 [
  {
+  "c": "World",
+  "t": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+  "ts": 1798793019,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli attacks in Gaza kill 14, including two children",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+  "ts": 1798792589,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
   "c": "Americas",
   "t": "From Havana: Cuba on edge amid fears of another US attack",
   "d": "",
@@ -94,6 +113,17 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
+ },
+ {
+  "c": "Middle East",
+  "t": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798784023,
+  "s": "BBC News · 01 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
  },
  {
   "c": "Europe",
@@ -381,38 +411,5 @@
   "p": "Sudan",
   "la": 15.5,
   "lo": 32.5
- },
- {
-  "c": "Americas",
-  "t": "'The toughest year for Cubans' - BBC reports from Havana",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798751342,
-  "s": "BBC News · 31 Dec 2026",
-  "p": "Cuba",
-  "la": 23.1,
-  "lo": -82.4
- },
- {
-  "c": "Americas",
-  "t": "Lula excludes former environment minister from new cabinet",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-  "ts": 1798750560,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Brazil",
-  "la": -15.8,
-  "lo": -47.9
- },
- {
-  "c": "Asia",
-  "t": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-  "ts": 1798749976,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Pakistan",
-  "la": 33.7,
-  "lo": 73
  }
 ]
