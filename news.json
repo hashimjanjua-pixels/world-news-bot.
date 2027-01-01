@@ -1,6 +1,30 @@
 [
  {
   "c": "World",
+  "t": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+  "ts": 1798780632,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
+  "c": "World",
+  "t": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+  "ts": 1798779635,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
+  "c": "World",
+  "t": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+  "ts": 1798778877,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
+  "c": "World",
   "t": "Tornado hits LA as powerful storm upends California New Year celebrations",
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
@@ -393,32 +417,5 @@
   "p": "Lebanon",
   "la": 33.9,
   "lo": 35.5
- },
- {
-  "c": "Asia",
-  "t": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
-  "ts": 1798740089,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Australia",
-  "la": -33.9,
-  "lo": 151.2
- },
- {
-  "c": "World",
-  "t": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798739620,
-  "s": "BBC News · 31 Dec 2026"
- },
- {
-  "c": "World",
-  "t": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-  "ts": 1798736953,
-  "s": "BBC News · 31 Dec 2026"
  }
 ]
