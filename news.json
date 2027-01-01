@@ -1,5 +1,68 @@
 [
  {
+  "c": "World",
+  "t": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+  "ts": 1798787943,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
+  "c": "Middle East",
+  "t": "Eisenkot is carrying on Netanyahu’s settlement project",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+  "ts": 1798787441,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Africa",
+  "t": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+  "ts": 1798787427,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "Africa",
+  "t": "Nigerian capital welcomes 2027 with first New Year fireworks",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+  "ts": 1798787304,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Nigeria",
+  "la": 9.1,
+  "lo": 7.5
+ },
+ {
+  "c": "Americas",
+  "t": "Latin America’s failure to stand together on Cuba emboldens Trump",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+  "ts": 1798787198,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+  "ts": 1798787056,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Iraq",
+  "la": 33.3,
+  "lo": 44.4
+ },
+ {
   "c": "Europe",
   "t": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
   "d": "",
@@ -348,72 +411,6 @@
   "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
   "ts": 1798748131,
   "s": "BBC News · 31 Dec 2026",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Asia",
-  "t": "Cities across the world are welcoming 2027",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-  "ts": 1798748071,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Japan",
-  "la": 35.7,
-  "lo": 139.7
- },
- {
-  "c": "Asia",
-  "t": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-  "ts": 1798746818,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Southeast Asia",
-  "la": 13.8,
-  "lo": 100.5
- },
- {
-  "c": "Americas",
-  "t": "Cuba opposition leader released after 57-hour detention, NGO says",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
-  "ts": 1798746162,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Cuba",
-  "la": 23.1,
-  "lo": -82.4
- },
- {
-  "c": "Middle East",
-  "t": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-  "ts": 1798745101,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Africa",
-  "t": "Could the war in Sudan spread beyond its borders?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-  "ts": 1798745090,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "Europe",
-  "t": "In rare move, Trump administration continues TPS legal status for Ukraine",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-  "ts": 1798744702,
-  "s": "Al Jazeera · 31 Dec 2026",
   "p": "Ukraine",
   "la": 49,
   "lo": 32
