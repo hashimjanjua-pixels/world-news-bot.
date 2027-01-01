@@ -1,5 +1,27 @@
 [
  {
+  "c": "Europe",
+  "t": "UK migrant crossings fall to lowest level in six years in 2026",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+  "ts": 1798843962,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "United Kingdom",
+  "la": 51.5,
+  "lo": -0.1
+ },
+ {
+  "c": "Middle East",
+  "t": "Did Iran supply Cuba with drones? What we know about US claims",
+  "d": "",
+  "u": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+  "ts": 1798842770,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "World",
   "t": "Several injured after truck explodes in New York",
   "d": "",
@@ -380,24 +402,5 @@
   "p": "United Kingdom",
   "la": 51.5,
   "lo": -0.1
- },
- {
-  "c": "World",
-  "t": "Pope Leo warns against ‘worship of power’ in New Year address",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
-  "ts": 1798809957,
-  "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "Americas",
-  "t": "The new year brings new wages, healthcare cuts and tariffs to the US",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-  "ts": 1798809734,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
