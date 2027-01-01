@@ -1,5 +1,24 @@
 [
  {
+  "c": "Middle East",
+  "t": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+  "ts": 1798814855,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "World",
+  "t": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
+  "ts": 1798814131,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
   "c": "Americas",
   "t": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
   "d": "",
@@ -58,6 +77,17 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss",
   "ts": 1798809649,
   "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran to host meeting with five regional countries: Why it matters",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+  "ts": 1798809602,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
  },
  {
   "c": "World",
@@ -384,35 +414,5 @@
   "p": "Russia",
   "la": 55.7,
   "lo": 37.6
- },
- {
-  "c": "Middle East",
-  "t": "Photos: World welcomes 2027 with fireworks, music and tradition",
-  "d": "",
-  "u": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-  "ts": 1798783178,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Turkey",
-  "la": 39.9,
-  "lo": 32.9
- },
- {
-  "c": "Europe",
-  "t": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
-  "ts": 1798782882,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "World",
-  "t": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
-  "ts": 1798780632,
-  "s": "Al Jazeera · 01 Jan 2027"
  }
 ]
