@@ -1,5 +1,49 @@
 [
  {
+  "c": "Europe",
+  "t": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+  "ts": 1798783328,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Spain",
+  "la": 40.4,
+  "lo": -3.7
+ },
+ {
+  "c": "Europe",
+  "t": "Putin hails war effort as Russians wish for peace",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+  "ts": 1798783275,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Russia",
+  "la": 55.7,
+  "lo": 37.6
+ },
+ {
+  "c": "Middle East",
+  "t": "Photos: World welcomes 2027 with fireworks, music and tradition",
+  "d": "",
+  "u": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+  "ts": 1798783178,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Turkey",
+  "la": 39.9,
+  "lo": 32.9
+ },
+ {
+  "c": "Europe",
+  "t": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+  "ts": 1798782882,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
   "c": "World",
   "t": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
   "d": "",
@@ -373,49 +417,5 @@
   "p": "Ukraine",
   "la": 49,
   "lo": 32
- },
- {
-  "c": "Americas",
-  "t": "FCC approves second US data centre project in space",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
-  "ts": 1798743920,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Trump signs law targeting Chinese vehicle technology over US security fears",
-  "d": "",
-  "u": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-  "ts": 1798741235,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "Americas",
-  "t": "Cuba deploys military vehicle in Havana after US strike",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-  "ts": 1798740995,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-  "ts": 1798740832,
-  "s": "Al Jazeera · 31 Dec 2026",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
  }
 ]
