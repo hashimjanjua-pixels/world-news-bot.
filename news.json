@@ -1,5 +1,32 @@
 [
  {
+  "c": "World",
+  "t": "Thousands take part in Dutch new year dive into sea",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+  "ts": 1798833643,
+  "s": "Al Jazeera · 01 Jan 2027"
+ },
+ {
+  "c": "Africa",
+  "t": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+  "ts": 1798833545,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Sudan",
+  "la": 15.5,
+  "lo": 32.5
+ },
+ {
+  "c": "World",
+  "t": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+  "ts": 1798833152,
+  "s": "BBC News · 01 Jan 2027"
+ },
+ {
   "c": "Middle East",
   "t": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
   "d": "",
@@ -378,38 +405,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "Africa",
-  "t": "Ethiopia’s elusive quest for regional hegemony",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
-  "ts": 1798804781,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Ethiopia",
-  "la": 9,
-  "lo": 38.7
- },
- {
-  "c": "Asia",
-  "t": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-  "ts": 1798804258,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Indonesia",
-  "la": -6.2,
-  "lo": 106.8
- },
- {
-  "c": "Asia",
-  "t": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
-  "ts": 1798804140,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
  }
 ]
