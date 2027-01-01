@@ -1,5 +1,38 @@
 [
  {
+  "c": "Asia",
+  "t": "New Year floods and landslides hit Indonesia",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+  "ts": 1798823471,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Indonesia",
+  "la": -6.2,
+  "lo": 106.8
+ },
+ {
+  "c": "Middle East",
+  "t": "Two Palestinian children injured during Israeli settler attack in West Bank",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+  "ts": 1798823200,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli tanks advance in southern Syria on first day of 2027",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+  "ts": 1798822065,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "World",
   "t": "Powerful storm threatens second tornado near Los Angeles",
   "d": "",
@@ -375,38 +408,5 @@
   "u": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
   "ts": 1798793019,
   "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "Israeli attacks in Gaza kill 14, including two children",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-  "ts": 1798792589,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "Americas",
-  "t": "From Havana: Cuba on edge amid fears of another US attack",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-  "ts": 1798791165,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Iran to host foreign ministers of five nations for regional security talks",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-  "ts": 1798790839,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
