@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+  "ts": 1798831424,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "Venezuelan opposition leader Machado calls for protests demanding elections",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+  "ts": 1798830902,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Venezuela",
+  "la": 10.5,
+  "lo": -66.9
+ },
+ {
   "c": "World",
   "t": "Truck explosion in New York City injures eight people",
   "d": "",
@@ -132,6 +154,17 @@
   "p": "China",
   "la": 39.9,
   "lo": 116.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798820565,
+  "s": "BBC News · 01 Jan 2027",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
  },
  {
   "c": "Americas",
@@ -378,32 +411,5 @@
   "p": "China",
   "la": 39.9,
   "lo": 116.4
- },
- {
-  "c": "World",
-  "t": "In pictures: World rings in new year with spectacular celebrations",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798804027,
-  "s": "BBC News · 01 Jan 2027"
- },
- {
-  "c": "World",
-  "t": "Who did New Year best? The world welcomes 2027",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
-  "ts": 1798803439,
-  "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "Africa",
-  "t": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
-  "ts": 1798802134,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
  }
 ]
