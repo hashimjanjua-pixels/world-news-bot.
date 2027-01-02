@@ -1,5 +1,24 @@
 [
  {
+  "c": "World",
+  "t": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+  "ts": 1798857818,
+  "s": "Al Jazeera · 02 Jan 2027"
+ },
+ {
+  "c": "Europe",
+  "t": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+  "ts": 1798855560,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "France",
+  "la": 48.9,
+  "lo": 2.4
+ },
+ {
   "c": "Middle East",
   "t": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
   "d": "",
@@ -383,27 +402,5 @@
   "p": "Canada",
   "la": 45.4,
   "lo": -75.7
- },
- {
-  "c": "Americas",
-  "t": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
-  "ts": 1798818511,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Kashmiri man mourns 28 family members killed in avalanche",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-  "ts": 1798818133,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
  }
 ]
