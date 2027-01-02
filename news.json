@@ -1,6 +1,50 @@
 [
  {
   "c": "Middle East",
+  "t": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+  "ts": 1798896272,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "How Trump calculated it was time to launch strikes against Iran again",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+  "ts": 1798895436,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Europe",
+  "t": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+  "ts": 1798893543,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Spain",
+  "la": 40.4,
+  "lo": -3.7
+ },
+ {
+  "c": "Middle East",
+  "t": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+  "ts": 1798893403,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
   "t": "Photos: Aftermath of US-Israeli strikes on Iran",
   "d": "",
   "u": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
@@ -373,46 +417,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-  "ts": 1798861927,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798860533,
-  "s": "BBC News · 02 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
-  "ts": 1798858039,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Iraq",
-  "la": 33.3,
-  "lo": 44.4
- },
- {
-  "c": "World",
-  "t": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-  "ts": 1798857818,
-  "s": "Al Jazeera · 02 Jan 2027"
  }
 ]
