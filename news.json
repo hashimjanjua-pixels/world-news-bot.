@@ -1,5 +1,24 @@
 [
  {
+  "c": "World",
+  "t": "Uganda’s Mount Elgon families fight to keep their land",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+  "ts": 1798851324,
+  "s": "Al Jazeera · 02 Jan 2027"
+ },
+ {
+  "c": "Middle East",
+  "t": "Explosions reported in Tel Aviv and Jerusalem",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+  "ts": 1798849483,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "Middle East",
   "t": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
   "d": "",
@@ -386,24 +405,5 @@
   "p": "Gaza",
   "la": 31.5,
   "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
-  "ts": 1798815445,
-  "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
-  "ts": 1798815096,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
