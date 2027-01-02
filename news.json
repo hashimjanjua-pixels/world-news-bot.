@@ -1,6 +1,66 @@
 [
  {
   "c": "Middle East",
+  "t": "Why has Trump reignited the war on Iran now?",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss",
+  "ts": 1798905960,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Rubio says US resumed strikes after Iran rejected diplomacy",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/rubio-says-us-resumed-strikes-after-iran-rejected-diplomacy?traffic_source=rss",
+  "ts": 1798905202,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Deadly strikes hit Iraq amid renewed US-Israeli attacks on Iran",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+  "ts": 1798904439,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+  "ts": 1798903931,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "World",
+  "t": "Manchester City vs Tottenham: Premier League – teams, prediction, lineups",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss",
+  "ts": 1798903913,
+  "s": "Al Jazeera · 02 Jan 2027"
+ },
+ {
+  "c": "World",
+  "t": "Brighton beat Manchester United 4-2 to move second in Premier League",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss",
+  "ts": 1798903786,
+  "s": "Al Jazeera · 02 Jan 2027"
+ },
+ {
+  "c": "Middle East",
   "t": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
   "d": "",
   "u": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
@@ -366,65 +426,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
-  "ts": 1798878760,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "US-Israeli strikes hit cities across Iran as casualties mount",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
-  "ts": 1798877586,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "January transfer window 2027: Targets, clubs, dates and more",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
-  "ts": 1798877413,
-  "s": "Al Jazeera · 02 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
-  "ts": 1798877345,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
-  "ts": 1798877000,
-  "s": "Al Jazeera · 02 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
-  "ts": 1798876871,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
  }
 ]
