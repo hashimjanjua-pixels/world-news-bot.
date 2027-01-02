@@ -1,6 +1,50 @@
 [
  {
   "c": "Middle East",
+  "t": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+  "ts": 1798879727,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+  "ts": 1798879368,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Iranians take to streets in show of defiance following US-Israel strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+  "ts": 1798879022,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+  "ts": 1798878760,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
   "t": "US-Israeli strikes hit cities across Iran as casualties mount",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
@@ -60,12 +104,34 @@
   "lo": 35.2
  },
  {
+  "c": "Middle East",
+  "t": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+  "ts": 1798875624,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "World",
   "t": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
   "d": "",
   "u": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
   "ts": 1798874027,
   "s": "Al Jazeera · 02 Jan 2027"
+ },
+ {
+  "c": "Middle East",
+  "t": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+  "ts": 1798873226,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
  },
  {
   "c": "Americas",
@@ -348,62 +414,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Europe",
-  "t": "UK migrant crossings fall to lowest level in six years in 2026",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-  "ts": 1798843962,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "United Kingdom",
-  "la": 51.5,
-  "lo": -0.1
- },
- {
-  "c": "Middle East",
-  "t": "Did Iran supply Cuba with drones? What we know about US claims",
-  "d": "",
-  "u": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-  "ts": 1798842770,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798842053,
-  "s": "BBC News · 01 Jan 2027",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
- },
- {
-  "c": "World",
-  "t": "Several injured after truck explodes in New York",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-  "ts": 1798840192,
-  "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "World",
-  "t": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798840127,
-  "s": "BBC News · 01 Jan 2027"
- },
- {
-  "c": "World",
-  "t": "New year storm hits California",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-  "ts": 1798839966,
-  "s": "Al Jazeera · 01 Jan 2027"
  }
 ]
