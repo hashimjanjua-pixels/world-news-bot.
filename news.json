@@ -1,6 +1,50 @@
 [
  {
   "c": "Middle East",
+  "t": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+  "ts": 1798848000,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Trump says US and Israel have resumed strikes on Iran",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+  "ts": 1798846960,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Europe",
+  "t": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+  "ts": 1798846645,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Ukraine",
+  "la": 49,
+  "lo": 32
+ },
+ {
+  "c": "Americas",
+  "t": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+  "ts": 1798846377,
+  "s": "Al Jazeera · 01 Jan 2027",
+  "p": "Cuba",
+  "la": 23.1,
+  "lo": -82.4
+ },
+ {
+  "c": "Middle East",
   "t": "Blasts heard in Tehran, Mashhad and other Iranian cities",
   "d": "",
   "u": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
@@ -361,46 +405,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
-  "ts": 1798814855,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "World",
-  "t": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
-  "ts": 1798814131,
-  "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "Americas",
-  "t": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-  "ts": 1798813007,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
-  "ts": 1798811657,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
