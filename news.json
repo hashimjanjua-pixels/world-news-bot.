@@ -1,5 +1,35 @@
 [
  {
+  "c": "World",
+  "t": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+  "ts": 1798874027,
+  "s": "Al Jazeera · 02 Jan 2027"
+ },
+ {
+  "c": "Americas",
+  "t": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+  "ts": 1798873206,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Americas",
+  "t": "Trump wants all of Latin America to do as he says",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+  "ts": 1798872913,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
   "c": "Middle East",
   "t": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
   "d": "",
@@ -371,36 +401,6 @@
   "d": "",
   "u": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
   "ts": 1798833152,
-  "s": "BBC News · 01 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-  "ts": 1798831424,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "Venezuelan opposition leader Machado calls for protests demanding elections",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-  "ts": 1798830902,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Venezuela",
-  "la": 10.5,
-  "lo": -66.9
- },
- {
-  "c": "World",
-  "t": "Truck explosion in New York City injures eight people",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798830763,
   "s": "BBC News · 01 Jan 2027"
  }
 ]
