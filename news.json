@@ -1,5 +1,35 @@
 [
  {
+  "c": "Middle East",
+  "t": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+  "ts": 1798853416,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+  "ts": 1798853348,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "California hit by flash floods on New Year’s Day",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+  "ts": 1798852029,
+  "s": "Al Jazeera · 02 Jan 2027"
+ },
+ {
   "c": "World",
   "t": "Uganda’s Mount Elgon families fight to keep their land",
   "d": "",
@@ -375,35 +405,5 @@
   "p": "India",
   "la": 28.6,
   "lo": 77.2
- },
- {
-  "c": "Americas",
-  "t": "Cuba’s Castro makes first address since US attack",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
-  "ts": 1798817423,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "World",
-  "t": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798816906,
-  "s": "BBC News · 01 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "Tens of thousands rally in Istanbul in support of Palestine",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-  "ts": 1798816464,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Gaza",
-  "la": 31.5,
-  "lo": 34.4
  }
 ]
