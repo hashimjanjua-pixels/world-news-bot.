@@ -1,6 +1,25 @@
 [
  {
   "c": "Middle East",
+  "t": "Photos: Aftermath of US-Israeli strikes on Iran",
+  "d": "",
+  "u": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+  "ts": 1798891681,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+  "ts": 1798890895,
+  "s": "Al Jazeera · 02 Jan 2027"
+ },
+ {
+  "c": "Middle East",
   "t": "Iran’s top security official vows retaliation",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
@@ -395,27 +414,5 @@
   "u": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
   "ts": 1798857818,
   "s": "Al Jazeera · 02 Jan 2027"
- },
- {
-  "c": "Asia",
-  "t": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798857232,
-  "s": "BBC News · 02 Jan 2027",
-  "p": "Myanmar",
-  "la": 19.8,
-  "lo": 96.2
- },
- {
-  "c": "Europe",
-  "t": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-  "ts": 1798855560,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "France",
-  "la": 48.9,
-  "lo": 2.4
  }
 ]
