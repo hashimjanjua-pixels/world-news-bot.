@@ -1,6 +1,47 @@
 [
  {
   "c": "Middle East",
+  "t": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+  "ts": 1798872792,
+  "s": "BBC News · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "What we know about US and Israel's latest strikes on Iran",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+  "ts": 1798870896,
+  "s": "BBC News · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+  "ts": 1798869679,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+  "ts": 1798869573,
+  "s": "Al Jazeera · 02 Jan 2027"
+ },
+ {
+  "c": "Middle East",
   "t": "Why did Trump attack Iran now?",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
@@ -53,6 +94,17 @@
  },
  {
   "c": "Middle East",
+  "t": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798860533,
+  "s": "BBC News · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
   "t": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
   "d": "",
   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
@@ -71,6 +123,17 @@
   "s": "Al Jazeera · 02 Jan 2027"
  },
  {
+  "c": "Asia",
+  "t": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798857232,
+  "s": "BBC News · 02 Jan 2027",
+  "p": "Myanmar",
+  "la": 19.8,
+  "lo": 96.2
+ },
+ {
   "c": "Europe",
   "t": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
   "d": "",
@@ -80,6 +143,17 @@
   "p": "France",
   "la": 48.9,
   "lo": 2.4
+ },
+ {
+  "c": "Americas",
+  "t": "'Elbows up': How Carney's Canada is pushing back against Trump",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+  "ts": 1798854445,
+  "s": "BBC News · 02 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
  },
  {
   "c": "Middle East",
@@ -328,76 +402,5 @@
   "u": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
   "ts": 1798830763,
   "s": "BBC News · 01 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798830611,
-  "s": "BBC News · 01 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "World",
-  "t": "What might happen if the global cost of living crisis continues?",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
-  "ts": 1798828622,
-  "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-  "ts": 1798827544,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Yemen",
-  "la": 15.4,
-  "lo": 44.2
- },
- {
-  "c": "Americas",
-  "t": "Cuba says drones targeted in US strikes were for 'defensive' use",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798827482,
-  "s": "BBC News · 01 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Asia",
-  "t": "Cuba relying on China to develop drones, US intel assessment claims",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-  "ts": 1798825333,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "China",
-  "la": 39.9,
-  "lo": 116.4
- },
- {
-  "c": "World",
-  "t": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798825070,
-  "s": "BBC News · 01 Jan 2027"
- },
- {
-  "c": "Asia",
-  "t": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-  "ts": 1798824831,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "India",
-  "la": 28.6,
-  "lo": 77.2
  }
 ]
