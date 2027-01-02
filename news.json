@@ -1,5 +1,27 @@
 [
  {
+  "c": "Middle East",
+  "t": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+  "ts": 1798902865,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Falling Iranian missile debris kills several across the Middle East",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+  "ts": 1798902534,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Asia",
   "t": "The curious case of India’s lost property detective",
   "d": "",
@@ -83,6 +105,17 @@
   "u": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
   "ts": 1798899903,
   "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "What we know about US and Israel's latest strikes on Iran",
+  "d": "",
+  "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+  "ts": 1798898709,
+  "s": "BBC News · 02 Jan 2027",
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
@@ -393,35 +426,5 @@
   "p": "Iran",
   "la": 35.7,
   "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "Children among the dead as US-Israeli strikes hit Iranian homes",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
-  "ts": 1798876655,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
-  "ts": 1798875624,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
-  "ts": 1798874027,
-  "s": "Al Jazeera · 02 Jan 2027"
  }
 ]
