@@ -1,6 +1,28 @@
 [
  {
   "c": "Middle East",
+  "t": "World reacts to renewed US-Israeli attacks on Iran",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+  "ts": 1798888799,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "America’s military supremacy is exposing the limits of its power",
+  "d": "",
+  "u": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+  "ts": 1798887746,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
   "t": "New wave of US-Iran strikes disrupts air travel across Middle East",
   "d": "",
   "u": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
@@ -395,27 +417,5 @@
   "p": "United States",
   "la": 38.9,
   "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-  "ts": 1798853416,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-  "ts": 1798853348,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
