@@ -1,6 +1,39 @@
 [
  {
   "c": "Middle East",
+  "t": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+  "ts": 1798900166,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+  "ts": 1798899909,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+  "ts": 1798899903,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
   "t": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
   "d": "",
   "u": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
@@ -390,35 +423,5 @@
   "p": "Israel",
   "la": 31.8,
   "lo": 35.2
- },
- {
-  "c": "Europe",
-  "t": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
-  "ts": 1798869682,
-  "s": "BBC News · 02 Jan 2027",
-  "p": "Ukraine",
-  "la": 49,
-  "lo": 32
- },
- {
-  "c": "Middle East",
-  "t": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
-  "ts": 1798869679,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "World",
-  "t": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
-  "d": "",
-  "u": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
-  "ts": 1798869573,
-  "s": "Al Jazeera · 02 Jan 2027"
  }
 ]
