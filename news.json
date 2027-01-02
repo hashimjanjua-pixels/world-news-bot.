@@ -1,5 +1,60 @@
 [
  {
+  "c": "Asia",
+  "t": "The curious case of India’s lost property detective",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss",
+  "ts": 1798901365,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "India",
+  "la": 28.6,
+  "lo": 77.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Eisenkot says joint US-Israel campaign against Iran was long planned",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
+  "ts": 1798901299,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Israeli strike on vehicle in Gaza City kills two Palestinian",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+  "ts": 1798901291,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Gaza",
+  "la": 31.5,
+  "lo": 34.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Trump touts scale of Iran strikes during Mar-a-Lago press conference",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+  "ts": 1798901020,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraq’s US embassy targeted in Iranian drone attacks",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+  "ts": 1798900518,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
   "c": "Middle East",
   "t": "Jerusalem Daily: Israel kills people in Gaza and Iran",
   "d": "",
@@ -368,60 +423,5 @@
   "u": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
   "ts": 1798874027,
   "s": "Al Jazeera · 02 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
-  "ts": 1798873226,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Americas",
-  "t": "Condemn loudly, act never: Why the US gets away with striking Cuba",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
-  "ts": 1798873206,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Americas",
-  "t": "Trump wants all of Latin America to do as he says",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
-  "ts": 1798872913,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
- },
- {
-  "c": "Middle East",
-  "t": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
-  "ts": 1798872792,
-  "s": "BBC News · 02 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "What we know about US and Israel's latest strikes on Iran",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-  "ts": 1798870896,
-  "s": "BBC News · 02 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
