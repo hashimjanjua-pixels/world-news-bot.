@@ -1,6 +1,39 @@
 [
  {
   "c": "Middle East",
+  "t": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
+  "ts": 1798913107,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Middle East",
+  "t": "Trump claims Iran’s supreme leader Mojtaba Khamenei killed in strikes",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
+  "ts": 1798912542,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Americas",
+  "t": "What the new Congress means for Donald Trump",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
+  "ts": 1798912142,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "United States",
+  "la": 38.9,
+  "lo": -77
+ },
+ {
+  "c": "Middle East",
   "t": "Trump’s strategy for the third phase of the Iran war",
   "d": "",
   "u": "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss",
@@ -392,39 +425,6 @@
   "d": "",
   "u": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
   "ts": 1798888799,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "America’s military supremacy is exposing the limits of its power",
-  "d": "",
-  "u": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
-  "ts": 1798887746,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "New wave of US-Iran strikes disrupts air travel across Middle East",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
-  "ts": 1798886637,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Iran",
-  "la": 35.7,
-  "lo": 51.4
- },
- {
-  "c": "Middle East",
-  "t": "As US, Israel resume strikes on Iran, what happens next?",
-  "d": "",
-  "u": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
-  "ts": 1798884045,
   "s": "Al Jazeera · 02 Jan 2027",
   "p": "Israel",
   "la": 31.8,
