@@ -1,6 +1,47 @@
 [
  {
   "c": "Middle East",
+  "t": "As US, Israel resume strikes on Iran, what happens next?",
+  "d": "",
+  "u": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+  "ts": 1798884045,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "Americas",
+  "t": "Colombia’s president says strike on drug trafficking group kills 31",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+  "ts": 1798883293,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Colombia",
+  "la": 4.7,
+  "lo": -74.1
+ },
+ {
+  "c": "Middle East",
+  "t": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+  "ts": 1798883028,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Lebanon",
+  "la": 33.9,
+  "lo": 35.5
+ },
+ {
+  "c": "World",
+  "t": "Brighton vs Manchester United LIVE: Premier League",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+  "ts": 1798882370,
+  "s": "Al Jazeera · 02 Jan 2027"
+ },
+ {
+  "c": "Middle East",
   "t": "Iran pledges military response after new US-Israel attacks on key officials",
   "d": "",
   "u": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
@@ -373,46 +414,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
   "ts": 1798852029,
   "s": "Al Jazeera · 02 Jan 2027"
- },
- {
-  "c": "World",
-  "t": "Uganda’s Mount Elgon families fight to keep their land",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-  "ts": 1798851324,
-  "s": "Al Jazeera · 02 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "Explosions reported in Tel Aviv and Jerusalem",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-  "ts": 1798849483,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-  "ts": 1798848000,
-  "s": "Al Jazeera · 02 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
- },
- {
-  "c": "Middle East",
-  "t": "Trump says US and Israel have resumed strikes on Iran",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-  "ts": 1798846960,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Israel",
-  "la": 31.8,
-  "lo": 35.2
  }
 ]
