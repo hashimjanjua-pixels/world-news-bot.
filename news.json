@@ -1,5 +1,65 @@
 [
  {
+  "c": "Middle East",
+  "t": "US-Israeli strikes hit cities across Iran as casualties mount",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+  "ts": 1798877586,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
+  "c": "World",
+  "t": "January transfer window 2027: Targets, clubs, dates and more",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+  "ts": 1798877413,
+  "s": "Al Jazeera · 02 Jan 2027"
+ },
+ {
+  "c": "Middle East",
+  "t": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+  "ts": 1798877345,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "World",
+  "t": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+  "d": "",
+  "u": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+  "ts": 1798877000,
+  "s": "Al Jazeera · 02 Jan 2027"
+ },
+ {
+  "c": "Middle East",
+  "t": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+  "d": "",
+  "u": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+  "ts": 1798876871,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
+  "t": "Children among the dead as US-Israeli strikes hit Iranian homes",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+  "ts": 1798876655,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Israel",
+  "la": 31.8,
+  "lo": 35.2
+ },
+ {
   "c": "World",
   "t": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
   "d": "",
@@ -345,62 +405,5 @@
   "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
   "ts": 1798839966,
   "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "Europe",
-  "t": "French police investigate new year explosion that injured dozens",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-  "ts": 1798838874,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "France",
-  "la": 48.9,
-  "lo": 2.4
- },
- {
-  "c": "World",
-  "t": "Goma residents cling to hope for 2027 amid persistent insecurity",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-  "ts": 1798836070,
-  "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "Middle East",
-  "t": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-  "ts": 1798834714,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Lebanon",
-  "la": 33.9,
-  "lo": 35.5
- },
- {
-  "c": "World",
-  "t": "Thousands take part in Dutch new year dive into sea",
-  "d": "",
-  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-  "ts": 1798833643,
-  "s": "Al Jazeera · 01 Jan 2027"
- },
- {
-  "c": "Africa",
-  "t": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-  "d": "",
-  "u": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-  "ts": 1798833545,
-  "s": "Al Jazeera · 01 Jan 2027",
-  "p": "Sudan",
-  "la": 15.5,
-  "lo": 32.5
- },
- {
-  "c": "World",
-  "t": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
-  "ts": 1798833152,
-  "s": "BBC News · 01 Jan 2027"
  }
 ]
