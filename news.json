@@ -1,6 +1,17 @@
 [
  {
   "c": "Middle East",
+  "t": "Iran’s top security official vows retaliation",
+  "d": "",
+  "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+  "ts": 1798889923,
+  "s": "Al Jazeera · 02 Jan 2027",
+  "p": "Iran",
+  "la": 35.7,
+  "lo": 51.4
+ },
+ {
+  "c": "Middle East",
   "t": "World reacts to renewed US-Israeli attacks on Iran",
   "d": "",
   "u": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
@@ -406,16 +417,5 @@
   "p": "France",
   "la": 48.9,
   "lo": 2.4
- },
- {
-  "c": "Americas",
-  "t": "'Elbows up': How Carney's Canada is pushing back against Trump",
-  "d": "",
-  "u": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
-  "ts": 1798854445,
-  "s": "BBC News · 02 Jan 2027",
-  "p": "United States",
-  "la": 38.9,
-  "lo": -77
  }
 ]
